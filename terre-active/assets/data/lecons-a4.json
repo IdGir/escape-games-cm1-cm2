@@ -1,0 +1,121 @@
+{
+ "_commentaire": "Généré par outils-lecons/construire.py — ne pas modifier à la main : éditer outils-lecons/jeux/terre_active.py puis relancer.",
+ "jeu": {
+  "titre": "L'Observatoire des volcans",
+  "matiere": "Sciences et technologie",
+  "theme": "La Terre, une planète active : activité interne et externe, plaques, volcans, séismes, risque naturel et prévention",
+  "couleur": "#1f4e79",
+  "accent": "#e8873a",
+  "couleur_pale": "#e4ecf5",
+  "accent_pale": "#fbeadb"
+ },
+ "lecons": {
+  "activite": {
+   "competence": "Repérer des manifestations de l'activité interne ou externe de la Terre (CM2) ; modéliser l'intérieur du globe : croûte, manteau, noyau (approfondissement, cycle 4).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Les enveloppes de la Terre"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Interne ou externe ?",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 116\" role=\"img\" aria-label=\"Tableau : manifestations de l&#x27;activité interne et de l&#x27;activité externe de la Terre\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#1f4e79\"/><text x=\"81.8\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Interne</text><text x=\"261.8\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Externe</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >éruption volcanique</text><text x=\"168.6\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >tempête</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >séisme</text><text x=\"168.6\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >inondation</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >tsunami</text><text x=\"168.6\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >falaise rongée par la mer</text><line x1=\"163.6\" y1=\"0\" x2=\"163.6\" y2=\"115.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"115.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Interne : la cause est à l'intérieur de la Terre (un tsunami suit souvent un séisme sous la mer). Externe : l'air et l'eau."
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Sous nos pieds (CM2)",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 116\" role=\"img\" aria-label=\"Tableau des profondeurs : croûte, manteau, noyau\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#1f4e79\"/><text x=\"90.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Enveloppe</text><text x=\"270.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Profondeur</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >croûte</text><text x=\"185.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >environ 30 km</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >manteau</text><text x=\"185.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >environ 2 900 km</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >noyau (centre)</text><text x=\"185.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >environ 6 400 km</text><line x1=\"180.0\" y1=\"0\" x2=\"180.0\" y2=\"115.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"115.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Croûte : en moyenne, sous les continents. Personne n'y est jamais allé : on étudie l'intérieur de la Terre grâce aux ondes des séismes. Source : Futura-Sciences."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>La surface de la Terre <b>change</b>.</li><li>Les <b>volcans</b> et les <b>séismes</b> viennent de l'intérieur de la Terre : c'est l'<b>activité interne</b>.</li><li>Les tempêtes, les inondations et les vagues qui rongent les falaises viennent de l'air et de l'eau : c'est l'<b>activité externe</b>.</li><li>Sous nos pieds, trois enveloppes : la <b>croûte</b>, très fine, où nous vivons ; le <b>manteau</b>, épais et très chaud ; le <b>noyau</b>, au centre.</li></ul><div class='encadre'><b>À retenir :</b> personne n'est jamais allé au centre de la Terre ; les scientifiques l'étudient grâce aux séismes.</div>",
+    "cm2": "<ul><li>La Terre est une <b>planète active</b> : sa surface change, parfois lentement, parfois brusquement.</li><li><b>Activité interne</b> (cause à l'intérieur de la Terre) : volcans, séismes ; un <b>tsunami</b> est souvent provoqué par un séisme sous la mer.</li><li><b>Activité externe</b> (air et eau, à la surface) : tempêtes, inondations, érosion des falaises.</li><li><b>Croûte</b> : environ 30 km en moyenne sous les continents ; <b>manteau</b> : jusqu'à environ 2 900 km ; <b>noyau</b> : le centre est à environ 6 400 km.</li><li>Pour aller plus loin (cycle 4) : la <b>chaleur interne</b> fait bouger lentement les roches du manteau.</li></ul><div class='encadre'><b>À retenir :</b> on étudie l'intérieur de la Terre grâce aux ondes des séismes.</div>"
+   }
+  },
+  "plaques": {
+   "competence": "Concevoir, mettre en œuvre et discuter une modélisation simple (maquette) d'un phénomène (CM2) ; les plaques et leurs frontières (approfondissement, cycle 4).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Deux plaques qui se rapprochent"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Expérience",
+     "titre": "La maquette des plaques",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"Étapes de la maquette des plaques\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10z\" fill=\"#6b7580\"/></marker></defs><rect x=\"2\" y=\"2.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#c0661f\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"2.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#c0661f\"/><text x=\"17.6\" y=\"30.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >1</text><text x=\"41.1\" y=\"21.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#c0661f\" font-weight=\"700\" >Poser</text><text x=\"41.1\" y=\"38.2\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >deux plaques de polystyrène sur une pâte molle</text><line x1=\"180.0\" y1=\"49.8\" x2=\"180.0\" y2=\"65.7\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"68.7\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#c0661f\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"68.7\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#c0661f\"/><text x=\"17.6\" y=\"97.4\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >2</text><text x=\"41.1\" y=\"87.8\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#c0661f\" font-weight=\"700\" >Pousser</text><text x=\"41.1\" y=\"104.8\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >on les pousse doucement l'une vers l'autre</text><line x1=\"180.0\" y1=\"116.5\" x2=\"180.0\" y2=\"132.3\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"135.3\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#c0661f\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"135.3\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#c0661f\"/><text x=\"17.6\" y=\"164.1\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >3</text><text x=\"41.1\" y=\"154.5\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#c0661f\" font-weight=\"700\" >Observer</text><text x=\"41.1\" y=\"171.5\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >la pâte se plisse, comme une montagne</text></svg>",
+     "legende": "Une maquette est un modèle : elle aide à comprendre un phénomène trop lent pour être vu."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>La surface de la Terre est découpée en grandes <b>plaques</b>, comme un puzzle.</li><li>Elles bougent <b>très lentement</b> : on ne le sent pas.</li><li>La plupart des volcans et des séismes sont près des <b>frontières</b> entre les plaques.</li><li>Pour voir ce mouvement trop lent, on fabrique une <b>maquette</b> : la pâte se plisse comme une montagne.</li></ul><div class='encadre'><b>À retenir :</b> une maquette aide à comprendre ce que l'on ne peut pas observer directement.</div>",
+    "cm2": "<ul><li>Les <b>plaques</b> bougent de <b>quelques centimètres par an</b>.</li><li>La plupart des volcans et des séismes se trouvent près des <b>frontières de plaques</b>.</li><li>Les <b>Antilles</b> sont à la frontière entre plusieurs plaques : il y a des volcans et des séismes en Guadeloupe et en Martinique.</li><li><b>Modéliser</b> : une maquette est un modèle d'un phénomène trop grand ou trop lent pour être observé.</li><li>Pour aller plus loin (cycle 4) : des plaques <b>s'écartent</b> (une nouvelle croûte se forme au fond de l'océan), d'autres <b>se rapprochent</b> (séismes, volcans, montagnes).</li></ul><div class='encadre'><b>À retenir :</b> une <b>faille</b> est une cassure dans les roches.</div>"
+   }
+  },
+  "volcans": {
+   "competence": "Repérer des manifestations de l'activité interne de la Terre : l'éruption volcanique, ses produits (lave, cendres, gaz), des exemples français, une étude de cas historique (CM2).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Un volcan en coupe"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Frise",
+     "titre": "Des volcans en France",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 251\" role=\"img\" aria-label=\"Frise : repères sur les volcans français\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10z\" fill=\"#6b7580\"/></marker></defs><rect x=\"2\" y=\"2.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#c0661f\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"2.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#c0661f\"/><text x=\"17.6\" y=\"30.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >1</text><text x=\"41.1\" y=\"21.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#c0661f\" font-weight=\"700\" >au moins 8 000 ans</text><text x=\"41.1\" y=\"38.2\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >la Chaîne des Puys s'endort</text><line x1=\"180.0\" y1=\"49.8\" x2=\"180.0\" y2=\"65.7\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"68.7\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#c0661f\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"68.7\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#c0661f\"/><text x=\"17.6\" y=\"97.4\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >2</text><text x=\"41.1\" y=\"87.8\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#c0661f\" font-weight=\"700\" >8 mai 1902</text><text x=\"41.1\" y=\"104.8\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >montagne Pelée : nuée ardente sur Saint-Pierre</text><line x1=\"180.0\" y1=\"116.5\" x2=\"180.0\" y2=\"132.3\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"135.3\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#c0661f\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"135.3\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#c0661f\"/><text x=\"17.6\" y=\"164.1\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >3</text><text x=\"41.1\" y=\"154.5\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#c0661f\" font-weight=\"700\" >1976</text><text x=\"41.1\" y=\"171.5\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >Soufrière : habitants évacués</text><line x1=\"180.0\" y1=\"183.1\" x2=\"180.0\" y2=\"199.0\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"202.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#c0661f\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"202.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#c0661f\"/><text x=\"17.6\" y=\"230.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >4</text><text x=\"41.1\" y=\"221.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#c0661f\" font-weight=\"700\" >2018</text><text x=\"41.1\" y=\"238.1\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >Chaîne des Puys : patrimoine mondial</text></svg>",
+     "legende": "Sources : Espace des sciences ; IPGP ; ministère de la Culture (2018)."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>Sous le volcan, le <b>magma</b> (roche fondue très chaude) s'accumule dans la <b>chambre magmatique</b>.</li><li>Lors d'une <b>éruption</b>, il monte par la <b>cheminée</b> et sort par le <b>cratère</b>.</li><li>Le volcan rejette de la <b>lave</b>, des <b>cendres</b> et des <b>gaz</b>.</li><li>En France : le <b>Piton de la Fournaise</b> (La Réunion), la <b>montagne Pelée</b> (Martinique), la <b>Soufrière</b> (Guadeloupe), la <b>Chaîne des Puys</b> (Auvergne), endormie.</li></ul><div class='encadre'><b>À retenir :</b> les volcans actifs sont surveillés par des observatoires.</div>",
+    "cm2": "<ul><li>Magma → chambre magmatique → <b>cheminée</b> → <b>cratère</b> ; en refroidissant, la lave devient une roche dure.</li><li><b>Éruption effusive</b> : lave fluide, longues coulées (souvent au Piton de la Fournaise).</li><li><b>Éruption explosive</b> : magma épais et riche en gaz, cendres et <b>nuées ardentes</b> (montagne Pelée).</li><li><b>8 mai 1902</b> : une nuée ardente de la montagne Pelée détruit Saint-Pierre (près de 28 000 morts).</li><li><b>1976</b> : éruption de la Soufrière, des dizaines de milliers d'habitants évacués.</li><li>Chaîne des Puys : <b>80 volcans</b> endormis depuis au moins 8 000 ans ; patrimoine mondial de l'Unesco depuis <b>2018</b>.</li></ul>"
+   }
+  },
+  "seismes": {
+   "competence": "Repérer des manifestations de l'activité interne de la Terre : le séisme (foyer, épicentre, ondes, sismographe, magnitude) ; savoir qu'on ne prévoit pas le jour d'un séisme (CM2).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Un séisme en coupe"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Les mots du séisme",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"Tableau du vocabulaire du séisme : foyer, épicentre, ondes, magnitude\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#1f4e79\"/><text x=\"65.5\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Mot</text><text x=\"245.5\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Ce que c'est</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >foyer</text><text x=\"135.9\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >là où la roche casse</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >épicentre</text><text x=\"135.9\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >surface, au-dessus du foyer</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >ondes</text><text x=\"135.9\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >vibrations du sol</text><rect x=\"0.5\" y=\"114.2\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >magnitude</text><text x=\"135.9\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >énergie libérée</text><line x1=\"130.9\" y1=\"0\" x2=\"130.9\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"144.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Le 11 novembre 2019, un séisme de magnitude 4,8 a endommagé la commune du Teil (Ardèche). Source : SDES."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>Poussées par les plaques, les roches <b>cassent d'un coup</b> le long d'une <b>faille</b> : c'est un <b>séisme</b>.</li><li>L'endroit où la roche casse est le <b>foyer</b> ; juste au-dessus, à la surface, c'est l'<b>épicentre</b>.</li><li>Des <b>ondes</b> partent du foyer et font vibrer le sol.</li><li>Le <b>sismographe</b> enregistre les vibrations.</li></ul><div class='encadre'><b>À retenir :</b> on sait <b>où</b> les séismes sont probables (par exemple aux Antilles), mais personne ne sait prévoir leur <b>jour</b>.</div>",
+    "cm2": "<ul><li>Séisme : cassure brusque des roches le long d'une <b>faille</b> ; <b>foyer</b> sous terre, <b>épicentre</b> à la surface.</li><li>Les <b>ondes sismiques</b> partent dans toutes les directions ; des <b>répliques</b>, plus faibles, peuvent suivre.</li><li>Le sismographe trace un <b>sismogramme</b> ; la <b>magnitude</b> mesure l'énergie libérée.</li><li><b>11 novembre 2019</b> : séisme de magnitude <b>4,8</b> au Teil (Ardèche).</li><li>Depuis 2011, la France compte <b>cinq zones de sismicité</b> ; la Guadeloupe et la Martinique sont entièrement en zone forte.</li></ul><div class='encadre'><b>À retenir :</b> si le sol tremble fort au bord de la mer, on s'éloigne de la côte et on monte sur une hauteur.</div>"
+   }
+  },
+  "prevention": {
+   "competence": "Définir la notion de risque naturel et identifier les mesures de prévention et de protection associées, à partir d'un exemple (séisme, éruption volcanique) (CM2).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Une carte des risques (village inventé)"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Les bons réflexes",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"Tableau des bons réflexes avant, pendant et après un séisme\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#1f4e79\"/><text x=\"62.6\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Quand ?</text><text x=\"242.6\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Le bon réflexe</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >avant</text><text x=\"130.2\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >fixer les meubles, repérer un abri</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >pendant</text><text x=\"130.2\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >s'abriter, protéger sa tête</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >après</text><text x=\"130.2\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >sortir par l'escalier</text><rect x=\"0.5\" y=\"114.2\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >au bord de la mer</text><text x=\"130.2\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >monter sur une hauteur</text><line x1=\"125.2\" y1=\"0\" x2=\"125.2\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"144.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Sources : préfectures du Puy-de-Dôme et de la Nièvre (consignes séisme). Comparer avec le plan de mise en sûreté de l'école."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>Il y a un <b>risque</b> quand un séisme ou une éruption peut toucher des personnes, des maisons ou des routes.</li><li>La <b>prévention</b> : on <b>surveille</b> (observatoires), on <b>informe</b> (cartes des risques), on <b>construit solidement</b>, on <b>s'entraîne</b>.</li><li>Pendant les secousses, je reste où je suis : je m'abrite sous une table solide, je protège ma tête, je m'éloigne des fenêtres.</li><li>Après, je sors calmement par l'escalier, sans ascenseur, et j'écoute les adultes.</li></ul><div class='encadre'><b>À retenir :</b> les risques existent, mais on sait s'y préparer.</div>",
+    "cm2": "<ul><li><b>Risque naturel</b> : un phénomène naturel peut toucher des personnes ou des biens.</li><li><b>Prévention</b> (avant) : surveiller jour et nuit, informer, construire solidement, s'entraîner ; une <b>carte des risques</b> aide les communes à décider où construire.</li><li><b>Protection</b> (pendant et après) : abris, évacuation, secours.</li><li>Les parents ne vont pas chercher leurs enfants : l'école les met en sécurité.</li><li>Pendant une éruption : suivre les ordres d'<b>évacuation</b> ; si des cendres tombent, rester à l'intérieur, fenêtres fermées.</li></ul><div class='encadre'><b>À retenir :</b> avant, pendant, après : chaque moment a ses bons réflexes.</div>"
+   }
+  }
+ }
+}

@@ -1,6 +1,6 @@
 /* Fichier GÉNÉRÉ par outils-pwa/maj-hors-ligne.py — ne pas modifier à la main.
    Liste des fichiers gardés hors connexion par sw.js (application installable). */
-self.VERSION_HORS_LIGNE = "625aa4e72e";
+self.VERSION_HORS_LIGNE = "c487dc0bbb";
 self.FICHIERS_CODE = [
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/index.html",
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/package-lock.json",
@@ -1182,7 +1182,13 @@ self.FICHIERS_CODE = [
 "tableau.html",
 "terre-active/assets/data/dialogues.json",
 "terre-active/assets/data/enigmes.json",
+"terre-active/assets/data/evaluations-embarquees.js",
+"terre-active/assets/data/evaluations.json",
+"terre-active/assets/data/lecons-a4.json",
 "terre-active/assets/data/lecons.json",
+"terre-active/css/print.css",
+"terre-active/evaluations-imprimables.html",
+"terre-active/lecons-imprimables.html",
 "tour-du-monde/assets/data/dialogues.json",
 "tour-du-monde/assets/data/evaluations.json",
 "tour-du-monde/assets/data/lecons-a4.json",

@@ -2,17 +2,17 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-11-27T06:03",
+"genere": "2026-12-01T18:38",
 "totaux": {
-"jeux": 24,
-"finis": 3,
+"jeux": 25,
+"finis": 6,
 "sensibles": 4,
-"images": 80,
-"videos": 87,
+"images": 63,
+"videos": 76,
 "sans_voix": 0,
-"a_verifier": 192,
+"a_verifier": 207,
 "sans_credit": 27,
-"en_cours": 21
+"en_cours": 19
 },
 "jeux": [
 {
@@ -28,11 +28,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 14,
 "images": 0,
-"videos": 2,
-"exemples": [
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 58,
 "lecons": "moyen-age-abbaye/lecons-imprimables.html",
@@ -48,10 +45,8 @@ var PRODUCTION = {
 ],
 "sans_credit": 2,
 "sensible": "",
-"etat": "en-cours",
-"manque": [
-"2 vidéos"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "chateau-fort",
@@ -107,14 +102,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 14,
 "images": 0,
-"videos": 5,
-"exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 54,
 "lecons": "station-meteo/lecons-imprimables.html",
@@ -127,10 +116,8 @@ var PRODUCTION = {
 ],
 "sans_credit": 0,
 "sensible": "",
-"etat": "en-cours",
-"manque": [
-"5 vidéos"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "objets-techniques",
@@ -145,14 +132,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 14,
 "images": 0,
-"videos": 5,
-"exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 53,
 "lecons": "objets-techniques/lecons-imprimables.html",
@@ -168,10 +149,8 @@ var PRODUCTION = {
 ],
 "sans_credit": 0,
 "sensible": "",
-"etat": "en-cours",
-"manque": [
-"5 vidéos"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "melanges",
@@ -404,21 +383,21 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 10,
+"images": 1,
 "videos": 5,
 "exemples": [
-"assets/images/decors/depart.webp",
 "assets/videos/transition-e1.mp4",
-"assets/images/decors/stand.webp",
 "assets/videos/transition-e2.mp4",
-"assets/images/decors/tableau.webp"
+"assets/videos/transition-e3.mp4",
+"assets/videos/transition-e4.mp4",
+"assets/videos/transition-e5.mp4"
 ]
 },
 "voix": 55,
 "lecons": "mouvement/lecons-imprimables.html",
 "evaluations": "mouvement/assets/data/evaluations.json",
-"affiche": "",
-"bande_annonce": "",
+"affiche": "mouvement/assets/images/affiche.jpg",
+"bande_annonce": "mouvement/assets/videos/bande-annonce.mp4",
 "a_verifier": 8,
 "points": [
 "Programme 2026, annexe 2",
@@ -430,11 +409,8 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"10 images",
-"5 vidéos",
-"affiche",
-"bande-annonce",
-"carte de l'accueil « médias en attente »"
+"1 image",
+"5 vidéos"
 ]
 },
 {
@@ -450,13 +426,9 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 5,
+"videos": 1,
 "exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
-"assets/videos/transition-e5.mp4"
+"assets/videos/transition-e4.mp4"
 ]
 },
 "voix": 54,
@@ -475,7 +447,7 @@ var PRODUCTION = {
 "sensible": "RELECTURE OBLIGATOIRE avant la classe (traite, esclavage)",
 "etat": "en-cours",
 "manque": [
-"5 vidéos"
+"1 vidéo"
 ]
 },
 {
@@ -490,14 +462,14 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 10,
+"images": 2,
 "videos": 5,
 "exemples": [
-"assets/images/decors/cale.webp",
 "assets/videos/transition-e1.mp4",
 "assets/images/decors/pont.webp",
 "assets/videos/transition-e2.mp4",
-"assets/images/decors/cartes.webp"
+"assets/videos/transition-e3.mp4",
+"assets/images/decors/rivage.webp"
 ]
 },
 "voix": 56,
@@ -516,7 +488,7 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"10 images",
+"2 images",
 "5 vidéos",
 "affiche",
 "bande-annonce",
@@ -576,27 +548,69 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 10,
+"images": 0,
 "videos": 5,
 "exemples": [
-"assets/images/decors/laboratoire.webp",
 "assets/videos/transition-e1.mp4",
-"assets/images/decors/aquarium.webp",
 "assets/videos/transition-e2.mp4",
-"assets/images/decors/galerie.webp"
+"assets/videos/transition-e3.mp4",
+"assets/videos/transition-e4.mp4",
+"assets/videos/transition-e5.mp4"
 ]
 },
 "voix": 49,
 "lecons": "immersifs/naissances-animaux/lecons-imprimables.html",
 "evaluations": "",
-"affiche": "",
-"bande_annonce": "",
+"affiche": "naissances-animaux/assets/images/affiche.jpg",
+"bande_annonce": "naissances-animaux/assets/videos/bande-annonce.mp4",
 "a_verifier": 6,
 "points": [
 "Place au programme 2026",
 "Rôle du blanc",
 "Requins",
 "« Une fécondation externe ne donne jamais un petit qui grandit dans le ventre de sa mère »"
+],
+"sans_credit": 0,
+"sensible": "",
+"etat": "en-cours",
+"manque": [
+"5 vidéos",
+"évaluations"
+]
+},
+{
+"id": "napoleon-republique",
+"num": "16",
+"titre": "Le Testament de l'Empereur",
+"icone": "🦅",
+"matiere": "Histoire",
+"annee": "B",
+"dossier": "napoleon-republique",
+"immersif": "immersifs/napoleon-republique",
+"grades": 5,
+"medias": {
+"attendus": 15,
+"images": 10,
+"videos": 5,
+"exemples": [
+"assets/images/decors/tuileries.webp",
+"assets/videos/transition-e1.mp4",
+"assets/images/decors/notre-dame.webp",
+"assets/videos/transition-e2.mp4",
+"assets/images/decors/bivouac.webp"
+]
+},
+"voix": 48,
+"lecons": "immersifs/napoleon-republique/lecons-imprimables.html",
+"evaluations": "",
+"affiche": "",
+"bande_annonce": "",
+"a_verifier": 7,
+"points": [
+"Programme",
+"Lus en ligne le 28/11/2026",
+"Non relus pendant la session",
+"Formulations à relire"
 ],
 "sans_credit": 0,
 "sensible": "",
@@ -768,8 +782,8 @@ var PRODUCTION = {
 ]
 },
 "voix": 56,
-"lecons": "immersifs/terre-active/lecons-imprimables.html",
-"evaluations": "",
+"lecons": "terre-active/lecons-imprimables.html",
+"evaluations": "terre-active/evaluations-imprimables.html",
 "affiche": "",
 "bande_annonce": "",
 "a_verifier": 10,
@@ -785,7 +799,6 @@ var PRODUCTION = {
 "manque": [
 "10 images",
 "5 vidéos",
-"évaluations",
 "affiche",
 "bande-annonce",
 "carte de l'accueil « médias en attente »"
@@ -914,7 +927,7 @@ var PRODUCTION = {
 "evaluations": "",
 "affiche": "mission-geo/assets/images/affiche.jpg",
 "bande_annonce": "mission-geo/assets/videos/bande-annonce.mp4",
-"a_verifier": 19,
+"a_verifier": 27,
 "points": [
 "Niveau de chaque séance au BO n° 22",
 "Libellés « BO » du README",

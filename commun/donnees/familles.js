@@ -113,6 +113,16 @@ var FAMILLES = {
     "empires": "expliquer comment des pays d'Europe se sont partagé l'Amérique et ont exploité leurs colonies"
    }
   },
+  "terre-active": {
+   "deroule": "Dans une station d'observation imaginaire de La Réunion, les élèves ont aidé cinq experts (scientifiques et une lieutenante de pompiers) à comprendre les volcans et les séismes et à préparer les bons réflexes.",
+   "lecons": {
+    "activite": "distinguer l'activité interne (volcans, séismes) et externe (tempêtes) de la Terre ; nommer croûte, manteau et noyau",
+    "plaques": "expliquer que la surface de la Terre est découpée en plaques qui bougent lentement, et à quoi sert une maquette",
+    "volcans": "décrire une éruption (magma, cheminée, cratère, lave) et citer des volcans français",
+    "seismes": "expliquer ce qu'est un séisme (faille, foyer, épicentre) et savoir qu'on ne peut pas en prévoir le jour",
+    "prevention": "définir le risque naturel et connaître les bons réflexes avant, pendant et après un séisme"
+   }
+  },
   "seconde-guerre": {
    "deroule": "Dans la cave de l'école d'un village imaginaire du Morvan, les élèves ont retrouvé un poste de radio clandestin et suivi cinq « fréquences », de 1938 à 1945, pour comprendre la Seconde Guerre mondiale en France.",
    "lecons": {

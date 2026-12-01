@@ -111,6 +111,9 @@ var LSU = {
   "grandes-explorations": {
    "epices": ["hg-rois", "~"], "techniques": ["hg-rois", "~"], "voyages": ["hg-localiser", "~"], "rencontres": ["hg-rois", "~"], "empires": ["hg-rois", "~"]
   },
+  "terre-active": {
+   "activite": ["sc-terre", "="], "plaques": ["sc-terre", "="], "volcans": ["sc-terre", "="], "seismes": ["sc-terre", "="], "prevention": ["sc-terre", "="]
+  },
   "seconde-guerre": {
    "montee": ["hg-guerres", "="], "defaite": ["hg-guerres", "="], "occupation": ["hg-guerres", "="], "resistance": ["hg-guerres", "="], "liberation": ["hg-guerres", "="]
   },

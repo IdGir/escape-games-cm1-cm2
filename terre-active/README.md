@@ -33,6 +33,12 @@ Une classe de Bourgogne est jumelée avec l'école de Bois-Clair, village (inven
 
 CM1 : 3 énigmes par salle (15) ; CM2 : 4 énigmes par salle (20). Repères en CM1 (mots, schémas, bons réflexes) ; dates et chiffres exacts en CM2 (2 900 km, 6 400 km, 8 mai 1902, 1976, 2018, magnitude 4,8 du Teil en 2019, cinq zones de sismicité).
 
+## Imprimer
+
+- **Leçons A4 illustrées** (CM1 / CM2, compétence du programme, schémas du jeu, tableaux, frise, lexique) : `lecons-imprimables.html`.
+- **Évaluations** (fiches préparatoires, QCM, vrai/faux, études de documents, corrigés à la fin) : `evaluations-imprimables.html`.
+- Ces deux pages s'ouvrent aussi depuis la variante immersive (page « Leçons A4 »). Salle 5 : comparer les consignes avec le plan de mise en sûreté de l'école.
+
 ## Solutions (générées depuis `assets/data/enigmes.json`)
 
 ### Salle 1 — La galerie de la Terre — Une planète active (mot : **ACTIVE**)
