@@ -274,7 +274,6 @@ var CATALOGUE = {
     "#d9a23a"
    ],
    "resume": "Le matin du Grand Prix des véhicules de l'école, le vent a dispersé les feuilles de mesure de Margaux : les commissaires retrouvent les cinq mots du coffre, de la distance à l'observateur, en passant par la durée, la vitesse et la trajectoire.",
-   "medias_en_attente": true,
    "prompt": "11-mouvement.md",
    "programme": [
     "st2026"
@@ -371,7 +370,6 @@ var CATALOGUE = {
     "#7fb3c8"
    ],
    "resume": "Une tempête a mélangé les fiches de la nurserie du zoo des Trois-Sources : les apprentis soigneurs retrouvent comment naît chaque animal, de la cellule à la naissance.",
-   "medias_en_attente": true,
    "prompt": "15-naissances-animaux.md",
    "programme": [
     "st2026"

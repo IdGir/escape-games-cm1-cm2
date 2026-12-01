@@ -1,6 +1,6 @@
 /* Fichier GÉNÉRÉ par outils-pwa/maj-hors-ligne.py — ne pas modifier à la main.
    Liste des fichiers gardés hors connexion par sw.js (application installable). */
-self.VERSION_HORS_LIGNE = "8fd9a0d8bc";
+self.VERSION_HORS_LIGNE = "625aa4e72e";
 self.FICHIERS_CODE = [
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/index.html",
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/package-lock.json",
@@ -1539,7 +1539,6 @@ self.IMAGES_JEUX = {
 "immersifs/mouvement/assets/images/personnages/hugo.webp",
 "immersifs/mouvement/assets/images/personnages/leonie.webp",
 "immersifs/mouvement/assets/images/personnages/margaux.webp",
-"immersifs/mouvement/assets/images/personnages/salome.webp",
 "immersifs/mouvement/assets/images/personnages/yanis.webp",
 "immersifs/mouvement/assets/images/ui/icone.svg",
 "immersifs/mouvement/assets/medias-depart/transition-e1.jpg",
@@ -1709,6 +1708,9 @@ self.IMAGES_JEUX = {
 "mission-geo/assets/images/s16-coeur.jpg",
 "mission-geo/assets/images/s16-intro.jpg"
 ],
+"mouvement": [
+"mouvement/assets/images/affiche.jpg"
+],
 "moyen-age-abbaye": [
 "moyen-age-abbaye/assets/images/affiche.jpg",
 "moyen-age-abbaye/assets/images/cartes/e1-2.jpg",
@@ -1727,6 +1729,9 @@ self.IMAGES_JEUX = {
 "moyen-age-abbaye/assets/images/personnages/anselme.png",
 "moyen-age-abbaye/assets/images/personnages/aude.png",
 "moyen-age-abbaye/assets/images/personnages/garin.png"
+],
+"naissances-animaux": [
+"naissances-animaux/assets/images/affiche.jpg"
 ],
 "objets-techniques": [
 "objets-techniques/assets/images/affiche.jpg",
