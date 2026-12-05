@@ -2,7 +2,7 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-05T20:42",
+"genere": "2026-12-05T21:00",
 "totaux": {
 "jeux": 25,
 "finis": 8,
@@ -10,7 +10,7 @@ var PRODUCTION = {
 "images": 50,
 "videos": 66,
 "sans_voix": 0,
-"a_verifier": 132,
+"a_verifier": 62,
 "sans_credit": 27,
 "en_cours": 17
 },
@@ -75,13 +75,8 @@ var PRODUCTION = {
 "evaluations": "chateau-fort/assets/data/evaluations.json",
 "affiche": "chateau-fort/assets/images/affiche.jpg",
 "bande_annonce": "chateau-fort/assets/videos/bande-annonce.mp4",
-"a_verifier": 9,
-"points": [
-"Libellé exact du programme",
-"Le cens",
-"Corvée",
-"Affranchissement des serfs"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -285,13 +280,8 @@ var PRODUCTION = {
 "evaluations": "alimentation/assets/data/evaluations.json",
 "affiche": "alimentation/assets/images/affiche.jpg",
 "bande_annonce": "alimentation/assets/videos/bande-annonce.mp4",
-"a_verifier": 18,
-"points": [
-"Colonne du programme",
-"Besoins en énergie",
-"Coureur cycliste",
-"Dents"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 7,
 "sensible": "",
 "etat": "fini",
@@ -318,13 +308,8 @@ var PRODUCTION = {
 "evaluations": "lumiere/assets/data/evaluations.json",
 "affiche": "lumiere/assets/images/affiche.jpg",
 "bande_annonce": "lumiere/assets/videos/bande-annonce.mp4",
-"a_verifier": 14,
-"points": [
-"Place de la lumière",
-"Salle 1",
-"Lunaison",
-"Ombre la plus courte vers 14 h en été"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "fini",
@@ -496,13 +481,8 @@ var PRODUCTION = {
 "evaluations": "electricite/evaluations-imprimables.html",
 "affiche": "electricite/assets/images/affiche.jpg",
 "bande_annonce": "electricite/assets/videos/bande-annonce.mp4",
-"a_verifier": 9,
-"points": [
-"Programme 2026 (BO n° 24 du 11 juin 2026) : l'électricité est en CM2, partie « Signaux » (",
-"RTE, Bilan électrique 2025 (repris par Connaissance des énergies) : production 547,5 TWh ;",
-"Réseau de transport RTE : environ 106 000 km de lignes, jusqu'à 400 000 V (Connaissance de",
-"Tension du secteur 230 V et pile plate 4,5 V (valeurs usuelles)"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "fini",
@@ -623,13 +603,8 @@ var PRODUCTION = {
 "evaluations": "vivant-ecosystemes/evaluations-imprimables.html",
 "affiche": "",
 "bande_annonce": "",
-"a_verifier": 10,
-"points": [
-"Place au programme (BO n° 24 du 11 juin 2026, annexe 2 « programme de sciences et technolo",
-"Repères chiffrés : Terre 4,56 milliards d'années, premières traces de vie environ 3,8 mill",
-"Écrevisse de Louisiane : originaire du sud des États-Unis et du nord du Mexique, introduit",
-"Frelon asiatique : premier signalement en 2004 en Lot-et-Garonne ; abeilles domestiques en"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -747,13 +722,8 @@ var PRODUCTION = {
 "evaluations": "terre-active/evaluations-imprimables.html",
 "affiche": "",
 "bande_annonce": "",
-"a_verifier": 10,
-"points": [
-"Montagne Pelée, 8 mai 1902",
-"Vitesse des plaques",
-"Islande et Japon",
-"Piton de la Fournaise « éruption effusive »"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -954,78 +924,6 @@ var PRODUCTION = {
 "priorite": 1
 },
 {
-"jeu": "alimentation",
-"titre": "Le Grand Repas du chef",
-"point": "Colonne du programme",
-"priorite": 2
-},
-{
-"jeu": "alimentation",
-"titre": "Le Grand Repas du chef",
-"point": "Besoins en énergie",
-"priorite": 2
-},
-{
-"jeu": "lumiere",
-"titre": "Le Phare de l'île Lumière",
-"point": "Place de la lumière",
-"priorite": 2
-},
-{
-"jeu": "lumiere",
-"titre": "Le Phare de l'île Lumière",
-"point": "Salle 1",
-"priorite": 2
-},
-{
-"jeu": "vivant-ecosystemes",
-"titre": "L'Expédition biodiversité",
-"point": "Place au programme (BO n° 24 du 11 juin 2026, annexe 2 « programme de sciences et technolo",
-"priorite": 2
-},
-{
-"jeu": "vivant-ecosystemes",
-"titre": "L'Expédition biodiversité",
-"point": "Repères chiffrés : Terre 4,56 milliards d'années, premières traces de vie environ 3,8 mill",
-"priorite": 2
-},
-{
-"jeu": "terre-active",
-"titre": "L'Observatoire des volcans",
-"point": "Montagne Pelée, 8 mai 1902",
-"priorite": 2
-},
-{
-"jeu": "terre-active",
-"titre": "L'Observatoire des volcans",
-"point": "Vitesse des plaques",
-"priorite": 2
-},
-{
-"jeu": "chateau-fort",
-"titre": "Le Secret du donjon",
-"point": "Libellé exact du programme",
-"priorite": 2
-},
-{
-"jeu": "chateau-fort",
-"titre": "Le Secret du donjon",
-"point": "Le cens",
-"priorite": 2
-},
-{
-"jeu": "electricite",
-"titre": "La Centrale en panne",
-"point": "Programme 2026 (BO n° 24 du 11 juin 2026) : l'électricité est en CM2, partie « Signaux » (",
-"priorite": 2
-},
-{
-"jeu": "electricite",
-"titre": "La Centrale en panne",
-"point": "RTE, Bilan électrique 2025 (repris par Connaissance des énergies) : production 547,5 TWh ;",
-"priorite": 2
-},
-{
 "jeu": "reproduction",
 "titre": "Le Jardin de la vie",
 "point": "Place dans le programme",
@@ -1107,6 +1005,42 @@ var PRODUCTION = {
 "jeu": "naissances-animaux",
 "titre": "La Nurserie du zoo",
 "point": "Rôle du blanc",
+"priorite": 2
+},
+{
+"jeu": "moyen-age-abbaye",
+"titre": "Le Manuscrit de l'abbaye",
+"point": "Citations adaptées",
+"priorite": 2
+},
+{
+"jeu": "moyen-age-abbaye",
+"titre": "Le Manuscrit de l'abbaye",
+"point": "Arcs brisés en Bourgogne romane",
+"priorite": 2
+},
+{
+"jeu": "objets-techniques",
+"titre": "L'Atelier de l'inventeur",
+"point": "Texte officiel du nouveau programme",
+"priorite": 2
+},
+{
+"jeu": "objets-techniques",
+"titre": "L'Atelier de l'inventeur",
+"point": "Intitulés du nouveau programme",
+"priorite": 2
+},
+{
+"jeu": "station-meteo",
+"titre": "La Station météo disparue",
+"point": "Sciences et technologie, cycles 2 et 3 : Arrêté du 5 juin 2026 — BO n° 24 du 11 juin 2026",
+"priorite": 2
+},
+{
+"jeu": "melanges",
+"titre": "Le Laboratoire de Madame Mélange",
+"point": "Sciences et technologie, cycles 2 et 3 : Arrêté du 5 juin 2026 — BO n° 24 du 11 juin 2026",
 "priorite": 2
 }
 ]
