@@ -2,7 +2,7 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-05T19:17",
+"genere": "2026-12-05T20:42",
 "totaux": {
 "jeux": 25,
 "finis": 8,
@@ -10,7 +10,7 @@ var PRODUCTION = {
 "images": 50,
 "videos": 66,
 "sans_voix": 0,
-"a_verifier": 180,
+"a_verifier": 132,
 "sans_credit": 27,
 "en_cours": 17
 },
@@ -353,13 +353,8 @@ var PRODUCTION = {
 "evaluations": "etats-matiere/assets/data/evaluations.json",
 "affiche": "etats-matiere/assets/images/affiche.jpg",
 "bande_annonce": "etats-matiere/assets/videos/bande-annonce.mp4",
-"a_verifier": 13,
-"points": [
-"Niveau",
-"L'air",
-"Cycle de l'eau",
-"Vocabulaire"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "Formulations sensibles à relire",
 "etat": "en-cours",
@@ -429,13 +424,8 @@ var PRODUCTION = {
 "evaluations": "traite-colonies/assets/data/evaluations.json",
 "affiche": "traite-colonies/assets/images/affiche.jpg",
 "bande_annonce": "traite-colonies/assets/videos/bande-annonce.mp4",
-"a_verifier": 10,
-"points": [
-"Loi d'abrogation du Code noir (2026)",
-"Code noir, contenu",
-"Bordeaux",
-"Le Havre, La Rochelle, Saint-Malo, Honfleur"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 1,
 "sensible": "RELECTURE OBLIGATOIRE avant la classe (traite, esclavage)",
 "etat": "fini",
@@ -677,13 +667,8 @@ var PRODUCTION = {
 "evaluations": "grande-guerre/evaluations-imprimables.html",
 "affiche": "",
 "bande_annonce": "",
-"a_verifier": 15,
-"points": [
-"Ministère des Armées, Chemins de mémoire, « Un deuil national » : « près de 1,4 millions d",
-"Chemins de mémoire, « 1916. Les batailles de Verdun et de la Somme » : Verdun du 21 févrie",
-"Chemins de mémoire, « 11 novembre, journée nationale de commémoration » : armistice signé",
-"Musée de l'Armée, fiche « L'affiche de mobilisation » (2025) : affiche découverte le 1er a"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "RELECTURE OBLIGATOIRE avant la classe (Première Guerre mondiale)",
 "etat": "en-cours",
@@ -722,13 +707,8 @@ var PRODUCTION = {
 "evaluations": "seconde-guerre/evaluations-imprimables.html",
 "affiche": "",
 "bande_annonce": "",
-"a_verifier": 10,
-"points": [
-"Programme",
-"Chiffres lus en ligne le 21/11/2026",
-"Dates non relues dans une source officielle pendant la session",
-"Cartes d'alimentation (énigme 3-1)"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "RELECTURE OBLIGATOIRE avant la classe (Seconde Guerre mondiale, persécutions)",
 "etat": "en-cours",
@@ -986,18 +966,6 @@ var PRODUCTION = {
 "priorite": 2
 },
 {
-"jeu": "grande-guerre",
-"titre": "Les Lettres du poilu",
-"point": "Ministère des Armées, Chemins de mémoire, « Un deuil national » : « près de 1,4 millions d",
-"priorite": 2
-},
-{
-"jeu": "grande-guerre",
-"titre": "Les Lettres du poilu",
-"point": "Chemins de mémoire, « 1916. Les batailles de Verdun et de la Somme » : Verdun du 21 févrie",
-"priorite": 2
-},
-{
 "jeu": "lumiere",
 "titre": "Le Phare de l'île Lumière",
 "point": "Place de la lumière",
@@ -1010,30 +978,6 @@ var PRODUCTION = {
 "priorite": 2
 },
 {
-"jeu": "etats-matiere",
-"titre": "La Fabrique des états",
-"point": "Niveau",
-"priorite": 2
-},
-{
-"jeu": "etats-matiere",
-"titre": "La Fabrique des états",
-"point": "L'air",
-"priorite": 2
-},
-{
-"jeu": "traite-colonies",
-"titre": "Les Archives du port",
-"point": "Loi d'abrogation du Code noir (2026)",
-"priorite": 2
-},
-{
-"jeu": "traite-colonies",
-"titre": "Les Archives du port",
-"point": "Code noir, contenu",
-"priorite": 2
-},
-{
 "jeu": "vivant-ecosystemes",
 "titre": "L'Expédition biodiversité",
 "point": "Place au programme (BO n° 24 du 11 juin 2026, annexe 2 « programme de sciences et technolo",
@@ -1043,18 +987,6 @@ var PRODUCTION = {
 "jeu": "vivant-ecosystemes",
 "titre": "L'Expédition biodiversité",
 "point": "Repères chiffrés : Terre 4,56 milliards d'années, premières traces de vie environ 3,8 mill",
-"priorite": 2
-},
-{
-"jeu": "seconde-guerre",
-"titre": "Radio Londres",
-"point": "Programme",
-"priorite": 2
-},
-{
-"jeu": "seconde-guerre",
-"titre": "Radio Londres",
-"point": "Chiffres lus en ligne le 21/11/2026",
 "priorite": 2
 },
 {
@@ -1127,6 +1059,54 @@ var PRODUCTION = {
 "jeu": "grandes-explorations",
 "titre": "La Caravelle du capitaine",
 "point": "Prise de Tenochtitlan en 1521 (13 août) ; capture d'Atahualpa par Pizarro en 1532 ; Tenoch",
+"priorite": 2
+},
+{
+"jeu": "napoleon-republique",
+"titre": "Le Testament de l'Empereur",
+"point": "Programme",
+"priorite": 2
+},
+{
+"jeu": "napoleon-republique",
+"titre": "Le Testament de l'Empereur",
+"point": "Lus en ligne le 28/11/2026",
+"priorite": 2
+},
+{
+"jeu": "versailles",
+"titre": "De l'édit de Nantes à Versailles",
+"point": "« Paris vaut bien une messe » et « L'État, c'est moi » ne sont jamais attribuées dans le j",
+"priorite": 2
+},
+{
+"jeu": "versailles",
+"titre": "De l'édit de Nantes à Versailles",
+"point": "La phrase de Saint-Simon (« avec un almanach et une montre… ») est citée d'après le châtea",
+"priorite": 2
+},
+{
+"jeu": "renaissance",
+"titre": "L'Atelier de Léonard à Amboise",
+"point": "Les personnages qui parlent sont inventés (Tommaso, Maître Jacquet, Dame Hélène, Colombe,",
+"priorite": 2
+},
+{
+"jeu": "renaissance",
+"titre": "L'Atelier de Léonard à Amboise",
+"point": "Les pages « dispersées par le vent » et le carnet complété sont une fiction ; les carnets",
+"priorite": 2
+},
+{
+"jeu": "naissances-animaux",
+"titre": "La Nurserie du zoo",
+"point": "Place au programme 2026",
+"priorite": 2
+},
+{
+"jeu": "naissances-animaux",
+"titre": "La Nurserie du zoo",
+"point": "Rôle du blanc",
 "priorite": 2
 }
 ]
