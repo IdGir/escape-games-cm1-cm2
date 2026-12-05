@@ -696,6 +696,7 @@ var CATALOGUE = {
    ],
    "competences": "L'organisation du territoire français (P1) ; les inégalités dans le monde (P2) ; se nourrir (P3-P4) ; les usages de l'eau douce (P4-P5). 16 séances sur l'année.",
    "dossier": "mission-geo",
+   "immersif": "immersifs/mission-geo",
    "icone": "🗺️",
    "toutelannee": true,
    "couleurs": [

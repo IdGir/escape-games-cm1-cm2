@@ -1,0 +1,56 @@
+{
+  "name": "Alerter en cas d'erreur Escape Games",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "err-trigger-1",
+      "name": "Capturer l'erreur",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "fromEmail": "escape-games@votre-domaine.fr",
+        "toEmail": "votre.email@exemple.fr",
+        "subject": "=[Escape Games] Erreur workflow : {{ $json.workflow.name }}",
+        "emailFormat": "text",
+        "text": "=Un workflow Escape Games a rencontré une erreur :\n\n- Workflow : {{ $json.workflow.name }}\n- Nœud : {{ $json.execution.lastNodeExecuted }}\n- Message : {{ $json.execution.error.message }}\n- Exécution : {{ $json.execution.url }}\n"
+      },
+      "id": "err-mail-1",
+      "name": "Envoyer l'alerte par e-mail",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [520, 300],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "smtp": {
+          "id": "",
+          "name": "SMTP Escape Games (à sélectionner)"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Capturer l'erreur": {
+      "main": [
+        [
+          {
+            "node": "Envoyer l'alerte par e-mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Paris"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

@@ -117,6 +117,27 @@ Même chaîne : `python mission-geo/tests/donnees/construire-immersif.py` recons
 - Points à relire : `A-VERIFIER.md`, points 20 à 27.
 - Non fait : voix mp3, médias, intégration au catalogue ; P5 (séances 14 à 16, piste finale et coffre).
 
+## 3 quater. Étape P5 faite (02/12/2026) : séances 14 à 16, piste finale et coffre
+
+Même chaîne : `python mission-geo/tests/donnees/construire-immersif.py` reconstruit désormais les **16 séances complètes** (64 énigmes, 5 grades, 16 leçons).
+
+| Ajout | Fichier |
+|---|---|
+| Escales 14 à 16 (trajet de l'eau, usages de l'eau douce, conflits d'usage et piste finale) | `gen_escales.py` (E14 à E16), `fiches.py` (`LECON_TRAJET`, `LECON_USAGES`, `LECON_SECHERESSE`) |
+| Schémas SVG par script (cours d'eau, paysage des usages, graphique des parts %) | `schemas.py` (`cours_eau`, `paysage_eau`, `usages_eau`) |
+| Grades Découverte, Géographe, Chef de mission | `grades/mission_geo_s14.py` … `_s16.py` ; voix, portraits, guides (`claire`, `lucas`, `samira`) dans `mission_geo_theme.py` |
+| Narration, indices 14 à 16, coffre définitif (16 mots) et dénouement complet | `narration/mission-geo.json`, `construire-immersif.py` |
+
+- Personnages inventés : Claire (hydrologue sur le bassin de la Seine), Lucas (agent à l'agence de l'eau de Toulouse), Samira (agente dans le Var).
+- Mots du coffre (16) : COMMUNE … MASSIFS, **DÉBIT, USAGES, PRIORITÉ**.
+- Piste finale : les 6 faits désignent le **Mexique**, les 10 nombres donnent la case **(colonne 2, ligne 2)** aux calanques de Piana (Corse) et le code du cadenas **35** (ressource secrète : l'eau douce).
+- Tests : `test-immersif.js` **1 784 vérifications réussies (0 échec)** ; `test-reprise.js` **19 vérifications réussies** ; version classique `test-jeu.js` **985 vérifications réussies (0 échec)**.
+- Points à relire : `A-VERIFIER.md`, points 28 à 31.
+- **Clôture et intégration (03/12/2026)** :
+  - Voix Edge : 181/181 répliques générées (16 personnages, `claire` → `fr-CA-SylvieNeural`, `samira` → `fr-FR-EloiseNeural`).
+  - Médias : 16/16 décors validés Strate 3 (13 Wikimedia Commons dont 5 remplacements + 3 internes), 16/16 vidéos de transition locales `ffmpeg` (720p H.264, 0 anachronisme, crédits hérités), 9/16 portraits internes (`atlas` à `aminata` ; les 7 derniers restent sur leur portrait dessiné de secours jusqu'au reset du quota interne).
+  - Intégration : `immersifs/mission-geo` activé par défaut dans `commun/donnees/catalogue.js`, `index.html`, `README.md`, `commun/donnees/production.js` et `sw-fichiers.js` (la version classique `mission-geo/` reste accessible et intacte).
+
 ## 4. Plan des prochaines conversations (une période à la fois)
 
 1. ~~**P1 (séances 1 à 5)**~~ (fait, voir § 3) : script `mission-geo/tests/donnees/gen_escales.py` (lit `js/donnees/*.js` par Node, écrit
@@ -124,7 +145,7 @@ Même chaîne : `python mission-geo/tests/donnees/construire-immersif.py` recons
    Atlas, mot « séance »), grades `vingt-mille-lieues/outils/immersif/grades/mission_geo_s1..s5.py`, narration,
    `migrer-jeu.py mission-geo --theme …`, `appliquer-grades.py`, `appliquer-narration.py`, `finir-jeu.py`,
    lecture d'une partie importée (§ 1), tests `test-immersif.js`.
-2. ~~**P2 (6 à 8)**~~ (fait, voir § 3 bis), 3. ~~**P3-P4 (9 à 13)**~~ (fait, voir § 3 ter), 4. **P5 (14 à 16) + piste finale et coffre**. Pour chaque période : ajouter les salles à `gen_escales.py`
+2. ~~**P2 (6 à 8)**~~ (fait, voir § 3 bis), 3. ~~**P3-P4 (9 à 13)**~~ (fait, voir § 3 ter), 4. ~~**P5 (14 à 16) + piste finale et coffre**~~ (fait, voir § 3 quater). Pour chaque période : ajouter les salles à `gen_escales.py`
    (E6…), les leçons et phrases à `fiches.py`, `mission_geo_s6.py`…, la narration, `GUIDES` et `PERIODES`, `INDICES` dans `construire-immersif.py`,
    puis relancer `construire-immersif.py`. Le coffre s'ouvre provisoirement après la dernière séance construite (aujourd'hui la 8 ; phrase-bilan dans `construire-immersif.py`).
 5. Leçons A4 (les 16 leçons existent : textes courts dans `outils-lecons/textes/mission-geo.json`), évaluations

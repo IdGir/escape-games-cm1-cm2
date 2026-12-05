@@ -5,7 +5,7 @@
 Sortie par défaut : vingt-mille-lieues/outils/immersif/sources/mission-geo/assets/data/ (enigmes.json, dialogues.json, lecons.json),
 lue ensuite par migrer-jeu.py. La version classique (mission-geo/js/donnees/*.js) n'est ni lue ni modifiée par le jeu immersif :
 ce script en reprend les activités, transformées en énigmes corrigeables (voir mission-geo/REFONTE-IMMERSIVE.md, § 2).
-Une escale = une séance (séance N ↔ escale N). Étape P1 : séances 1 à 5 (période 1, « L'organisation du territoire français ») ; étape P2 : séances 6 à 8 (littoral touristique, inégalités dans le monde) ; étapes P3-P4 : séances 9 à 13 (se nourrir : pratiques alimentaires, produits, chaîne de production, kilomètres alimentaires ; fleuves et massifs).
+Une escale = une séance (séance N ↔ escale N). Étape P1 : séances 1 à 5 (période 1, « L'organisation du territoire français ») ; étape P2 : séances 6 à 8 (littoral touristique, inégalités dans le monde) ; étapes P3-P4 : séances 9 à 13 (se nourrir : pratiques alimentaires, produits, chaîne de production, kilomètres alimentaires ; fleuves et massifs) ; étape P5 : séances 14 à 16 (trajet de l'eau, usages de l'eau douce, conflits d'usage et piste finale).
 Les phrases des fiches viennent de fiches.py (reprises mot pour mot par les justifications des grades Géographe et Chef de mission).
 """
 import json, os, sys
@@ -871,6 +871,199 @@ E13 = [
                          {"libelle": "Altitude du mont Blanc, en mètres (arrondie)", "valeur": "4807", "longueur": 4}]}),
 ]
 
+SRC14 = LIVRET.format(n=14) + " ; " + BO2 + " ; schéma dessiné par script (mission-geo/js/cartes.js)"
+E14 = [
+    E("14-1", "D'amont en aval de la Seine", "ordre",
+      {"cm1": "Claire, hydrologue sur le bassin de la Seine, a mélangé ses cinq photos du fleuve. Remets ces paysages dans l'ordre, de la source jusqu'à la mer.",
+       "cm2": "Remets ces cinq paysages de la Seine dans l'ordre, de l'amont vers l'aval (de la source jusqu'à la mer)."},
+      SRC14,
+      "D'amont en aval, on passe de la source aménagée au petit village traversé par la rivière, puis à la Seine à Paris sous la tour Eiffel, à l'estuaire et ses digues près du Havre, et enfin à l'embouchure face à la mer.",
+      {"cm1": ["La source est tout au début, où l'eau sort du sol.", "Paris se trouve au milieu du parcours.", "L'embouchure face à la mer est tout à la fin."],
+       "cm2": ["Amont = vers la source ; aval = vers la mer.", "L'estuaire près du Havre précède l'embouchure face à la mer.", "Le petit village est en amont de Paris."]},
+      "l14",
+      cm1=ordre(["La source aménagée, où l'eau sort du sol", "Un petit village traversé par la rivière", "La Seine à Paris, sous la tour Eiffel",
+                 "L'estuaire et ses digues, près du Havre", "L'embouchure à marée basse, face à la mer"]),
+      cm2=ordre(["La source aménagée, où l'eau sort du sol", "Un petit village traversé par la rivière", "La Seine à Paris, sous la tour Eiffel",
+                 "L'estuaire et ses digues, près du Havre", "L'embouchure à marée basse, face à la mer"])),
+    E("14-2", "Les mots du cours d'eau", "association",
+      {"cm1": "Claire emploie des mots précis pour décrire la rivière. Relie chaque définition au mot qui convient.",
+       "cm2": "Relie chaque définition au mot exact du vocabulaire du cours d'eau."},
+      SRC14,
+      "L'amont est la partie vers la source ; l'aval, vers l'embouchure ; un méandre est une courbe ; un affluent se jette dans un autre cours d'eau ; l'estuaire est la zone où l'eau douce se mélange à l'eau salée ; la berge borde le cours d'eau ; l'embouchure est la partie finale qui rejoint la mer.",
+      {"cm1": ["« Amont » rappelle « montagne » : c'est vers la source.", "Un méandre est une courbe.", "L'estuaire mélange eau douce et eau salée."],
+       "cm2": ["La berge est la bande de terre qui borde l'eau.", "L'embouchure peut être un estuaire ou un delta.", "Un affluent se jette dans un autre cours d'eau."]},
+      "l14",
+      cm1={"paires": [{"g": "Partie du cours d'eau vers la source", "d": "l'amont"}, {"g": "Partie du cours d'eau vers l'embouchure", "d": "l'aval"},
+                      {"g": "Courbe formée par un cours d'eau", "d": "un méandre"}, {"g": "Cours d'eau qui se jette dans un autre", "d": "un affluent"},
+                      {"g": "Zone où l'eau douce se mélange à l'eau salée", "d": "un estuaire"}]},
+      cm2={"paires": [{"g": "Partie du cours d'eau comprise entre un point et la source", "d": "l'amont"}, {"g": "Partie comprise entre un point et l'embouchure", "d": "l'aval"},
+                      {"g": "Courbe formée par un cours d'eau", "d": "un méandre"}, {"g": "Cours d'eau qui se jette dans un autre", "d": "un affluent"},
+                      {"g": "Zone où l'eau douce se mélange à l'eau salée", "d": "un estuaire"}, {"g": "Bande de terre qui borde un cours d'eau", "d": "la berge"},
+                      {"g": "Partie finale d'un fleuve qui se jette dans la mer", "d": "l'embouchure"}]}),
+    E("14-3", "Sur le schéma du cours d'eau", "plan",
+      {"cm1": "Claire déplie sa vue d'ensemble d'un cours d'eau. Place chaque étiquette sur le bon repère." + S.cours_eau([1, 2, 3, 5, 7]),
+       "cm2": "Place les neuf mots sur leurs repères, de l'amont jusqu'à la mer." + S.cours_eau(range(9))},
+      SRC14,
+      "En partant du haut : amont, la source, un torrent, un méandre, une confluence (où deux cours d'eau se rejoignent), un affluent (celui qui arrive), aval, l'estuaire et la mer.",
+      {"cm1": ["La source est en haut, où l'eau sort du sol.", "Un méandre est une courbe de la rivière.", "L'estuaire est juste avant la mer."],
+       "cm2": ["La confluence est le point où deux cours d'eau se rejoignent.", "L'affluent est le cours d'eau secondaire qui arrive.", "Amont est en haut, aval en bas."]},
+      "l14",
+      cm1=plan("Vue d'ensemble d'un cours d'eau", [(f"Repère {i + 1}", S.COURS_EAU[k][0]) for i, k in enumerate([1, 2, 3, 5, 7])], colonnes=2),
+      cm2=plan("Vue d'ensemble d'un cours d'eau", [(f"Repère {i + 1}", S.COURS_EAU[i][0]) for i in range(9)], colonnes=3)),
+    E("14-4", "Le débit du fleuve", "qcm",
+      "Claire te pose trois questions pour vérifier que tu maîtrises le vocabulaire et le débit d'un fleuve.",
+      SRC14,
+      "Le débit augmente vers l'aval parce que le fleuve reçoit l'eau de ses affluents. L'embouchure peut être un estuaire simple ou un delta ramifié. Les dix mots étudiés donnent l'indice 10 pour le carnet.",
+      {"cm2": ["Chaque affluent apporte de l'eau supplémentaire au fleuve.", "Un delta a plusieurs bras ; un estuaire est une embouchure simple.", "Compte les mots clés : source, torrent, amont, aval, affluent, confluence, méandre, berge, embouchure, estuaire."]},
+      "l14", niveaux=["CM2"],
+      commun=qcm([("Pourquoi le débit d'un fleuve augmente-t-il quand on descend vers l'aval ?",
+                   ["parce qu'il reçoit l'eau de ses affluents", "parce que l'eau coule toujours plus vite", "parce qu'il pleut uniquement près de la mer", "parce que le lit se rétrécit"], 0,
+                   "Chaque affluent apporte de l'eau supplémentaire."),
+                  ("Quelles sont les deux formes possibles d'une embouchure ?",
+                   ["un estuaire simple ou un delta ramifié", "une source ou un torrent", "une berge ou un méandre", "une confluence ou un affluent"], 0,
+                   "Estuaire simple (comme la Seine) ou delta ramifié (comme le Rhône)."),
+                  ("Combien de mots du vocabulaire du cours d'eau as-tu étudiés pour ton carnet ?",
+                   ["10", "4", "6", "15"], 0, "Dix mots : c'est la valeur de l'indice cœur.")])),
+]
+
+SRC15 = LIVRET.format(n=15) + " ; " + BO2 + " ; schéma dessiné par script (mission-geo/js/cartes.js)"
+DOC_USAGES15 = doc("Statistiques de l'agence de l'eau (Toulouse).",
+                   "Consommation moyenne quotidienne d'un Français : 150 L par jour (bain et douche 58,5 L ; sanitaires 30 L ; lave-linge 18 L ; vaisselle 15 L ; lavage voiture 9 L ; arrosage 9 L ; cuisine 9 L ; boisson 1,5 L). "
+                   "Part des usages de l'eau douce en France : agricole 48 %, domestique 24 % (environ un quart), énergétique 22 %, industriel 6 %.")
+E15 = [
+    E("15-1", "Qui consomme l'eau douce ?", "association",
+      {"cm1": "À Toulouse, Lucas te montre le graphique de l'agence de l'eau. Relie chaque usage de l'eau à ce qu'il recouvre." + S.usages_eau(),
+       "cm2": "Lis le graphique de l'agence de l'eau, puis relie chaque usage à sa part ou à son exemple." + S.usages_eau()},
+      SRC15,
+      "L'usage agricole (irrigation des champs) représente 48 % ; l'usage domestique (boisson, hygiène, sanitaires, ménage) 24 % ; l'usage énergétique (centrales) 22 % ; l'usage industriel (usines, refroidissement) 6 % ; l'usage lié aux loisirs regroupe piscines et stations de ski.",
+      {"cm1": ["L'agriculture arrose les champs : c'est la plus grande barre.", "Domestique vient du mot maison : boire, se laver, cuisiner.", "Industriel concerne les usines."],
+       "cm2": ["Regarde les pourcentages au bout de chaque barre.", "48 %, c'est presque la moitié.", "L'usage lié aux loisirs ne figure pas parmi les quatre grandes barres."]},
+      "l15",
+      cm1={"paires": [{"g": "Usage agricole (48 %)", "d": "irrigation des champs"}, {"g": "Usage domestique (24 %)", "d": "boisson, hygiène et ménage"},
+                      {"g": "Usage énergétique (22 %)", "d": "centrales hydroélectriques et refroidissement"}, {"g": "Usage industriel (6 %)", "d": "lavage et refroidissement dans les usines"}]},
+      cm2={"paires": [{"g": "Usage agricole", "d": "48 % — irrigation des cultures"}, {"g": "Usage domestique", "d": "24 % — boisson, hygiène, sanitaires"},
+                      {"g": "Usage énergétique", "d": "22 % — centrales hydroélectriques et thermiques"}, {"g": "Usage industriel", "d": "6 % — lavage, chaudières, usines"},
+                      {"g": "Usage lié aux loisirs", "d": "piscines, patinoires, stations de ski"}]}),
+    E("15-2", "Le trajet de l'eau consommée", "ordre",
+      {"cm1": "Lucas a mélangé les étapes du trajet de l'eau du robinet. Remets ces cinq étapes dans l'ordre.",
+       "cm2": "Remets dans l'ordre les sept étapes du trajet de l'eau consommée, du prélèvement au rejet dans la nature."},
+      SRC15,
+      "On prélève l'eau dans la rivière ou la nappe, on la rend potable, on la stocke dans un château d'eau, on la distribue aux habitations, puis on collecte les eaux usées, on les nettoie à la station d'épuration et on rejette l'eau épurée dans le milieu naturel.",
+      {"cm1": ["On commence par prélever l'eau dans la rivière ou la nappe.", "Il faut la rendre potable avant de la distribuer.", "La station d'épuration nettoie les eaux usées avant le rejet."],
+       "cm2": ["Prélèvement → potabilisation → stockage → distribution.", "Après l'utilisation, on collecte les eaux usées.", "Le rejet dans le milieu naturel est la toute dernière étape."]},
+      "l15",
+      cm1=ordre(["Prélèvement dans la rivière ou dans la nappe", "Potabilisation dans l'usine d'eau potable", "Distribution jusqu'aux habitations",
+                 "Traitement des eaux usées à la station d'épuration", "Rejet de l'eau épurée dans le milieu naturel"]),
+      cm2=ordre(["Prélèvement dans la rivière ou dans la nappe", "Potabilisation dans l'usine d'eau potable", "Stockage dans le château d'eau",
+                 "Distribution jusqu'aux habitations", "Collecte des eaux usées", "Traitement à la station d'épuration",
+                 "Rejet de l'eau épurée dans le milieu naturel"])),
+    E("15-3", "Où va cette eau ?", "plan",
+      {"cm1": "Lucas déplie le schéma de la vallée. Place chaque usage de l'eau sur le bon repère." + S.paysage_eau([0, 1, 2, 3]),
+       "cm2": "Place les cinq usages de l'eau au bon endroit sur le paysage." + S.paysage_eau(range(5))},
+      SRC15,
+      "L'usage domestique se situe dans la ville et les maisons, l'usage agricole dans les champs, l'usage industriel à l'usine, l'usage énergétique au barrage en bas de la vallée et l'usage lié aux loisirs en montagne et sur les équipements de détente.",
+      {"cm1": ["L'usage énergétique se trouve au niveau du barrage, en bas.", "L'usage agricole correspond aux champs cultivés.", "L'usage domestique est du côté des maisons."],
+       "cm2": ["Le barrage produit de l'électricité : usage énergétique.", "Les champs irrigués : usage agricole.", "L'usine à droite : usage industriel."]},
+      "l15",
+      cm1=plan("Les usages de l'eau dans le paysage", [(f"Repère {i + 1}", S.PAYSAGE_EAU[i][0]) for i in range(4)], colonnes=2),
+      cm2=plan("Les usages de l'eau dans le paysage", [(f"Repère {i + 1}", S.PAYSAGE_EAU[i][0]) for i in range(5)], colonnes=2)),
+    E("15-4", "Les chiffres de l'agence", "code",
+      "Lucas te demande de relever trois chiffres clés dans le dossier de l'agence de l'eau, puis d'ouvrir le cadenas." + DOC_USAGES15,
+      SRC15,
+      "Un Français consomme en moyenne 150 L d'eau par jour ; l'usage domestique représente 24 % de l'eau douce consommée en France (environ un quart) ; l'usage agricole représente 48 %.",
+      {"cm2": ["Lis la consommation moyenne quotidienne d'un Français dans le dossier.", "Le pourcentage de l'usage domestique est aussi l'indice carré du carnet.", "L'agriculture représente près de la moitié : 48 %."]},
+      "l15", niveaux=["CM2"],
+      commun={"champs": [{"libelle": "Consommation moyenne d'un Français (litres par jour)", "valeur": "150", "longueur": 3},
+                         {"libelle": "Pourcentage de l'usage domestique", "valeur": "24", "longueur": 2},
+                         {"libelle": "Pourcentage de l'usage agricole", "valeur": "48", "longueur": 2}]}),
+]
+
+SRC16 = LIVRET.format(n=16) + " ; " + BO2
+DOC_PREFET16 = doc("Arrêté préfectoral simplifié — sécheresse dans le Var (alerte renforcée).",
+                   "L'eau potable pour la consommation humaine est prioritaire. "
+                   "AUTORISÉ : boire et cuisiner ; abreuver les animaux d'élevage ; lutter contre un incendie. "
+                   "AUTORISÉ AVEC RESTRICTIONS : arroser les cultures (la nuit) ; faire fonctionner une usine. "
+                   "INTERDIT : arroser son jardin ou sa pelouse ; remplir une piscine privée ; laver sa voiture chez soi ; nettoyer terrasses et façades ; loisirs nautiques.")
+DOC_CARNET16 = doc("Les dix nombres de ton carnet de mission.",
+                   "Étoile = 5 · Cercle = 7 · Nuage = 7 · Pentagone = 4 · Trapèze = 15 · Goutte = 5 · Hexagone = 4 · Losange = 6 · Cœur = 10 · Carré = 24. "
+                   "Formules de la piste finale : Colonne = Nuage − Étoile ; "
+                   "Ligne = Carré − Trapèze − Cœur + Losange − Hexagone + Goutte − Pentagone ; "
+                   "Code du cadenas = Cercle × Étoile.")
+E16 = [
+    E("16-1", "L'arrêté du préfet", "tri",
+      {"cm1": "Dans le Var, la rivière est à sec. Lis l'arrêté du préfet, puis range chaque usage dans la bonne colonne." + DOC_PREFET16,
+       "cm2": "Lis l'arrêté préfectoral, puis range les dix usages selon la décision du préfet." + DOC_PREFET16},
+      SRC16,
+      "Sont autorisés : boire et cuisiner, abreuver les animaux d'élevage, lutter contre un incendie. Sont autorisés avec restrictions : arroser les cultures, faire fonctionner une usine. Sont interdits : jardin, piscine privée, lavage de voiture chez soi, nettoyage de terrasse et loisirs nautiques.",
+      {"cm1": ["Boire, les animaux et les incendies restent toujours autorisés.", "Les cultures et les usines ont des restrictions.", "Le jardin et la piscine sont interdits."],
+       "cm2": ["Trois usages autorisés, deux avec restrictions, cinq interdits.", "« Autorisé avec restrictions » ne veut pas dire « interdit ».", "Les usages de confort sont interdits en alerte renforcée."]},
+      "l16",
+      cm1=tri([("ok", "Autorisé"), ("res", "Autorisé avec restrictions"), ("non", "Interdit")],
+              [("Boire et cuisiner", "ok"), ("Lutter contre un incendie", "ok"),
+               ("Arroser les cultures", "res"), ("Faire fonctionner une usine", "res"),
+               ("Remplir une piscine privée", "non"), ("Laver sa voiture chez soi", "non")]),
+      cm2=tri([("ok", "Autorisé"), ("res", "Autorisé avec restrictions"), ("non", "Interdit")],
+              [("Boire et cuisiner", "ok"), ("Abreuver les animaux d'élevage", "ok"), ("Lutter contre un incendie", "ok"),
+               ("Arroser les cultures", "res"), ("Faire fonctionner une usine", "res"),
+               ("Arroser son jardin", "non"), ("Remplir une piscine privée", "non"), ("Laver sa voiture chez soi", "non"),
+               ("Nettoyer sa terrasse au jet", "non"), ("Pratiquer des loisirs nautiques", "non")])),
+    E("16-2", "Conflits d'usage et priorités", "vraifaux",
+      {"cm1": "Samira te pose des questions sur les décisions du préfet. Pour chaque phrase, choisis « Vrai » ou « Faux »." + DOC_PREFET16,
+       "cm2": "Vérifie ces affirmations sur l'arrêté du préfet et les conflits d'usage." + DOC_PREFET16},
+      SRC16,
+      "L'eau potable pour les habitants et l'abreuvement des animaux restent autorisés ; les cultures et les usines peuvent fonctionner avec restrictions ; la piscine privée et les loisirs nautiques sont interdits ; le préfet agit pour l'intérêt général, jamais dans son intérêt personnel.",
+      {"cm1": ["Relis la liste des usages autorisés et interdits.", "Les usines ne ferment pas : elles ont des restrictions.", "Le préfet représente l'État et protège l'intérêt général."],
+       "cm2": ["« Autorisé avec restrictions » est différent d'« interdit ».", "Les animaux d'élevage peuvent être abreuvés.", "Le préfet applique la loi pour tous."]},
+      "l16",
+      cm1={"affirmations": [
+          {"txt": "Les habitants peuvent continuer à boire de l'eau.", "vrai": True, "explication": "L'eau potable est prioritaire."},
+          {"txt": "Il est autorisé de remplir sa piscine privée.", "vrai": False, "explication": "C'est interdit en alerte renforcée."},
+          {"txt": "Les agriculteurs peuvent continuer à arroser leurs cultures avec des restrictions.", "vrai": True, "explication": "Par exemple la nuit."},
+          {"txt": "Le préfet prend ces décisions dans son intérêt personnel.", "vrai": False, "explication": "Il applique la loi pour protéger l'intérêt général."}]},
+      cm2={"affirmations": [
+          {"txt": "Les habitants peuvent continuer à boire de l'eau.", "vrai": True, "explication": "L'eau potable pour la consommation humaine est prioritaire."},
+          {"txt": "Il est autorisé de remplir sa piscine privée.", "vrai": False, "explication": "Le remplissage des piscines privées est interdit."},
+          {"txt": "Les agriculteurs peuvent continuer à arroser leurs cultures, mais avec des restrictions.", "vrai": True, "explication": "L'irrigation est limitée, par exemple à la nuit."},
+          {"txt": "Les usines doivent obligatoirement fermer.", "vrai": False, "explication": "Elles sont autorisées avec restrictions."},
+          {"txt": "Les animaux d'élevage peuvent continuer à être abreuvés.", "vrai": True, "explication": "C'est un usage autorisé."},
+          {"txt": "Les activités nautiques peuvent être interdites lorsque la sécheresse est importante.", "vrai": True, "explication": "Les loisirs nautiques sont interdits en alerte renforcée."},
+          {"txt": "Le préfet prend ces décisions dans son intérêt personnel.", "vrai": False, "explication": "Il agit au nom de l'État pour l'intérêt général."}]}),
+    E("16-3", "Sécheresse et dernier indice", "qcm",
+      {"cm1": "Au bord du lac presque vide, Samira te pose deux questions, puis vous ramassez une carte marine abandonnée par les malfaiteurs.",
+       "cm2": "Réponds aux questions de Samira sur la sécheresse et sur le dernier indice abandonné par les malfaiteurs."},
+      SRC16,
+      "Le changement climatique rend les épisodes de sécheresse plus fréquents. En cas de pénurie, l'eau potable est prioritaire. Les six indices du carnet (Amérique latine, hémisphère nord, drapeau vert-blanc-rouge, espagnol, océan Pacifique) désignent le Mexique.",
+      {"cm1": ["Le climat se réchauffe : l'évaporation augmente et les pluies sont moins régulières.", "L'eau potable pour boire passe avant les loisirs.", "Quel pays d'Amérique latine, au bord du Pacifique, a un drapeau vert, blanc et rouge ?"],
+       "cm2": ["Pense au changement climatique.", "Relis tes six indices sur le pays : Amérique latine, hémisphère nord, espagnol, drapeau vert-blanc-rouge, Pacifique.", "C'est le Mexique."]},
+      "l16",
+      cm1=qcm([("Pourquoi les épisodes de sécheresse risquent-ils de devenir plus fréquents ?",
+                ["à cause du changement climatique", "parce que les rivières s'usent", "parce que la Terre s'éloigne du Soleil"], 0,
+                "Le réchauffement rend les sécheresses plus fréquentes."),
+               ("En cas de sécheresse, quel usage reste toujours prioritaire ?",
+                ["l'eau potable pour les habitants", "le remplissage des piscines", "le lavage des voitures"], 0,
+                "L'eau potable pour la consommation humaine est prioritaire."),
+               ("Amérique latine, hémisphère nord, espagnol, drapeau vert-blanc-rouge, océan Pacifique : quel est le pays de la valise ?",
+                ["le Mexique", "l'Espagne", "le Royaume-Uni"], 0, "Le Mexique réunit les six indices.")]),
+      cm2=qcm([("Pourquoi ces épisodes de sécheresse risquent-ils de devenir plus fréquents ?",
+                ["à cause du changement climatique", "parce que les rivières s'usent avec le temps", "parce que la Terre s'éloigne du Soleil", "parce que les nappes se déplacent"], 0,
+                "Réchauffement, évaporation plus forte, pluies moins régulières."),
+               ("Comment appelle-t-on le désaccord entre plusieurs utilisateurs d'une même ressource ?",
+                ["un conflit d'usage", "un arrêté municipal", "une confluence", "un estuaire"], 0,
+                "Agriculture, industrie, énergie et habitants veulent la même eau."),
+               ("Avec les six indices du carnet (Amérique latine, hémisphère nord, espagnol, drapeau vert-blanc-rouge, océan Pacifique), quel est le pays recherché ?",
+                ["le Mexique", "l'Espagne", "les États-Unis", "le Royaume-Uni"], 0,
+                "Le Mexique est le seul pays qui réunit les six indices.")])),
+    E("16-4", "La piste finale : carte et cadenas", "code",
+      "Tu as identifié le pays : le Mexique. Utilise maintenant les dix nombres de ton carnet pour calculer la case de la carte (côte ouest de la Corse, calanques de Piana) et le code du cadenas de la valise !" + DOC_CARNET16,
+      SRC16 + " ; piste finale du livret",
+      "Colonne = 7 − 5 = 2. Ligne = 24 − 15 − 10 + 6 − 4 + 5 − 4 = 2 (case colonne 2, ligne 2 : les calanques de Piana). Code du cadenas = 7 × 5 = 35.",
+      {"cm2": ["Colonne = Nuage (7) − Étoile (5).", "Ligne : calcule étape par étape : 24 − 15 = 9, puis 9 − 10 + 6 = 5, puis 5 − 4 + 5 − 4.", "Code du cadenas = Cercle (7) × Étoile (5)."]},
+      "l16", niveaux=["CM2"],
+      commun={"champs": [{"libelle": "Numéro de la colonne sur la carte", "valeur": "2", "longueur": 1},
+                         {"libelle": "Numéro de la ligne sur la carte", "valeur": "2", "longueur": 1},
+                         {"libelle": "Code à deux chiffres du cadenas de la valise", "valeur": "35", "longueur": 2}]}),
+]
+
 
 SALLES_E = [
     {"num": 1, "titre": "Le grand départ — Ma commune", "enigmes": E1},
@@ -886,6 +1079,9 @@ SALLES_E = [
     {"num": 11, "titre": "Issenheim — Du lait au yaourt", "enigmes": E11},
     {"num": 12, "titre": "Marseille — D'où vient ce que l'on mange ?", "enigmes": E12},
     {"num": 13, "titre": "Les Alpes — Fleuves et massifs", "enigmes": E13},
+    {"num": 14, "titre": "La Seine — De la source à la mer", "enigmes": E14},
+    {"num": 15, "titre": "Toulouse — Les usages de l'eau douce", "enigmes": E15},
+    {"num": 16, "titre": "Le Var — Sécheresse et piste finale", "enigmes": E16},
 ]
 
 # ============================================================================ DIALOGUES
@@ -903,6 +1099,9 @@ PERSONNAGES = {
     "manon": {"nom": "Manon", "role": "Éleveuse à la ferme de Bray, elle te fait suivre le lait jusqu'à l'usine"},
     "yanis": {"nom": "Yanis", "role": "Agent de Marseille, il lit les étiquettes d'origine sur les marchés"},
     "remi": {"nom": "Rémi", "role": "Guide de haute montagne dans les Alpes, il lit les cartes du relief et des cours d'eau"},
+    "claire": {"nom": "Claire", "role": "Hydrologue sur le bassin de la Seine, elle suit le fleuve de la source jusqu'à la mer"},
+    "lucas": {"nom": "Lucas", "role": "Agent à l'agence de l'eau de Toulouse, il analyse les usages de l'eau douce"},
+    "samira": {"nom": "Samira", "role": "Agente envoyée dans le Var, elle suit la dernière piste des malfaiteurs"},
 }
 SALLES_D = [
     {"num": 1, "titre": "Le grand départ", "decor": "bureau-atlas", "motCle": "COMMUNE",
@@ -1009,6 +1208,30 @@ SALLES_D = [
                         "Pour comprendre d'où elle vient, il faut savoir lire une carte du relief et des cours d'eau."},
      "dialogue_reussite": {"perso": "remi", "nom": "Rémi", "texte": "Cinq fleuves, six <b>MASSIFS</b> : la carte de France n'a plus de secret pour toi. Notez ce mot. "
                            "Le nombre de massifs rejoint ton carnet. Le chemin de l'eau, lui, continue : la mission aussi."}},
+    {"num": 14, "titre": "Le trajet de l'eau, de la source à la mer", "decor": "seine-source", "motCle": "DÉBIT",
+     "lieu": "Le bassin de la Seine, de la source jusqu'à l'estuaire",
+     "description": "Un cours d'eau clair qui serpente entre des berges herbeuses, grossi par ses affluents jusqu'à un large fleuve bordé de digues, face à la mer.",
+     "sens": ["À voir : les méandres de la rivière qui s'élargit jusqu'à l'estuaire", "À entendre : le clapotis de l'eau et les oiseaux des berges", "À sentir : la terre mouillée et l'air frais du fleuve"],
+     "dialogue_intro": {"perso": "claire", "nom": "Claire", "texte": "Bonjour, je suis Claire, hydrologue sur le bassin de la Seine. Pour suivre l'eau jusqu'au bout, "
+                        "il faut connaître chaque étape de son trajet et les mots exacts qui décrivent un cours d'eau, de l'amont jusqu'à l'aval."},
+     "dialogue_reussite": {"perso": "claire", "nom": "Claire", "texte": "Bravo : tu sais pourquoi le <b>DÉBIT</b> d'un fleuve augmente de la source à la mer. Notez ce mot. "
+                           "Dix mots de vocabulaire étudiés : note ce nombre sous le cœur dans ton carnet. Direction Toulouse, à l'agence de l'eau."}},
+    {"num": 15, "titre": "Besoin en eau", "decor": "toulouse-garonne", "motCle": "USAGES",
+     "lieu": "Toulouse, à l'agence de l'eau au bord de la Garonne",
+     "description": "Des façades de briques roses au bord de la Garonne, un pont ancien et, dans le bureau de l'agence, de grands graphiques sur la consommation d'eau.",
+     "sens": ["À voir : les ponts de brique sur la Garonne et les graphiques de l'agence", "À entendre : l'eau qui coule sous les arches et le bourdonnement de la ville", "À sentir : l'air doux du Sud-Ouest et le papier des dossiers"],
+     "dialogue_intro": {"perso": "lucas", "nom": "Lucas", "texte": "Salut, je suis Lucas, à l'agence de l'eau de Toulouse. Maintenant que tu connais le trajet de l'eau, "
+                        "regardons à quoi elle sert vraiment en France, combien chacun consomme, et par où elle passe avant de revenir à la rivière."},
+     "dialogue_reussite": {"perso": "lucas", "nom": "Lucas", "texte": "Tu connais maintenant tous les <b>USAGES</b> de l'eau douce en France. Notez ce mot. "
+                           "Un quart seulement pour les habitants : 24 % rejoint ton carnet sous le carré. File dans le Var : Samira est sur les talons des malfaiteurs."}},
+    {"num": 16, "titre": "Au secours, il n'y a plus d'eau !", "decor": "var-secheresse", "motCle": "PRIORITÉ",
+     "lieu": "Le Var, au bord d'une rivière à sec et d'un lac très bas",
+     "description": "Un lit de galets blancs presque à sec, des berges craquelées sous le soleil, des pins secs sur les collines et un arrêté préfectoral affiché sur un panneau.",
+     "sens": ["À voir : le lit de galets à sec et le panneau de l'arrêté préfectoral", "À entendre : le chant des cigales et le vent sec dans les pins", "À sentir : la poussière chaude et la résine des pins"],
+     "dialogue_intro": {"perso": "samira", "nom": "Samira", "texte": "Bienvenue dans le Var, je suis Samira. Il n'a presque pas plu cette année : la rivière est à sec et tout le monde manque d'eau. "
+                        "Il faut comprendre les choix du préfet… et déchiffrer la dernière piste que les malfaiteurs viennent d'abandonner sur la berge."},
+     "dialogue_reussite": {"perso": "samira", "nom": "Samira", "texte": "L'eau potable reste toujours la <b>PRIORITÉ</b>. Notez ce dernier mot ! "
+                           "Et regarde la carte marine abandonnée sur la berge : océan Pacifique ! Tous tes indices sont réunis : ouvre le coffre pour retrouver la valise."}},
 ]
 INTRO = ("Bienvenue au bureau du Professeur Atlas. Une valise contenant des informations secrètes a été volée. Séance après séance, "
          "vous allez suivre sa trace à travers la France, puis le monde. Chaque séance réussie vous donne un mot pour le coffre et un indice pour votre carnet de mission.")
@@ -1137,6 +1360,31 @@ LECONS = [
      "lexique": [{"mot": "fleuve", "def": "cours d'eau qui se jette dans la mer ou dans l'océan"}, {"mot": "rivière", "def": "cours d'eau qui se jette dans un autre cours d'eau"},
                  {"mot": "massif montagneux", "def": "ensemble de montagnes formant un même relief"}, {"mot": "sommet", "def": "point le plus élevé d'une montagne"}],
      "sources": BO2 + " ; Sandre (Loire : 1 005,93 km) ; Chambre départementale des géomètres-experts de la Haute-Savoie (mont Blanc : 4 807,47 m, septembre 2026) ; livret « Mission géographique », séance 13."},
+    {"id": "l14", "salle": 14, "icone": "14", "titre": "Le trajet de l'eau, de la source à la mer", "duree": "4 min", "niveau": "CM1-CM2",
+     "objectifs": ["Ordonner des paysages de la source à l'embouchure", "Employer le vocabulaire du cours d'eau", "Comprendre pourquoi le débit augmente vers l'aval"],
+     "contenu": {"cm1": "<h4>De la source à la mer</h4><p>L'eau descend de l'<b>amont</b> (vers la source) vers l'<b>aval</b> (vers la mer) : <b>source → torrent → ruisseau → rivière → fleuve → estuaire → mer</b>.</p>"
+                        "<h4>Les mots à retenir</h4><p>Un <b>affluent</b> se jette dans un autre cours d'eau (à la <b>confluence</b>). Un <b>méandre</b> est une courbe ; la <b>berge</b> borde l'eau. Le <b>débit</b> augmente grâce aux affluents.</p>",
+                 "cm2": F.html(F.LECON_TRAJET)},
+     "lexique": [{"mot": "amont", "def": "partie du cours d'eau située vers la source"}, {"mot": "aval", "def": "partie du cours d'eau située vers l'embouchure"},
+                 {"mot": "affluent", "def": "cours d'eau qui se jette dans un autre cours d'eau"}, {"mot": "embouchure", "def": "endroit où un fleuve se jette dans la mer (estuaire ou delta)"},
+                 {"mot": "débit", "def": "quantité d'eau qui passe en un point en une seconde"}],
+     "sources": BO2 + " ; livret « Mission géographique », séance 14."},
+    {"id": "l15", "salle": 15, "icone": "15", "titre": "Les usages de l'eau douce en France", "duree": "4 min", "niveau": "CM1-CM2",
+     "objectifs": ["Nommer les grands usages de l'eau douce", "Connaître la consommation moyenne quotidienne d'un Français", "Décrire le trajet de l'eau consommée, du prélèvement au rejet"],
+     "contenu": {"cm1": "<h4>À quoi sert l'eau douce ?</h4><p>En France : <b>agricole</b> (48 %), <b>domestique</b> (24 %), <b>énergétique</b> (22 %) et <b>industriel</b> (6 %). Un Français consomme environ <b>150 L par jour</b>.</p>"
+                        "<h4>Le trajet de l'eau</h4><p>Prélèvement → potabilisation → château d'eau → distribution → collecte des eaux usées → <b>station d'épuration</b> → rejet en aval. L'eau épurée n'est pas potable.</p>",
+                 "cm2": F.html(F.LECON_USAGES)},
+     "lexique": [{"mot": "eau potable", "def": "eau que l'on peut boire sans danger"}, {"mot": "potabilisation", "def": "traitement qui rend l'eau propre à la consommation"},
+                 {"mot": "assainissement", "def": "collecte et traitement des eaux usées"}, {"mot": "station d'épuration", "def": "installation qui nettoie les eaux usées avant leur rejet"}],
+     "sources": BO2 + " ; livret « Mission géographique », séance 15."},
+    {"id": "l16", "salle": 16, "icone": "16", "titre": "L'eau, une ressource convoitée : les conflits d'usage", "duree": "4 min", "niveau": "CM1-CM2",
+     "objectifs": ["Comprendre ce qu'est un conflit d'usage en cas de sécheresse", "Lire un arrêté préfectoral et distinguer usages autorisés, restreints et interdits", "Retenir que l'eau potable est prioritaire"],
+     "contenu": {"cm1": "<h4>Quand l'eau manque</h4><p>Pendant une <b>sécheresse</b>, tous les usagers veulent la même eau : c'est un <b>conflit d'usage</b>. Le <b>préfet</b> limite certains usages par un <b>arrêté</b>.</p>"
+                        "<h4>Les priorités</h4><p><b>L'eau potable est prioritaire</b> (boire, cuisiner, animaux, incendies). L'irrigation et les usines ont des restrictions ; piscines, jardins et lavage de voiture sont interdits.</p>",
+                 "cm2": F.html(F.LECON_SECHERESSE)},
+     "lexique": [{"mot": "sécheresse", "def": "manque durable de pluie qui réduit les réserves d'eau"}, {"mot": "conflit d'usage", "def": "désaccord entre plusieurs utilisateurs d'une même ressource"},
+                 {"mot": "préfet", "def": "représentant de l'État dans le département"}, {"mot": "arrêté préfectoral", "def": "décision écrite du préfet applicable dans le département"}],
+     "sources": BO2 + " ; livret « Mission géographique », séance 16."},
 ]
 
 METADATA = {"jeu": "Mission géographique", "auteur": "Escape game · cycle 3 · géographie", "version": 1,

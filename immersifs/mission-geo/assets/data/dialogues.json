@@ -6,7 +6,7 @@
  },
  "coffre": {
   "personnage": "atlas",
-  "texte": "Mon coffre ne s'ouvre qu'avec le mot de chaque séance, dans l'ordre. Ensemble, ils résument ce que vous avez appris : votre COMMUNE fait partie de territoires EMBOÎTÉS ; la DENSITÉ distingue la campagne de la ville ; la ville vit surtout du secteur TERTIAIRE ; la montagne vit du TOURISME ; la station BALNÉAIRE attire tant de visiteurs que le LITTORAL change de visage chaque été ; dans le monde, de fortes INÉGALITÉS séparent les pays riches des pays pauvres ; les PRATIQUES alimentaires dépendent surtout des revenus ; les produits TRANSFORMÉS sont fabriqués à partir de produits agricoles ; une CHAÎNE de production mène du pré à l'assiette ; les KILOMÈTRES alimentaires mesurent la distance parcourue par un aliment ; et la France a six MASSIFS qui nourrissent ses fleuves."
+  "texte": "Mon coffre ne s'ouvre qu'avec le mot de chaque séance, dans l'ordre. Ensemble, ils résument ce que vous avez appris : votre COMMUNE fait partie de territoires EMBOÎTÉS ; la DENSITÉ distingue la campagne de la ville ; la ville vit surtout du secteur TERTIAIRE ; la montagne vit du TOURISME ; la station BALNÉAIRE attire tant de visiteurs que le LITTORAL change de visage chaque été ; dans le monde, de fortes INÉGALITÉS séparent les pays riches des pays pauvres ; les PRATIQUES alimentaires dépendent surtout des revenus ; les produits TRANSFORMÉS sont fabriqués à partir de produits agricoles ; une CHAÎNE de production mène du pré à l'assiette ; les KILOMÈTRES alimentaires mesurent la distance parcourue par un aliment ; la France a six MASSIFS qui nourrissent ses fleuves ; le DÉBIT augmente de la source à la mer ; l'eau douce répond à plusieurs USAGES ; et en cas de sécheresse, l'eau potable reste la PRIORITÉ."
  },
  "cinematiques": {
   "transition-e1": {
@@ -347,15 +347,93 @@
     }
    ]
   },
+  "transition-e14": {
+   "titre": "Séance 14 — Le trajet de l'eau, de la source à la mer",
+   "plans": [
+    {
+     "decor": "seine-source",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "claire",
+     "texte": "Bonjour, je suis Claire, hydrologue sur le bassin de la Seine. Pour suivre l'eau jusqu'au bout, il faut connaître chaque étape de son trajet et les mots exacts qui décrivent un cours d'eau, de l'amont jusqu'à l'aval.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e14": {
+   "titre": "Fin de la séance 14",
+   "plans": [
+    {
+     "decor": "seine-source",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "claire",
+     "texte": "Bravo : tu sais pourquoi le DÉBIT d'un fleuve augmente de la source à la mer. Notez ce mot. Dix mots de vocabulaire étudiés : note ce nombre sous le cœur dans ton carnet. Direction Toulouse, à l'agence de l'eau.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e15": {
+   "titre": "Séance 15 — Besoin en eau",
+   "plans": [
+    {
+     "decor": "toulouse-garonne",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "lucas",
+     "texte": "Salut, je suis Lucas, à l'agence de l'eau de Toulouse. Maintenant que tu connais le trajet de l'eau, regardons à quoi elle sert vraiment en France, combien chacun consomme, et par où elle passe avant de revenir à la rivière.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e15": {
+   "titre": "Fin de la séance 15",
+   "plans": [
+    {
+     "decor": "toulouse-garonne",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "lucas",
+     "texte": "Tu connais maintenant tous les USAGES de l'eau douce en France. Notez ce mot. Un quart seulement pour les habitants : 24 % rejoint ton carnet sous le carré. File dans le Var : Samira est sur les talons des malfaiteurs.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e16": {
+   "titre": "Séance 16 — Au secours, il n'y a plus d'eau !",
+   "plans": [
+    {
+     "decor": "var-secheresse",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "samira",
+     "texte": "Bienvenue dans le Var, je suis Samira. Il n'a presque pas plu cette année : la rivière est à sec et tout le monde manque d'eau. Il faut comprendre les choix du préfet… et déchiffrer la dernière piste que les malfaiteurs viennent d'abandonner sur la berge.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e16": {
+   "titre": "Fin de la séance 16",
+   "plans": [
+    {
+     "decor": "var-secheresse",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "samira",
+     "texte": "L'eau potable reste toujours la PRIORITÉ . Notez ce dernier mot ! Et regarde la carte marine abandonnée sur la berge : océan Pacifique ! Tous tes indices sont réunis : ouvre le coffre pour retrouver la valise.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
   "fin": {
    "titre": "Fin de « Mission géographique »",
    "plans": [
     {
-     "decor": "alpes-torrent",
+     "decor": "var-secheresse",
      "etat": "normal",
      "duree": 7,
-     "personnage": "remi",
-     "texte": "Le coffre est ouvert. Vous savez comment s'organise le territoire, d'où vient ce que l'on mange et où coule l'eau. Votre carnet s'est bien rempli : le pays recherché est en Amérique latine, dans l'hémisphère nord ; son drapeau est vert, blanc et rouge ; on y parle espagnol. La valise est ailleurs. Gardez précieusement votre carnet : la piste de l'eau continue à la séance suivante.",
+     "personnage": "samira",
+     "texte": "Le coffre est ouvert et la piste finale est résolue ! Les six indices du carnet désignent le Mexique ; vos calculs désignent la case colonne 2, ligne 2 sur la côte ouest de la Corse, aux calanques de Piana ; et le code 35 fait céder le cadenas de la valise. À l'intérieur : des relevés et des cartes sur la ressource la plus précieuse, l'eau douce, et les moyens de la partager équitablement. Bravo, agents : mission accomplie !",
      "mouvement": "zoom"
     }
    ]
@@ -413,6 +491,18 @@
   "13": {
    "personnage": "remi",
    "texte": "Notez le mot de cette séance, MASSIFS : il servira à ouvrir le coffre. Indice pour le carnet de mission : sous le losange, écrivez 6 (nombre de grands massifs montagneux français)."
+  },
+  "14": {
+   "personnage": "claire",
+   "texte": "Notez le mot de cette séance, DÉBIT : il servira à ouvrir le coffre. Indice pour le carnet de mission : sous le cœur, écrivez 10 (nombre de mots du vocabulaire du cours d'eau étudiés)."
+  },
+  "15": {
+   "personnage": "lucas",
+   "texte": "Notez le mot de cette séance, USAGES : il servira à ouvrir le coffre. Indice pour le carnet de mission : sous le carré, écrivez 24 (pourcentage de l'eau consommée pour l'usage domestique)."
+  },
+  "16": {
+   "personnage": "samira",
+   "texte": "Notez le mot de cette séance, PRIORITÉ : il servira à ouvrir le coffre. Indice pour le carnet de mission : Le pays recherché est bordé par l'océan Pacifique."
   }
  }
 }

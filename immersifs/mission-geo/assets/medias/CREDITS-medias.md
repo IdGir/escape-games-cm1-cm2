@@ -1,0 +1,68 @@
+# Crédits des médias
+
+Chaque média déposé avec importer-image.py ajoute une ligne : fichier · source · licence/droits · date.
+
+- `assets/images/decors/dijon-palais.webp` · Wikimedia Commons — Benjamin Smith (File:Dijon - Place de la Libération - Nuit - 03.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/medias-depart/transition-e2.jpg` · Wikimedia Commons — Benjamin Smith (File:Dijon - Place de la Libération - Nuit - 03.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/images/decors/besancon-ville.webp` · Wikimedia Commons — JGS25 (File:Besançon, la citadelle vue depuis le fort de Bregille.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/medias-depart/transition-e4.jpg` · Wikimedia Commons — JGS25 (File:Besançon, la citadelle vue depuis le fort de Bregille.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/images/decors/rousses-station.webp` · Wikimedia Commons — Brücke-Osteuropa (File:La Dôle Jura 1.JPG) · CC0 · 2026-12-02
+- `assets/medias-depart/transition-e5.jpg` · Wikimedia Commons — Brücke-Osteuropa (File:La Dôle Jura 1.JPG) · CC0 · 2026-12-02
+- `assets/images/decors/etretat-falaises.webp` · Wikimedia Commons — Pierre DAVID (File:Falaises d'Etretat-Côte d'Albâtre.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/medias-depart/transition-e6.jpg` · Wikimedia Commons — Pierre DAVID (File:Falaises d'Etretat-Côte d'Albâtre.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/images/decors/biarritz-plage.webp` · Wikimedia Commons — Eusebius (File:Biarritz - pano plage.jpg) · CC BY 3.0 · 2026-12-02
+- `assets/medias-depart/transition-e7.jpg` · Wikimedia Commons — Eusebius (File:Biarritz - pano plage.jpg) · CC BY 3.0 · 2026-12-02
+- `assets/images/decors/seine-source.webp` · Wikimedia Commons — Jean-Pierre Lavoie (File:Seine wide.jpg) · CC BY-SA 3.0 · 2026-12-02
+- `assets/medias-depart/transition-e14.jpg` · Wikimedia Commons — Jean-Pierre Lavoie (File:Seine wide.jpg) · CC BY-SA 3.0 · 2026-12-02
+- `assets/images/decors/toulouse-garonne.webp` · Wikimedia Commons — PierreSelim (File:Panorama from pont Saint-Pierre in Toulouse - 2012-08-31.jpg) · CC BY 3.0 · 2026-12-02
+- `assets/medias-depart/transition-e15.jpg` · Wikimedia Commons — PierreSelim (File:Panorama from pont Saint-Pierre in Toulouse - 2012-08-31.jpg) · CC BY 3.0 · 2026-12-02
+- `assets/images/decors/var-secheresse.webp` · Wikimedia Commons — Celeda (File:Ilot Saint Michel, un été de grande sécheresse.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/medias-depart/transition-e16.jpg` · Wikimedia Commons — Celeda (File:Ilot Saint Michel, un été de grande sécheresse.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/images/decors/clamecy-bourg.webp` · Wikimedia Commons — Ludovic Péron (File:Clamecy - l'Yonne.jpg) · CC BY-SA 3.0 · 2026-12-02
+- `assets/medias-depart/transition-e3.jpg` · Wikimedia Commons — Ludovic Péron (File:Clamecy - l'Yonne.jpg) · CC BY-SA 3.0 · 2026-12-02
+- `assets/images/decors/dhaka-marche.webp` · Wikimedia Commons — Afifa Afrin (File:Rickshaws in Hatirpool bazar, Dhaka 2.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/medias-depart/transition-e8.jpg` · Wikimedia Commons — Afifa Afrin (File:Rickshaws in Hatirpool bazar, Dhaka 2.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/images/decors/bamako-marche.webp` · Wikimedia Commons — Ralf Steinberger (File:Food sales stand in Mali's capital Bamako.. (23965606197).jpg) · CC BY 2.0 · 2026-12-02
+- `assets/medias-depart/transition-e9.jpg` · Wikimedia Commons — Ralf Steinberger (File:Food sales stand in Mali's capital Bamako.. (23965606197).jpg) · CC BY 2.0 · 2026-12-02
+- `assets/images/decors/marseille-marche.webp` · Wikimedia Commons — LaloMassalia (File:Jour de marché sur la place.jpg) · CC0 · 2026-12-02
+- `assets/medias-depart/transition-e12.jpg` · Wikimedia Commons — LaloMassalia (File:Jour de marché sur la place.jpg) · CC0 · 2026-12-02
+- `assets/images/decors/alpes-torrent.webp` · Wikimedia Commons — Pline (File:Montagne de Bure (2 600 m.) et torrent de Rabioux (Montmaur, Hautes-Alpes, France) DSC02071.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/medias-depart/transition-e13.jpg` · Wikimedia Commons — Pline (File:Montagne de Bure (2 600 m.) et torrent de Rabioux (Montmaur, Hautes-Alpes, France) DSC02071.jpg) · CC BY-SA 4.0 · 2026-12-02
+- `assets/images/decors/bureau-atlas.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/medias-depart/transition-e1.jpg` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/decors/cantine-ecole.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/medias-depart/transition-e10.jpg` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/decors/issenheim-usine.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/medias-depart/transition-e11.jpg` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/personnages/atlas.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/personnages/lena.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/personnages/malik.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/personnages/zoe.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/personnages/hugo.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/personnages/ines.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/personnages/theo.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/personnages/nour.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/images/personnages/aminata.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-02
+- `assets/videos/transition-e1.mp4` · Production interne (Antigravity) + animation ffmpeg locale · Vidéo générée par IA / montage local · 2026-12-02
+- `assets/videos/transition-e2.mp4` · Wikimedia Commons — Benjamin Smith (File:Dijon - Place de la Libération - Nuit - 03.jpg) + animation ffmpeg locale · CC BY-SA 4.0 · 2026-12-02
+- `assets/videos/transition-e3.mp4` · Wikimedia Commons — Ludovic Péron (File:Clamecy - l'Yonne.jpg) + animation ffmpeg locale · CC BY-SA 3.0 · 2026-12-02
+- `assets/videos/transition-e4.mp4` · Wikimedia Commons — JGS25 (File:Besançon, la citadelle vue depuis le fort de Bregille.jpg) + animation ffmpeg locale · CC BY-SA 4.0 · 2026-12-02
+- `assets/videos/transition-e5.mp4` · Wikimedia Commons — Brücke-Osteuropa (File:La Dôle Jura 1.JPG) + animation ffmpeg locale · CC0 · 2026-12-02
+- `assets/videos/transition-e6.mp4` · Wikimedia Commons — Pierre DAVID (File:Falaises d'Etretat-Côte d'Albâtre.jpg) + animation ffmpeg locale · CC BY-SA 4.0 · 2026-12-02
+- `assets/videos/transition-e7.mp4` · Wikimedia Commons — Eusebius (File:Biarritz - pano plage.jpg) + animation ffmpeg locale · CC BY 3.0 · 2026-12-02
+- `assets/videos/transition-e8.mp4` · Wikimedia Commons — Afifa Afrin (File:Rickshaws in Hatirpool bazar, Dhaka 2.jpg) + animation ffmpeg locale · CC BY-SA 4.0 · 2026-12-02
+- `assets/videos/transition-e9.mp4` · Wikimedia Commons — Ralf Steinberger (File:Food sales stand in Mali's capital Bamako.. (23965606197).jpg) + animation ffmpeg locale · CC BY 2.0 · 2026-12-02
+- `assets/videos/transition-e10.mp4` · Production interne (Antigravity) + animation ffmpeg locale · Vidéo générée par IA / montage local · 2026-12-02
+- `assets/videos/transition-e11.mp4` · Production interne (Antigravity) + animation ffmpeg locale · Vidéo générée par IA / montage local · 2026-12-02
+- `assets/videos/transition-e12.mp4` · Wikimedia Commons — LaloMassalia (File:Jour de marché sur la place.jpg) + animation ffmpeg locale · CC0 · 2026-12-02
+- `assets/videos/transition-e13.mp4` · Wikimedia Commons — Pline (File:Montagne de Bure (2 600 m.) et torrent de Rabioux (Montmaur, Hautes-Alpes, France) DSC02071.jpg) + animation ffmpeg locale · CC BY-SA 4.0 · 2026-12-02
+- `assets/videos/transition-e14.mp4` · Wikimedia Commons — Jean-Pierre Lavoie (File:Seine wide.jpg) + animation ffmpeg locale · CC BY-SA 3.0 · 2026-12-02
+- `assets/videos/transition-e15.mp4` · Wikimedia Commons — PierreSelim (File:Panorama from pont Saint-Pierre in Toulouse - 2012-08-31.jpg) + animation ffmpeg locale · CC BY 3.0 · 2026-12-02
+- `assets/videos/transition-e16.mp4` · Wikimedia Commons — Celeda (File:Ilot Saint Michel, un été de grande sécheresse.jpg) + animation ffmpeg locale · CC BY-SA 4.0 · 2026-12-02
+- `assets/images/personnages/camille.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-03
+- `assets/images/personnages/manon.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-03
+- `assets/images/personnages/yanis.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-03
+- `assets/images/personnages/remi.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-03
+- `assets/images/personnages/claire.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-03
+- `assets/images/personnages/samira.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-03
+- `assets/images/personnages/lucas.webp` · Production interne (Antigravity) · Image générée par IA · 2026-12-03

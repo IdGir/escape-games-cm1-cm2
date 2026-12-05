@@ -1,0 +1,267 @@
+{
+  "name": "Produire les vidéos de nuit Agnes (23 h)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 23 * * *"
+            }
+          ]
+        }
+      },
+      "id": "fn-cron-1",
+      "name": "Chaque soir à 23 h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/IdGir/escape-games-cm1-cm2/escape-games/commun/donnees/production.js",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "fn-http-prod",
+      "name": "Lire production.js sur GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 300],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const FILE = [\n  'lumiere', 'versailles', 'alimentation', 'moyen-age-abbaye', 'station-meteo', 'objets-techniques',\n  'traite-colonies', 'electricite', 'etats-matiere', 'mouvement', 'naissances-animaux', 'grandes-explorations',\n  'melanges', 'chateau-fort', 'renaissance', 'constitution', 'vivant-ecosystemes', 'grande-guerre',\n  'seconde-guerre', 'terre-active', 'reproduction', 'napoleon-republique', 'mission-geo'\n];\nconst raw = $input.first().json.data || '';\nconst m = raw.match(/var PRODUCTION = (\\{[\\s\\S]*\\});/);\nif (!m) throw new Error('production.js illisible');\nconst prod = JSON.parse(m[1]);\nconst parId = Object.fromEntries((prod.jeux || []).map(j => [j.id, j]));\n\nlet cible = null;\nfor (const id of FILE) {\n  const j = parId[id];\n  if (j && j.medias && j.medias.videos > 0) {\n    cible = j;\n    break;\n  }\n}\nif (!cible) {\n  return [{ json: { rienAFaire: true } }];\n}\nreturn [{\n  json: {\n    rienAFaire: false,\n    jeu: cible.id,\n    titre: cible.titre,\n    manquantes: (cible.medias.exemples || []).filter(f => f.endsWith('.mp4')).slice(0, 5),\n    csvUrl: `https://raw.githubusercontent.com/IdGir/escape-games-cm1-cm2/escape-games/immersifs/${cible.id}/medias.csv`\n  }\n}];"
+      },
+      "id": "fn-pick-game",
+      "name": "Choisir le jeu prioritaire",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [680, 260],
+      "notes": "Suit exactement l'ordre FILE de outils-medias/nuit/nuit-medias.py."
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "boolean": [
+            {
+              "value1": "={{ $json.rienAFaire }}",
+              "operation": "isFalse"
+            }
+          ]
+        }
+      },
+      "id": "fn-if-work",
+      "name": "Des vidéos à produire ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [920, 260]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.csvUrl }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "fn-http-csv",
+      "name": "Lire medias.csv sur GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1160, 200],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const meta = $('Choisir le jeu prioritaire').first().json;\nconst csv = ($input.first().json.data || '').split(/\\r?\\n/).filter(Boolean);\nconst headers = csv[0].split(';');\nconst idx = (k) => headers.indexOf(k);\n\nfunction parseLine(line) {\n  const out = [];\n  let cur = '', q = false;\n  for (let i = 0; i < line.length; i++) {\n    const c = line[i];\n    if (c === '\"') { q = !q; continue; }\n    if (c === ';' && !q) { out.push(cur); cur = ''; continue; }\n    cur += c;\n  }\n  out.push(cur);\n  return out;\n}\n\nconst base = `https://raw.githubusercontent.com/IdGir/escape-games-cm1-cm2/escape-games/immersifs/${meta.jeu}/`;\nconst items = [];\nfor (const line of csv.slice(1)) {\n  const cols = parseLine(line);\n  const fichier = cols[idx('fichier')] || '';\n  if (!meta.manquantes.includes(fichier)) continue;\n  const depart = cols[idx('reference_ou_depart')] || '';\n  if (!depart) continue;\n  items.push({\n    json: {\n      jeu: meta.jeu,\n      titre: meta.titre,\n      id: cols[idx('id')],\n      fichier,\n      nomVideo: fichier.split('/').pop().replace(/\\.mp4$/, ''),\n      prompt: cols[idx('prompt_fr')] || 'Lent travelling avant fluide, lumière naturelle, aucun texte.',\n      firstFrameUrl: base + depart\n    }\n  });\n}\nreturn items.slice(0, 5);"
+      },
+      "id": "fn-parse-csv",
+      "name": "Préparer les 5 vidéos max",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1400, 200]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://apihub.agnes-ai.com/v1/videos",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'agnes-video-2.5-flash', prompt: $json.prompt, mode: 'keyframe', first_frame: $json.firstFrameUrl, seconds: 8, size: '720P' }) }}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "id": "fn-agnes-post",
+      "name": "Lancer la vidéo Agnes (gratuit 720P)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1660, 200],
+      "retryOnFail": true,
+      "maxTries": 5,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput",
+      "credentials": {
+        "httpBearerAuth": {
+          "id": "",
+          "name": "Agnes AI Bearer (à créer dans n8n)"
+        }
+      },
+      "notes": "Créer un credential HTTP Bearer Auth dans n8n avec la clé de outils-medias/cle-agnes.txt (jamais en dur ici)."
+    },
+    {
+      "parameters": {
+        "amount": 90,
+        "unit": "seconds"
+      },
+      "id": "fn-wait-1",
+      "name": "Attendre la génération (90 s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [1900, 160]
+    },
+    {
+      "parameters": {
+        "url": "=https://apihub.agnes-ai.com/agnesapi?video_id={{ $json.video_id }}&model_name=agnes-video-2.5-flash",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "fn-agnes-poll",
+      "name": "Récupérer le statut et l'URL MP4",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [2140, 160],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput",
+      "credentials": {
+        "httpBearerAuth": {
+          "id": "",
+          "name": "Agnes AI Bearer (à créer dans n8n)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\nconst lignes = items.map(it => {\n  const j = it.json || {};\n  if (j.url) {\n    return `✔ ${j.video_id || ''} : ${j.url}`;\n  }\n  return `⏳/✖ ${j.video_id || ''} : statut=${j.status || 'erreur'} (${j.error || j.message || 'voir exécution n8n'})`;\n});\nconst meta = $('Choisir le jeu prioritaire').first().json;\nreturn [{\n  json: {\n    sujet: `[Escape Games] Fabrique de nuit — ${meta.jeu} (${items.length} vidéo(s))`,\n    texte: [\n      `Fabrique de nuit terminée pour ${meta.titre} (${meta.jeu}) :`,\n      ``,\n      ...lignes,\n      ``,\n      `À importer avec importer-image.py --video <nom> puis passer au contrôle Strate 4 (immersifs/PROTOCOLE-VERIFICATION.md).`\n    ].join('\\n')\n  }\n}];"
+      },
+      "id": "fn-summary",
+      "name": "Résumer la nuit vidéo",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [2380, 220]
+    },
+    {
+      "parameters": {
+        "fromEmail": "escape-games@votre-domaine.fr",
+        "toEmail": "votre.email@exemple.fr",
+        "subject": "={{ $json.sujet }}",
+        "emailFormat": "text",
+        "text": "={{ $json.texte }}"
+      },
+      "id": "fn-mail",
+      "name": "Envoyer le récapitulatif de nuit",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [2620, 220],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "smtp": {
+          "id": "",
+          "name": "SMTP Escape Games (à sélectionner)"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Chaque soir à 23 h": {
+      "main": [
+        [{ "node": "Lire production.js sur GitHub", "type": "main", "index": 0 }]
+      ]
+    },
+    "Lire production.js sur GitHub": {
+      "main": [
+        [{ "node": "Choisir le jeu prioritaire", "type": "main", "index": 0 }],
+        [{ "node": "Envoyer le récapitulatif de nuit", "type": "main", "index": 0 }]
+      ]
+    },
+    "Choisir le jeu prioritaire": {
+      "main": [
+        [{ "node": "Des vidéos à produire ?", "type": "main", "index": 0 }]
+      ]
+    },
+    "Des vidéos à produire ?": {
+      "main": [
+        [{ "node": "Lire medias.csv sur GitHub", "type": "main", "index": 0 }],
+        []
+      ]
+    },
+    "Lire medias.csv sur GitHub": {
+      "main": [
+        [{ "node": "Préparer les 5 vidéos max", "type": "main", "index": 0 }],
+        [{ "node": "Envoyer le récapitulatif de nuit", "type": "main", "index": 0 }]
+      ]
+    },
+    "Préparer les 5 vidéos max": {
+      "main": [
+        [{ "node": "Lancer la vidéo Agnes (gratuit 720P)", "type": "main", "index": 0 }]
+      ]
+    },
+    "Lancer la vidéo Agnes (gratuit 720P)": {
+      "main": [
+        [{ "node": "Attendre la génération (90 s)", "type": "main", "index": 0 }],
+        [{ "node": "Résumer la nuit vidéo", "type": "main", "index": 0 }]
+      ]
+    },
+    "Attendre la génération (90 s)": {
+      "main": [
+        [{ "node": "Récupérer le statut et l'URL MP4", "type": "main", "index": 0 }]
+      ]
+    },
+    "Récupérer le statut et l'URL MP4": {
+      "main": [
+        [{ "node": "Résumer la nuit vidéo", "type": "main", "index": 0 }],
+        [{ "node": "Résumer la nuit vidéo", "type": "main", "index": 0 }]
+      ]
+    },
+    "Résumer la nuit vidéo": {
+      "main": [
+        [{ "node": "Envoyer le récapitulatif de nuit", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Paris"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

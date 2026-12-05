@@ -17,3 +17,8 @@ Chaque média déposé avec importer-image.py ajoute une ligne : fichier · sour
 - `assets/images/decors/remparts.webp` · Google Flow (Nano Banana Pro) · Image générée par IA · 2026-10-09
 - `assets/images/decors/village.webp` · Google Flow (Nano Banana Pro) · Image générée par IA · 2026-10-09
 - `assets/images/decors/grandesalle.webp` · Google Flow (Nano Banana Pro) · Image générée par IA · 2026-10-10
+- `assets/medias-depart/transition-e1.jpg` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
+- `assets/medias-depart/transition-e2.jpg` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
+- `assets/medias-depart/transition-e3.jpg` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
+- `assets/medias-depart/transition-e4.jpg` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
+- `assets/medias-depart/transition-e5.jpg` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02

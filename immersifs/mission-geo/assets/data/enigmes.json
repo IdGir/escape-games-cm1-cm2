@@ -11802,6 +11802,2620 @@
      }
     }
    ]
+  },
+  {
+   "numero": 14,
+   "id": "la-seine-de-la-source-a-la-mer",
+   "titre": "Le trajet de l'eau, de la source à la mer",
+   "lieu": "Le bassin de la Seine, de la source jusqu'à l'estuaire",
+   "matiere": "Géographie",
+   "periode_conseillee": "Période 5",
+   "episode": "Un cours d'eau clair qui serpente entre des berges herbeuses, grossi par ses affluents jusqu'à un large fleuve bordé de digues, face à la mer.",
+   "scenarimage": "",
+   "mot": "DÉBIT",
+   "mot_origine": "Le mot-clé de la séance 14, à recopier sur la fiche de mission.",
+   "air": null,
+   "cinematique_ouverture": "transition-e14",
+   "cinematique_fin": "fin-e14",
+   "etats_decor": [],
+   "enigmes": [
+    {
+     "id": "e14-1",
+     "escale": 14,
+     "ordre": 1,
+     "titre": "D'amont en aval de la Seine",
+     "decor": "seine-source",
+     "objet_principal": "objet-1",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "claire",
+     "probleme_narratif": "Claire te confie ses cinq photos mélangées pour reconstituer le trajet de la Seine.",
+     "enjeu": "Sans ordre d'amont en aval, impossible de remonter la piste du cours d'eau.",
+     "episode_du_roman": "Séance 14 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Ordonner des paysages de la source à l'embouchure",
+     "pourquoi_ce_savoir_ici": "La séance « La Seine — De la source à la mer » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "lumiere",
+      "description": "Les cinq clichés s'alignent de la source jusqu'à la mer."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l14",
+     "type": "ordre",
+     "niveau_variantes": "Découverte (ordre) ; Agent CM1 (ordre) ; Agent CM2 (ordre) ; Géographe (ordre) ; Chef de mission (plan). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "D'amont en aval, on passe de la source aménagée au petit village traversé par la rivière, puis à la Seine à Paris sous la tour Eiffel, à l'estuaire et ses digues près du Havre, et enfin à l'embouchure face à la mer.",
+     "matelot": {
+      "items": [
+       {
+        "txt": "La source aménagée, où l'eau sort du sol",
+        "rang": 1
+       },
+       {
+        "txt": "Un petit village traversé par la rivière",
+        "rang": 2
+       },
+       {
+        "txt": "La Seine à Paris, sous la tour Eiffel",
+        "rang": 3
+       },
+       {
+        "txt": "L'estuaire et ses digues, près du Havre",
+        "rang": 4
+       },
+       {
+        "txt": "L'embouchure à marée basse, face à la mer",
+        "rang": 5
+       }
+      ],
+      "consigne": "Claire, hydrologue sur le bassin de la Seine, a mélangé ses cinq photos du fleuve. Remets ces paysages dans l'ordre, de la source jusqu'à la mer.",
+      "indices": [
+       "La source est tout au début, où l'eau sort du sol.",
+       "Paris se trouve au milieu du parcours.",
+       "L'embouchure face à la mer est tout à la fin."
+      ],
+      "dialogue": "Bonjour, je suis Claire, hydrologue sur le bassin de la Seine. Pour suivre l'eau jusqu'au bout, il faut connaître chaque étape de son trajet et les mots exacts qui décrivent un cours d'eau, de l'amont jusqu'à l'aval."
+     },
+     "timonier": {
+      "items": [
+       {
+        "txt": "La source aménagée, où l'eau sort du sol",
+        "rang": 1
+       },
+       {
+        "txt": "Un petit village traversé par la rivière",
+        "rang": 2
+       },
+       {
+        "txt": "La Seine à Paris, sous la tour Eiffel",
+        "rang": 3
+       },
+       {
+        "txt": "L'estuaire et ses digues, près du Havre",
+        "rang": 4
+       },
+       {
+        "txt": "L'embouchure à marée basse, face à la mer",
+        "rang": 5
+       }
+      ],
+      "consigne": "Remets ces cinq paysages de la Seine dans l'ordre, de l'amont vers l'aval (de la source jusqu'à la mer).",
+      "indices": [
+       "Amont = vers la source ; aval = vers la mer.",
+       "L'estuaire près du Havre précède l'embouchure face à la mer.",
+       "Le petit village est en amont de Paris."
+      ],
+      "dialogue": "Bonjour, je suis Claire, hydrologue sur le bassin de la Seine. Pour suivre l'eau jusqu'au bout, il faut connaître chaque étape de son trajet et les mots exacts qui décrivent un cours d'eau, de l'amont jusqu'à l'aval."
+     },
+     "mousse": {
+      "type": "ordre",
+      "items": [
+       {
+        "txt": "La source, où l'eau sort du sol",
+        "rang": 1
+       },
+       {
+        "txt": "La Seine à Paris",
+        "rang": 2
+       },
+       {
+        "txt": "L'embouchure face à la mer",
+        "rang": 3
+       }
+      ],
+      "consigne": "Remets ces trois étapes de la Seine dans l'ordre, du début jusqu'à la mer.",
+      "indices": [
+       "Ouvre la fiche « Le trajet de l'eau, de la source à la mer ».",
+       "La source est tout au début.",
+       "La mer est tout à la fin."
+      ],
+      "dialogue": "Bonjour, je suis Claire, hydrologue sur le bassin de la Seine. Pour suivre l'eau jusqu'au bout, il faut connaître chaque étape de son trajet et les mots exacts qui décrivent un cours d'eau, de l'amont jusqu'à l'aval."
+     },
+     "lieutenant": {
+      "type": "ordre",
+      "items": [
+       {
+        "txt": "La source",
+        "rang": 1
+       },
+       {
+        "txt": "Le torrent",
+        "rang": 2
+       },
+       {
+        "txt": "Le ruisseau",
+        "rang": 3
+       },
+       {
+        "txt": "La rivière",
+        "rang": 4
+       },
+       {
+        "txt": "Le fleuve",
+        "rang": 5
+       },
+       {
+        "txt": "L'estuaire et la mer",
+        "rang": 6
+       }
+      ],
+      "consigne": "Claire a mélangé les étapes générales d'un cours d'eau. Remets-les de la source jusqu'à la mer, puis choisis la phrase de la fiche qui donne ce trajet.",
+      "indices": [
+       "L'eau sort d'abord du sol à la source.",
+       "Le ruisseau devient rivière, puis fleuve.",
+       "Pour la justification : cherche « source, torrent, ruisseau »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche décrit le trajet complet de l'eau ?",
+       "options": [
+        "L'amont est la partie du cours d'eau située vers la source ; l'aval est la partie située vers l'embouchure.",
+        "De la pluie et de la fonte des neiges jusqu'à la mer, l'eau suit le trajet : source, torrent, ruisseau, rivière, fleuve, estuaire, mer.",
+        "En descendant vers l'aval, le débit du fleuve augmente parce qu'il reçoit l'eau de ses affluents.",
+        "Un méandre est une courbe formée par un cours d'eau, et la berge est la bande de terre qui le borde."
+       ],
+       "bonne": 1
+      },
+      "dialogue": "Bonjour, je suis Claire, hydrologue sur le bassin de la Seine. Pour suivre l'eau jusqu'au bout, il faut connaître chaque étape de son trajet et les mots exacts qui décrivent un cours d'eau, de l'amont jusqu'à l'aval."
+     },
+     "second": {
+      "type": "plan",
+      "titre": "Vue d'ensemble d'un cours d'eau",
+      "colonnes": 3,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "Amont"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "La source"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "Un torrent"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "Un méandre"
+       },
+       {
+        "libelle": "Repère 5",
+        "reponse": "Une confluence"
+       },
+       {
+        "libelle": "Repère 6",
+        "reponse": "Un affluent"
+       },
+       {
+        "libelle": "Repère 7",
+        "reponse": "Aval"
+       },
+       {
+        "libelle": "Repère 8",
+        "reponse": "L'estuaire"
+       },
+       {
+        "libelle": "Repère 9",
+        "reponse": "La mer"
+       }
+      ],
+      "etiquettes": [
+       "Amont",
+       "La source",
+       "Un torrent",
+       "Un méandre",
+       "Une confluence",
+       "Un affluent",
+       "Aval",
+       "L'estuaire",
+       "La mer",
+       "Un glacier"
+      ],
+      "consigne": "Place les neuf mots sur leurs repères (une étiquette est en trop), puis choisis la phrase de la fiche qui définit amont et aval.<svg viewBox=\"0 0 620 520\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px' aria-label=\"Vue d'ensemble d'un cours d'eau (repères numérotés)\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"420\" fill=\"#e9f4fb\"/><path d=\"M0,300 L120,110 L200,180 L280,90 L360,210 L470,250 L620,280 L900,300 L900,420 L0,420 Z\" fill=\"#cbb78e\" stroke=\"#9c8558\" stroke-width=\"2\"/><path d=\"M60,300 L120,110 L180,300 Z\" fill=\"#f3f6f8\" opacity=\".9\"/><path d=\"M230,300 L280,90 L330,300 Z\" fill=\"#f3f6f8\" opacity=\".9\"/><path d=\"M280,120 C300,190 250,230 300,260 C360,295 420,270 470,300 C540,340 640,320 700,350 L900,360\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M120,140 C150,200 220,220 260,245\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"5\"/><path d=\"M470,300 C520,270 560,290 600,330\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"5\"/><path d=\"M820,320 L900,320 L900,420 L790,420 Z\" fill=\"#7fc0e8\"/><g font-size=\"16\" fill=\"#33475e\" font-weight=\"600\"><text x=\"245\" y=\"80\">amont</text><text x=\"770\" y=\"310\">aval</text></g><circle cx='167' cy='88' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='167' y='94' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='192' cy='146' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='192' y='152' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='105' cy='229' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='105' y='235' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='229' cy='322' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='229' y='328' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><circle cx='322' cy='369' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='322' y='375' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><circle cx='415' cy='416' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='415' y='422' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6</text><circle cx='496' cy='374' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='496' y='380' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>7</text><circle cx='546' cy='447' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='546' y='453' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>8</text><circle cx='577' cy='484' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='577' y='490' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>9</text></svg>",
+      "indices": [
+       "« Un glacier » n'est pas demandé sur ce schéma.",
+       "La confluence est le point où deux cours d'eau se rejoignent.",
+       "Pour la justification : cherche « située vers la source »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche définit amont et aval ?",
+       "options": [
+        "De la pluie et de la fonte des neiges jusqu'à la mer, l'eau suit le trajet : source, torrent, ruisseau, rivière, fleuve, estuaire, mer.",
+        "Un affluent est un cours d'eau qui se jette dans un autre cours d'eau ; l'endroit où ils se rejoignent s'appelle une confluence.",
+        "L'amont est la partie du cours d'eau située vers la source ; l'aval est la partie située vers l'embouchure.",
+        "L'embouchure est l'endroit où le fleuve se jette dans la mer : elle peut former un estuaire simple ou un delta ramifié."
+       ],
+       "bonne": 2
+      },
+      "dialogue": "Bonjour, je suis Claire, hydrologue sur le bassin de la Seine. Pour suivre l'eau jusqu'au bout, il faut connaître chaque étape de son trajet et les mots exacts qui décrivent un cours d'eau, de l'amont jusqu'à l'aval."
+     }
+    },
+    {
+     "id": "e14-2",
+     "escale": 14,
+     "ordre": 2,
+     "titre": "Les mots du cours d'eau",
+     "decor": "seine-source",
+     "objet_principal": "objet-2",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "claire",
+     "probleme_narratif": "Claire vérifie que tu connais le sens exact des mots du cours d'eau.",
+     "enjeu": "Les rapports des hydrologues emploient un vocabulaire précis qu'il faut comprendre sans erreur.",
+     "episode_du_roman": "Séance 14 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Ordonner des paysages de la source à l'embouchure",
+     "pourquoi_ce_savoir_ici": "La séance « La Seine — De la source à la mer » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "eclat",
+      "description": "Chaque définition se relie au bon mot sur la page du carnet."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l14",
+     "type": "association",
+     "niveau_variantes": "Découverte (association) ; Agent CM1 (association) ; Agent CM2 (association) ; Géographe (trous) ; Chef de mission (association). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "L'amont est la partie vers la source ; l'aval, vers l'embouchure ; un méandre est une courbe ; un affluent se jette dans un autre cours d'eau ; l'estuaire est la zone où l'eau douce se mélange à l'eau salée ; la berge borde le cours d'eau ; l'embouchure est la partie finale qui rejoint la mer.",
+     "matelot": {
+      "paires": [
+       {
+        "g": "Partie du cours d'eau vers la source",
+        "d": "l'amont"
+       },
+       {
+        "g": "Partie du cours d'eau vers l'embouchure",
+        "d": "l'aval"
+       },
+       {
+        "g": "Courbe formée par un cours d'eau",
+        "d": "un méandre"
+       },
+       {
+        "g": "Cours d'eau qui se jette dans un autre",
+        "d": "un affluent"
+       },
+       {
+        "g": "Zone où l'eau douce se mélange à l'eau salée",
+        "d": "un estuaire"
+       }
+      ],
+      "consigne": "Claire emploie des mots précis pour décrire la rivière. Relie chaque définition au mot qui convient.",
+      "indices": [
+       "« Amont » rappelle « montagne » : c'est vers la source.",
+       "Un méandre est une courbe.",
+       "L'estuaire mélange eau douce et eau salée."
+      ],
+      "dialogue": "Pour lire mes relevés, il faut connaître les mots exacts du cours d'eau."
+     },
+     "timonier": {
+      "paires": [
+       {
+        "g": "Partie du cours d'eau comprise entre un point et la source",
+        "d": "l'amont"
+       },
+       {
+        "g": "Partie comprise entre un point et l'embouchure",
+        "d": "l'aval"
+       },
+       {
+        "g": "Courbe formée par un cours d'eau",
+        "d": "un méandre"
+       },
+       {
+        "g": "Cours d'eau qui se jette dans un autre",
+        "d": "un affluent"
+       },
+       {
+        "g": "Zone où l'eau douce se mélange à l'eau salée",
+        "d": "un estuaire"
+       },
+       {
+        "g": "Bande de terre qui borde un cours d'eau",
+        "d": "la berge"
+       },
+       {
+        "g": "Partie finale d'un fleuve qui se jette dans la mer",
+        "d": "l'embouchure"
+       }
+      ],
+      "consigne": "Relie chaque définition au mot exact du vocabulaire du cours d'eau.",
+      "indices": [
+       "La berge est la bande de terre qui borde l'eau.",
+       "L'embouchure peut être un estuaire ou un delta.",
+       "Un affluent se jette dans un autre cours d'eau."
+      ],
+      "dialogue": "Pour lire mes relevés, il faut connaître les mots exacts du cours d'eau."
+     },
+     "mousse": {
+      "type": "association",
+      "paires": [
+       {
+        "g": "L'amont",
+        "d": "Vers la source"
+       },
+       {
+        "g": "L'aval",
+        "d": "Vers la mer"
+       },
+       {
+        "g": "Un méandre",
+        "d": "Une courbe de la rivière"
+       }
+      ],
+      "consigne": "Relie chaque mot simple à son sens.",
+      "indices": [
+       "Ouvre la fiche « Le trajet de l'eau, de la source à la mer ».",
+       "Amont = vers la montagne et la source.",
+       "Un méandre tourne."
+      ],
+      "dialogue": "Il faut relier chaque élément à ce qui lui correspond."
+     },
+     "lieutenant": {
+      "type": "trous",
+      "texte": "<p>L'eau descend de l'[[amont]] vers l'[[aval]]. Un [[affluent]] se jette dans un autre cours d'eau à une [[confluence]]. Une courbe du fleuve s'appelle un [[méandre]].</p>",
+      "etiquettes": [
+       "amont",
+       "aval",
+       "affluent",
+       "confluence",
+       "méandre",
+       "delta"
+      ],
+      "consigne": "Complète les notes de terrain de Claire (un mot est en trop), puis choisis la phrase de la fiche qui définit affluent et confluence.",
+      "indices": [
+       "On descend de l'amont vers l'aval.",
+       "Deux cours d'eau se rejoignent à une confluence.",
+       "Pour la justification : cherche « s'appelle une confluence »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche définit affluent et confluence ?",
+       "options": [
+        "Un affluent est un cours d'eau qui se jette dans un autre cours d'eau ; l'endroit où ils se rejoignent s'appelle une confluence.",
+        "Un méandre est une courbe formée par un cours d'eau, et la berge est la bande de terre qui le borde.",
+        "L'embouchure est l'endroit où le fleuve se jette dans la mer : elle peut former un estuaire simple ou un delta ramifié.",
+        "En descendant vers l'aval, le débit du fleuve augmente parce qu'il reçoit l'eau de ses affluents."
+       ],
+       "bonne": 0
+      },
+      "dialogue": "Il manque des mots dans mon carnet. Remettez-les à leur place."
+     },
+     "second": {
+      "type": "association",
+      "paires": [
+       {
+        "g": "Partie du cours d'eau vers la source",
+        "d": "l'amont"
+       },
+       {
+        "g": "Partie du cours d'eau vers l'embouchure",
+        "d": "l'aval"
+       },
+       {
+        "g": "Endroit où deux cours d'eau se rejoignent",
+        "d": "une confluence"
+       },
+       {
+        "g": "Courbe formée par un cours d'eau",
+        "d": "un méandre"
+       },
+       {
+        "g": "Bande de terre qui borde le cours d'eau",
+        "d": "la berge"
+       },
+       {
+        "g": "Embouchure ramifiée en plusieurs bras",
+        "d": "un delta"
+       }
+      ],
+      "consigne": "Relie chaque définition précise au bon mot du cours d'eau, puis choisis la phrase de la fiche qui définit méandre et berge.",
+      "indices": [
+       "La confluence est un point de rencontre.",
+       "La berge borde le cours d'eau.",
+       "Pour la justification : cherche « bande de terre »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche définit méandre et berge ?",
+       "options": [
+        "Un affluent est un cours d'eau qui se jette dans un autre cours d'eau ; l'endroit où ils se rejoignent s'appelle une confluence.",
+        "L'amont est la partie du cours d'eau située vers la source ; l'aval est la partie située vers l'embouchure.",
+        "De la pluie et de la fonte des neiges jusqu'à la mer, l'eau suit le trajet : source, torrent, ruisseau, rivière, fleuve, estuaire, mer.",
+        "Un méandre est une courbe formée par un cours d'eau, et la berge est la bande de terre qui le borde."
+       ],
+       "bonne": 3
+      },
+      "dialogue": "Il faut relier chaque élément à ce qui lui correspond."
+     }
+    },
+    {
+     "id": "e14-3",
+     "escale": 14,
+     "ordre": 3,
+     "titre": "Sur le schéma du cours d'eau",
+     "decor": "seine-source",
+     "objet_principal": "objet-3",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "claire",
+     "probleme_narratif": "Claire déplie son schéma muet et te demande de replacer chaque étiquette.",
+     "enjeu": "Repérer chaque élément sur le schéma permet de situer où l'eau se rassemble.",
+     "episode_du_roman": "Séance 14 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Ordonner des paysages de la source à l'embouchure",
+     "pourquoi_ce_savoir_ici": "La séance « La Seine — De la source à la mer » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "calme",
+      "description": "Les repères s'illuminent tout le long de la vallée jusqu'à la mer."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l14",
+     "type": "plan",
+     "niveau_variantes": "Découverte (qcm) ; Agent CM1 (plan) ; Agent CM2 (plan) ; Géographe (plan) ; Chef de mission (qcm). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "En partant du haut : amont, la source, un torrent, un méandre, une confluence (où deux cours d'eau se rejoignent), un affluent (celui qui arrive), aval, l'estuaire et la mer.",
+     "matelot": {
+      "titre": "Vue d'ensemble d'un cours d'eau",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "La source"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "Un torrent"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "Un méandre"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "Un affluent"
+       },
+       {
+        "libelle": "Repère 5",
+        "reponse": "L'estuaire"
+       }
+      ],
+      "consigne": "Claire déplie sa vue d'ensemble d'un cours d'eau. Place chaque étiquette sur le bon repère.<svg viewBox=\"0 0 620 520\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px' aria-label=\"Vue d'ensemble d'un cours d'eau (repères numérotés)\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"420\" fill=\"#e9f4fb\"/><path d=\"M0,300 L120,110 L200,180 L280,90 L360,210 L470,250 L620,280 L900,300 L900,420 L0,420 Z\" fill=\"#cbb78e\" stroke=\"#9c8558\" stroke-width=\"2\"/><path d=\"M60,300 L120,110 L180,300 Z\" fill=\"#f3f6f8\" opacity=\".9\"/><path d=\"M230,300 L280,90 L330,300 Z\" fill=\"#f3f6f8\" opacity=\".9\"/><path d=\"M280,120 C300,190 250,230 300,260 C360,295 420,270 470,300 C540,340 640,320 700,350 L900,360\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M120,140 C150,200 220,220 260,245\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"5\"/><path d=\"M470,300 C520,270 560,290 600,330\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"5\"/><path d=\"M820,320 L900,320 L900,420 L790,420 Z\" fill=\"#7fc0e8\"/><g font-size=\"16\" fill=\"#33475e\" font-weight=\"600\"><text x=\"245\" y=\"80\">amont</text><text x=\"770\" y=\"310\">aval</text></g><circle cx='192' cy='146' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='192' y='152' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='105' cy='229' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='105' y='235' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='229' cy='322' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='229' y='328' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='415' cy='416' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='415' y='422' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><circle cx='546' cy='447' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='546' y='453' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text></svg>",
+      "indices": [
+       "La source est en haut, où l'eau sort du sol.",
+       "Un méandre est une courbe de la rivière.",
+       "L'estuaire est juste avant la mer."
+      ],
+      "dialogue": "Place chaque élément sur mon schéma, de l'amont jusqu'à l'aval."
+     },
+     "timonier": {
+      "titre": "Vue d'ensemble d'un cours d'eau",
+      "colonnes": 3,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "Amont"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "La source"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "Un torrent"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "Un méandre"
+       },
+       {
+        "libelle": "Repère 5",
+        "reponse": "Une confluence"
+       },
+       {
+        "libelle": "Repère 6",
+        "reponse": "Un affluent"
+       },
+       {
+        "libelle": "Repère 7",
+        "reponse": "Aval"
+       },
+       {
+        "libelle": "Repère 8",
+        "reponse": "L'estuaire"
+       },
+       {
+        "libelle": "Repère 9",
+        "reponse": "La mer"
+       }
+      ],
+      "consigne": "Place les neuf mots sur leurs repères, de l'amont jusqu'à la mer.<svg viewBox=\"0 0 620 520\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px' aria-label=\"Vue d'ensemble d'un cours d'eau (repères numérotés)\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"420\" fill=\"#e9f4fb\"/><path d=\"M0,300 L120,110 L200,180 L280,90 L360,210 L470,250 L620,280 L900,300 L900,420 L0,420 Z\" fill=\"#cbb78e\" stroke=\"#9c8558\" stroke-width=\"2\"/><path d=\"M60,300 L120,110 L180,300 Z\" fill=\"#f3f6f8\" opacity=\".9\"/><path d=\"M230,300 L280,90 L330,300 Z\" fill=\"#f3f6f8\" opacity=\".9\"/><path d=\"M280,120 C300,190 250,230 300,260 C360,295 420,270 470,300 C540,340 640,320 700,350 L900,360\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M120,140 C150,200 220,220 260,245\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"5\"/><path d=\"M470,300 C520,270 560,290 600,330\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"5\"/><path d=\"M820,320 L900,320 L900,420 L790,420 Z\" fill=\"#7fc0e8\"/><g font-size=\"16\" fill=\"#33475e\" font-weight=\"600\"><text x=\"245\" y=\"80\">amont</text><text x=\"770\" y=\"310\">aval</text></g><circle cx='167' cy='88' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='167' y='94' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='192' cy='146' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='192' y='152' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='105' cy='229' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='105' y='235' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='229' cy='322' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='229' y='328' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><circle cx='322' cy='369' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='322' y='375' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><circle cx='415' cy='416' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='415' y='422' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6</text><circle cx='496' cy='374' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='496' y='380' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>7</text><circle cx='546' cy='447' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='546' y='453' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>8</text><circle cx='577' cy='484' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='577' y='490' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>9</text></svg>",
+      "indices": [
+       "La confluence est le point où deux cours d'eau se rejoignent.",
+       "L'affluent est le cours d'eau secondaire qui arrive.",
+       "Amont est en haut, aval en bas."
+      ],
+      "dialogue": "Place chaque élément sur mon schéma, de l'amont jusqu'à l'aval."
+     },
+     "mousse": {
+      "type": "qcm",
+      "questions": [
+       {
+        "q": "Où l'eau d'une rivière sort-elle du sol ?",
+        "options": [
+         "à la source",
+         "à la mer",
+         "sur un pont"
+        ],
+        "bonne": 0,
+        "explication": "C'est le point de départ du cours d'eau."
+       },
+       {
+        "q": "Pourquoi un fleuve transporte-t-il plus d'eau en arrivant vers la mer ?",
+        "options": [
+         "parce qu'il reçoit l'eau de ses affluents",
+         "parce qu'il fait plus chaud",
+         "parce qu'il y a des bateaux"
+        ],
+        "bonne": 0,
+        "explication": "Les affluents lui apportent de l'eau."
+       }
+      ],
+      "consigne": "Claire te pose deux questions sur la rivière.",
+      "indices": [
+       "Ouvre la fiche « Le trajet de l'eau, de la source à la mer ».",
+       "La source est le début du cours d'eau.",
+       "Les affluents grossissent le fleuve."
+      ],
+      "dialogue": "J'ai quelques questions pour vous. Lisez bien le document avant de répondre."
+     },
+     "lieutenant": {
+      "type": "plan",
+      "titre": "Vue d'ensemble d'un cours d'eau",
+      "colonnes": 3,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "Amont"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "La source"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "Un méandre"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "Une confluence"
+       },
+       {
+        "libelle": "Repère 5",
+        "reponse": "Un affluent"
+       },
+       {
+        "libelle": "Repère 6",
+        "reponse": "L'estuaire"
+       }
+      ],
+      "etiquettes": [
+       "Amont",
+       "La source",
+       "Un méandre",
+       "Une confluence",
+       "Un affluent",
+       "L'estuaire"
+      ],
+      "consigne": "Place ces six repères sur le schéma, puis choisis la phrase de la fiche qui décrit l'embouchure.<svg viewBox=\"0 0 620 520\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px' aria-label=\"Vue d'ensemble d'un cours d'eau (repères numérotés)\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"420\" fill=\"#e9f4fb\"/><path d=\"M0,300 L120,110 L200,180 L280,90 L360,210 L470,250 L620,280 L900,300 L900,420 L0,420 Z\" fill=\"#cbb78e\" stroke=\"#9c8558\" stroke-width=\"2\"/><path d=\"M60,300 L120,110 L180,300 Z\" fill=\"#f3f6f8\" opacity=\".9\"/><path d=\"M230,300 L280,90 L330,300 Z\" fill=\"#f3f6f8\" opacity=\".9\"/><path d=\"M280,120 C300,190 250,230 300,260 C360,295 420,270 470,300 C540,340 640,320 700,350 L900,360\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M120,140 C150,200 220,220 260,245\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"5\"/><path d=\"M470,300 C520,270 560,290 600,330\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"5\"/><path d=\"M820,320 L900,320 L900,420 L790,420 Z\" fill=\"#7fc0e8\"/><g font-size=\"16\" fill=\"#33475e\" font-weight=\"600\"><text x=\"245\" y=\"80\">amont</text><text x=\"770\" y=\"310\">aval</text></g><circle cx='167' cy='88' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='167' y='94' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='192' cy='146' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='192' y='152' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='229' cy='322' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='229' y='328' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='322' cy='369' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='322' y='375' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><circle cx='415' cy='416' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='415' y='422' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><circle cx='546' cy='447' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='546' y='453' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6</text></svg>",
+      "indices": [
+       "Amont est tout en haut, près de la source.",
+       "La confluence précède ou rejoint l'affluent.",
+       "Pour la justification : cherche « estuaire simple ou un delta ramifié »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche décrit l'embouchure ?",
+       "options": [
+        "De la pluie et de la fonte des neiges jusqu'à la mer, l'eau suit le trajet : source, torrent, ruisseau, rivière, fleuve, estuaire, mer.",
+        "L'embouchure est l'endroit où le fleuve se jette dans la mer : elle peut former un estuaire simple ou un delta ramifié.",
+        "L'amont est la partie du cours d'eau située vers la source ; l'aval est la partie située vers l'embouchure.",
+        "En descendant vers l'aval, le débit du fleuve augmente parce qu'il reçoit l'eau de ses affluents."
+       ],
+       "bonne": 1
+      },
+      "dialogue": "Voici mon schéma. Placez chaque étiquette au bon endroit."
+     },
+     "second": {
+      "type": "qcm",
+      "questions": [
+       {
+        "q": "Pourquoi le débit augmente-t-il de l'amont vers l'aval ?",
+        "options": [
+         "le fleuve reçoit l'eau de ses affluents",
+         "la pente devient plus raide",
+         "l'eau s'évapore moins",
+         "le lit se rétrécit"
+        ],
+        "bonne": 0,
+        "explication": "Chaque affluent apporte de l'eau supplémentaire."
+       },
+       {
+        "q": "Quelle différence y a-t-il entre un estuaire et un delta ?",
+        "options": [
+         "un estuaire est une embouchure simple, un delta est ramifié",
+         "un estuaire est en montagne, un delta en plaine",
+         "un delta est toujours en eau douce",
+         "il n'y a aucune différence"
+        ],
+        "bonne": 0,
+        "explication": "La Seine a un estuaire, le Rhône un delta."
+       },
+       {
+        "q": "Comment appelle-t-on l'endroit où un affluent rejoint le cours d'eau principal ?",
+        "options": [
+         "une confluence",
+         "une berge",
+         "un méandre",
+         "une source"
+        ],
+        "bonne": 0,
+        "explication": "C'est le point de rencontre de deux cours d'eau."
+       }
+      ],
+      "consigne": "Réponds aux questions de Claire, puis choisis la phrase de la fiche sur le débit.",
+      "indices": [
+       "Pense aux affluents.",
+       "Un delta se divise en plusieurs bras.",
+       "Pour la justification : cherche « le débit du fleuve augmente »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche explique l'augmentation du débit ?",
+       "options": [
+        "L'embouchure est l'endroit où le fleuve se jette dans la mer : elle peut former un estuaire simple ou un delta ramifié.",
+        "Un méandre est une courbe formée par un cours d'eau, et la berge est la bande de terre qui le borde.",
+        "En descendant vers l'aval, le débit du fleuve augmente parce qu'il reçoit l'eau de ses affluents.",
+        "De la pluie et de la fonte des neiges jusqu'à la mer, l'eau suit le trajet : source, torrent, ruisseau, rivière, fleuve, estuaire, mer."
+       ],
+       "bonne": 2
+      },
+      "dialogue": "J'ai quelques questions pour vous. Lisez bien le document avant de répondre."
+     }
+    },
+    {
+     "id": "e14-4",
+     "escale": 14,
+     "ordre": 4,
+     "titre": "Le débit du fleuve",
+     "decor": "seine-source",
+     "objet_principal": "objet-4",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "claire",
+     "probleme_narratif": "Claire te pose quelques questions devant sa jauge de mesure.",
+     "enjeu": "Comprendre pourquoi le débit augmente explique la puissance d'un fleuve près de la mer.",
+     "episode_du_roman": "Séance 14 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Ordonner des paysages de la source à l'embouchure",
+     "pourquoi_ce_savoir_ici": "La séance « La Seine — De la source à la mer » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "carte",
+      "description": "La jauge enregistre tes réponses justes et valide le relevé du bassin."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l14",
+     "type": "qcm",
+     "niveau_variantes": "Agent CM2 (qcm) ; Géographe (vraifaux) ; Chef de mission (code). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "Le débit augmente vers l'aval parce que le fleuve reçoit l'eau de ses affluents. L'embouchure peut être un estuaire simple ou un delta ramifié. Les dix mots étudiés donnent l'indice 10 pour le carnet.",
+     "niveaux": [
+      "timonier",
+      "lieutenant",
+      "second"
+     ],
+     "timonier": {
+      "questions": [
+       {
+        "q": "Pourquoi le débit d'un fleuve augmente-t-il quand on descend vers l'aval ?",
+        "options": [
+         "parce qu'il reçoit l'eau de ses affluents",
+         "parce que l'eau coule toujours plus vite",
+         "parce qu'il pleut uniquement près de la mer",
+         "parce que le lit se rétrécit"
+        ],
+        "bonne": 0,
+        "explication": "Chaque affluent apporte de l'eau supplémentaire."
+       },
+       {
+        "q": "Quelles sont les deux formes possibles d'une embouchure ?",
+        "options": [
+         "un estuaire simple ou un delta ramifié",
+         "une source ou un torrent",
+         "une berge ou un méandre",
+         "une confluence ou un affluent"
+        ],
+        "bonne": 0,
+        "explication": "Estuaire simple (comme la Seine) ou delta ramifié (comme le Rhône)."
+       },
+       {
+        "q": "Combien de mots du vocabulaire du cours d'eau as-tu étudiés pour ton carnet ?",
+        "options": [
+         "10",
+         "4",
+         "6",
+         "15"
+        ],
+        "bonne": 0,
+        "explication": "Dix mots : c'est la valeur de l'indice cœur."
+       }
+      ],
+      "consigne": "Claire te pose trois questions pour vérifier que tu maîtrises le vocabulaire et le débit d'un fleuve.",
+      "indices": [
+       "Chaque affluent apporte de l'eau supplémentaire au fleuve.",
+       "Un delta a plusieurs bras ; un estuaire est une embouchure simple.",
+       "Compte les mots clés : source, torrent, amont, aval, affluent, confluence, méandre, berge, embouchure, estuaire."
+      ],
+      "dialogue": "Regarde cette jauge : sais-tu pourquoi le débit augmente vers l'aval ?"
+     },
+     "lieutenant": {
+      "type": "vraifaux",
+      "affirmations": [
+       {
+        "txt": "L'amont se trouve vers la source.",
+        "vrai": true,
+        "explication": "L'aval se trouve vers l'embouchure."
+       },
+       {
+        "txt": "Un affluent est un cours d'eau qui se jette directement dans l'océan.",
+        "vrai": false,
+        "explication": "Un affluent se jette dans un autre cours d'eau."
+       },
+       {
+        "txt": "Le débit d'un fleuve augmente grâce à ses affluents.",
+        "vrai": true,
+        "explication": "Chaque affluent apporte de l'eau."
+       },
+       {
+        "txt": "Une embouchure peut être un estuaire ou un delta.",
+        "vrai": true,
+        "explication": "Estuaire simple ou delta ramifié."
+       }
+      ],
+      "consigne": "Vérifie ces affirmations sur le cours d'eau, puis choisis la phrase de la fiche sur le débit.",
+      "indices": [
+       "Amont = vers la source.",
+       "Un cours d'eau qui se jette dans la mer est un fleuve.",
+       "Pour la justification : cherche « le débit du fleuve augmente »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche explique pourquoi le débit augmente ?",
+       "options": [
+        "En descendant vers l'aval, le débit du fleuve augmente parce qu'il reçoit l'eau de ses affluents.",
+        "L'amont est la partie du cours d'eau située vers la source ; l'aval est la partie située vers l'embouchure.",
+        "Un affluent est un cours d'eau qui se jette dans un autre cours d'eau ; l'endroit où ils se rejoignent s'appelle une confluence.",
+        "Un méandre est une courbe formée par un cours d'eau, et la berge est la bande de terre qui le borde."
+       ],
+       "bonne": 0
+      },
+      "dialogue": "Voici mes affirmations. À vous de dire lesquelles sont vraies."
+     },
+     "second": {
+      "type": "code",
+      "champs": [
+       {
+        "libelle": "Nombre de mots du vocabulaire du cours d'eau (indice cœur)",
+        "valeur": "10",
+        "longueur": 2
+       },
+       {
+        "libelle": "Nombre de formes d'embouchure citées dans la fiche (estuaire, delta)",
+        "valeur": "2",
+        "longueur": 1
+       },
+       {
+        "libelle": "Nombre d'étapes dans la chaîne source → … → mer de la fiche",
+        "valeur": "7",
+        "longueur": 1
+       }
+      ],
+      "consigne": "Claire te teste sur trois repères numériques de la séance, puis choisis la phrase de la fiche sur le trajet complet.",
+      "indices": [
+       "L'indice cœur vaut 10.",
+       "Estuaire et delta : 2 formes.",
+       "Compte : source, torrent, ruisseau, rivière, fleuve, estuaire, mer. Pour la justification : cherche « source, torrent »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche donne la chaîne complète de la source à la mer ?",
+       "options": [
+        "L'embouchure est l'endroit où le fleuve se jette dans la mer : elle peut former un estuaire simple ou un delta ramifié.",
+        "De la pluie et de la fonte des neiges jusqu'à la mer, l'eau suit le trajet : source, torrent, ruisseau, rivière, fleuve, estuaire, mer.",
+        "En descendant vers l'aval, le débit du fleuve augmente parce qu'il reçoit l'eau de ses affluents.",
+        "Un affluent est un cours d'eau qui se jette dans un autre cours d'eau ; l'endroit où ils se rejoignent s'appelle une confluence."
+       ],
+       "bonne": 1
+      },
+      "dialogue": "Ce cadenas ne s'ouvre qu'avec le bon code. Lisez bien le document."
+     }
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "id": "toulouse-les-usages-de-l-eau-douce",
+   "titre": "Besoin en eau",
+   "lieu": "Toulouse, à l'agence de l'eau au bord de la Garonne",
+   "matiere": "Géographie",
+   "periode_conseillee": "Période 5",
+   "episode": "Des façades de briques roses au bord de la Garonne, un pont ancien et, dans le bureau de l'agence, de grands graphiques sur la consommation d'eau.",
+   "scenarimage": "",
+   "mot": "USAGES",
+   "mot_origine": "Le mot-clé de la séance 15, à recopier sur la fiche de mission.",
+   "air": null,
+   "cinematique_ouverture": "transition-e15",
+   "cinematique_fin": "fin-e15",
+   "etats_decor": [],
+   "enigmes": [
+    {
+     "id": "e15-1",
+     "escale": 15,
+     "ordre": 1,
+     "titre": "Qui consomme l'eau douce ?",
+     "decor": "toulouse-garonne",
+     "objet_principal": "objet-1",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "lucas",
+     "probleme_narratif": "Lucas te montre la répartition des usages de l'eau douce en France.",
+     "enjeu": "Pour comprendre qui manque d'eau, il faut d'abord savoir qui la consomme.",
+     "episode_du_roman": "Séance 15 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Nommer les grands usages de l'eau douce",
+     "pourquoi_ce_savoir_ici": "La séance « Toulouse — Les usages de l'eau douce » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "eclat",
+      "description": "Les barres du graphique s'éclairent avec leurs pourcentages exacts."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l15",
+     "type": "association",
+     "niveau_variantes": "Découverte (qcm) ; Agent CM1 (association) ; Agent CM2 (association) ; Géographe (code) ; Chef de mission (code). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "L'usage agricole (irrigation des champs) représente 48 % ; l'usage domestique (boisson, hygiène, sanitaires, ménage) 24 % ; l'usage énergétique (centrales) 22 % ; l'usage industriel (usines, refroidissement) 6 % ; l'usage lié aux loisirs regroupe piscines et stations de ski.",
+     "matelot": {
+      "paires": [
+       {
+        "g": "Usage agricole (48 %)",
+        "d": "irrigation des champs"
+       },
+       {
+        "g": "Usage domestique (24 %)",
+        "d": "boisson, hygiène et ménage"
+       },
+       {
+        "g": "Usage énergétique (22 %)",
+        "d": "centrales hydroélectriques et refroidissement"
+       },
+       {
+        "g": "Usage industriel (6 %)",
+        "d": "lavage et refroidissement dans les usines"
+       }
+      ],
+      "consigne": "À Toulouse, Lucas te montre le graphique de l'agence de l'eau. Relie chaque usage de l'eau à ce qu'il recouvre.<svg viewBox='0 0 640 195' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Répartition des usages de l'eau douce en France (%)\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px'><rect width='640' height='195' rx='12' fill='#f4efe4'/><text x='320' y='26' text-anchor='middle' font-size='15' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Répartition des usages de l'eau douce en France (%)</text><text x='176' y='61' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage agricole</text><rect x='186' y='46' width='336' height='20' rx='4' fill='#2f7a4a'/><text x='530' y='61' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>48 %</text><text x='176' y='93' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage domestique</text><rect x='186' y='78' width='168' height='20' rx='4' fill='#1d3b5c'/><text x='362' y='93' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>24 %</text><text x='176' y='125' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage énergétique</text><rect x='186' y='110' width='154' height='20' rx='4' fill='#c9a24a'/><text x='348' y='125' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>22 %</text><text x='176' y='157' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage industriel</text><rect x='186' y='142' width='42' height='20' rx='4' fill='#6f5a47'/><text x='236' y='157' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6 %</text><text x='320' y='182' text-anchor='middle' font-size='11' font-style='italic' fill='#4b3a2c' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Source : livret « Mission géographique », séance 15.</text></svg>",
+      "indices": [
+       "L'agriculture arrose les champs : c'est la plus grande barre.",
+       "Domestique vient du mot maison : boire, se laver, cuisiner.",
+       "Industriel concerne les usines."
+      ],
+      "dialogue": "Salut, je suis Lucas, à l'agence de l'eau de Toulouse. Maintenant que tu connais le trajet de l'eau, regardons à quoi elle sert vraiment en France, combien chacun consomme, et par où elle passe avant de revenir à la rivière."
+     },
+     "timonier": {
+      "paires": [
+       {
+        "g": "Usage agricole",
+        "d": "48 % — irrigation des cultures"
+       },
+       {
+        "g": "Usage domestique",
+        "d": "24 % — boisson, hygiène, sanitaires"
+       },
+       {
+        "g": "Usage énergétique",
+        "d": "22 % — centrales hydroélectriques et thermiques"
+       },
+       {
+        "g": "Usage industriel",
+        "d": "6 % — lavage, chaudières, usines"
+       },
+       {
+        "g": "Usage lié aux loisirs",
+        "d": "piscines, patinoires, stations de ski"
+       }
+      ],
+      "consigne": "Lis le graphique de l'agence de l'eau, puis relie chaque usage à sa part ou à son exemple.<svg viewBox='0 0 640 195' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Répartition des usages de l'eau douce en France (%)\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px'><rect width='640' height='195' rx='12' fill='#f4efe4'/><text x='320' y='26' text-anchor='middle' font-size='15' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Répartition des usages de l'eau douce en France (%)</text><text x='176' y='61' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage agricole</text><rect x='186' y='46' width='336' height='20' rx='4' fill='#2f7a4a'/><text x='530' y='61' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>48 %</text><text x='176' y='93' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage domestique</text><rect x='186' y='78' width='168' height='20' rx='4' fill='#1d3b5c'/><text x='362' y='93' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>24 %</text><text x='176' y='125' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage énergétique</text><rect x='186' y='110' width='154' height='20' rx='4' fill='#c9a24a'/><text x='348' y='125' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>22 %</text><text x='176' y='157' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage industriel</text><rect x='186' y='142' width='42' height='20' rx='4' fill='#6f5a47'/><text x='236' y='157' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6 %</text><text x='320' y='182' text-anchor='middle' font-size='11' font-style='italic' fill='#4b3a2c' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Source : livret « Mission géographique », séance 15.</text></svg>",
+      "indices": [
+       "Regarde les pourcentages au bout de chaque barre.",
+       "48 %, c'est presque la moitié.",
+       "L'usage lié aux loisirs ne figure pas parmi les quatre grandes barres."
+      ],
+      "dialogue": "Salut, je suis Lucas, à l'agence de l'eau de Toulouse. Maintenant que tu connais le trajet de l'eau, regardons à quoi elle sert vraiment en France, combien chacun consomme, et par où elle passe avant de revenir à la rivière."
+     },
+     "mousse": {
+      "type": "qcm",
+      "questions": [
+       {
+        "q": "Quel usage consomme le plus d'eau douce en France ?",
+        "options": [
+         "l'usage agricole (48 %)",
+         "l'usage industriel (6 %)",
+         "l'usage domestique (24 %)"
+        ],
+        "bonne": 0,
+        "explication": "Près de la moitié de l'eau sert à arroser les cultures."
+       },
+       {
+        "q": "Combien de litres d'eau un Français consomme-t-il en moyenne chaque jour ?",
+        "options": [
+         "150 litres",
+         "15 litres",
+         "1 500 litres"
+        ],
+        "bonne": 0,
+        "explication": "En moyenne 150 L par jour."
+       }
+      ],
+      "consigne": "Regarde le graphique de Lucas et réponds à ses deux questions.<svg viewBox='0 0 640 195' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Répartition des usages de l'eau douce en France (%)\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px'><rect width='640' height='195' rx='12' fill='#f4efe4'/><text x='320' y='26' text-anchor='middle' font-size='15' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Répartition des usages de l'eau douce en France (%)</text><text x='176' y='61' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage agricole</text><rect x='186' y='46' width='336' height='20' rx='4' fill='#2f7a4a'/><text x='530' y='61' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>48 %</text><text x='176' y='93' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage domestique</text><rect x='186' y='78' width='168' height='20' rx='4' fill='#1d3b5c'/><text x='362' y='93' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>24 %</text><text x='176' y='125' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage énergétique</text><rect x='186' y='110' width='154' height='20' rx='4' fill='#c9a24a'/><text x='348' y='125' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>22 %</text><text x='176' y='157' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage industriel</text><rect x='186' y='142' width='42' height='20' rx='4' fill='#6f5a47'/><text x='236' y='157' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6 %</text><text x='320' y='182' text-anchor='middle' font-size='11' font-style='italic' fill='#4b3a2c' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Source : livret « Mission géographique », séance 15.</text></svg>",
+      "indices": [
+       "Ouvre la fiche « Les usages de l'eau douce en France ».",
+       "Cherche la plus longue barre sur le graphique.",
+       "La consommation moyenne est de 150 L par jour."
+      ],
+      "dialogue": "Salut, je suis Lucas, à l'agence de l'eau de Toulouse. Maintenant que tu connais le trajet de l'eau, regardons à quoi elle sert vraiment en France, combien chacun consomme, et par où elle passe avant de revenir à la rivière."
+     },
+     "lieutenant": {
+      "type": "code",
+      "champs": [
+       {
+        "libelle": "Part de l'usage agricole (en %)",
+        "valeur": "48",
+        "longueur": 2
+       },
+       {
+        "libelle": "Part de l'usage domestique (en %)",
+        "valeur": "24",
+        "longueur": 2
+       },
+       {
+        "libelle": "Part de l'usage industriel (en %)",
+        "valeur": "6",
+        "longueur": 1
+       }
+      ],
+      "consigne": "Lis le graphique de l'agence de l'eau, relève trois pourcentages clés, puis choisis la phrase de la fiche qui donne la répartition.<svg viewBox='0 0 640 195' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Répartition des usages de l'eau douce en France (%)\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px'><rect width='640' height='195' rx='12' fill='#f4efe4'/><text x='320' y='26' text-anchor='middle' font-size='15' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Répartition des usages de l'eau douce en France (%)</text><text x='176' y='61' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage agricole</text><rect x='186' y='46' width='336' height='20' rx='4' fill='#2f7a4a'/><text x='530' y='61' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>48 %</text><text x='176' y='93' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage domestique</text><rect x='186' y='78' width='168' height='20' rx='4' fill='#1d3b5c'/><text x='362' y='93' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>24 %</text><text x='176' y='125' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage énergétique</text><rect x='186' y='110' width='154' height='20' rx='4' fill='#c9a24a'/><text x='348' y='125' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>22 %</text><text x='176' y='157' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage industriel</text><rect x='186' y='142' width='42' height='20' rx='4' fill='#6f5a47'/><text x='236' y='157' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6 %</text><text x='320' y='182' text-anchor='middle' font-size='11' font-style='italic' fill='#4b3a2c' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Source : livret « Mission géographique », séance 15.</text></svg>",
+      "indices": [
+       "Lis les nombres au bout des barres.",
+       "L'usage domestique représente environ un quart (24 %).",
+       "Pour la justification : cherche « sert surtout à l'agriculture »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche donne les parts des quatre usages ?",
+       "options": [
+        "Un Français consomme en moyenne 150 litres d'eau par jour : la douche et les sanitaires comptent le plus, et la boisson seulement 1,5 litre.",
+        "L'eau prélevée est potabilisée, stockée dans un château d'eau, distribuée, puis collectée et nettoyée en station d'épuration avant le rejet.",
+        "En France, l'eau douce sert surtout à l'agriculture (48 %), devant les usages domestique (24 %), énergétique (22 %) et industriel (6 %).",
+        "L'eau rejetée en aval par la station d'épuration est propre pour la nature, mais elle n'est pas potable."
+       ],
+       "bonne": 2
+      },
+      "dialogue": "Salut, je suis Lucas, à l'agence de l'eau de Toulouse. Maintenant que tu connais le trajet de l'eau, regardons à quoi elle sert vraiment en France, combien chacun consomme, et par où elle passe avant de revenir à la rivière."
+     },
+     "second": {
+      "type": "code",
+      "champs": [
+       {
+        "libelle": "Consommation moyenne quotidienne d'un Français (en L)",
+        "valeur": "150",
+        "longueur": 3
+       },
+       {
+        "libelle": "Part cumulée agricole + domestique (en %)",
+        "valeur": "72",
+        "longueur": 2
+       },
+       {
+        "libelle": "Part de l'usage énergétique (en %)",
+        "valeur": "22",
+        "longueur": 2
+       }
+      ],
+      "consigne": "À l'agence de l'eau, Lucas te demande trois chiffres clés (consommation quotidienne et pourcentages), puis la phrase de la fiche sur la consommation d'un Français.<svg viewBox='0 0 640 195' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Répartition des usages de l'eau douce en France (%)\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px'><rect width='640' height='195' rx='12' fill='#f4efe4'/><text x='320' y='26' text-anchor='middle' font-size='15' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Répartition des usages de l'eau douce en France (%)</text><text x='176' y='61' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage agricole</text><rect x='186' y='46' width='336' height='20' rx='4' fill='#2f7a4a'/><text x='530' y='61' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>48 %</text><text x='176' y='93' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage domestique</text><rect x='186' y='78' width='168' height='20' rx='4' fill='#1d3b5c'/><text x='362' y='93' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>24 %</text><text x='176' y='125' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage énergétique</text><rect x='186' y='110' width='154' height='20' rx='4' fill='#c9a24a'/><text x='348' y='125' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>22 %</text><text x='176' y='157' text-anchor='end' font-size='14' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Usage industriel</text><rect x='186' y='142' width='42' height='20' rx='4' fill='#6f5a47'/><text x='236' y='157' font-size='13' font-weight='700' fill='#1b2a3a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6 %</text><text x='320' y='182' text-anchor='middle' font-size='11' font-style='italic' fill='#4b3a2c' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Source : livret « Mission géographique », séance 15.</text></svg>",
+      "indices": [
+       "48 + 24 = 72 %.",
+       "Un Français consomme 150 L par jour en moyenne.",
+       "Pour la justification : cherche « 150 litres d'eau par jour »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche donne la consommation moyenne d'un Français ?",
+       "options": [
+        "Un Français consomme en moyenne 150 litres d'eau par jour : la douche et les sanitaires comptent le plus, et la boisson seulement 1,5 litre.",
+        "En France, l'eau douce sert surtout à l'agriculture (48 %), devant les usages domestique (24 %), énergétique (22 %) et industriel (6 %).",
+        "L'eau prélevée est potabilisée, stockée dans un château d'eau, distribuée, puis collectée et nettoyée en station d'épuration avant le rejet.",
+        "L'eau rejetée en aval par la station d'épuration est propre pour la nature, mais elle n'est pas potable."
+       ],
+       "bonne": 0
+      },
+      "dialogue": "Salut, je suis Lucas, à l'agence de l'eau de Toulouse. Maintenant que tu connais le trajet de l'eau, regardons à quoi elle sert vraiment en France, combien chacun consomme, et par où elle passe avant de revenir à la rivière."
+     }
+    },
+    {
+     "id": "e15-2",
+     "escale": 15,
+     "ordre": 2,
+     "titre": "Le trajet de l'eau consommée",
+     "decor": "toulouse-garonne",
+     "objet_principal": "objet-2",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "lucas",
+     "probleme_narratif": "Lucas te demande de remettre dans l'ordre le trajet de l'eau consommée.",
+     "enjeu": "Une seule étape inversée et l'eau distribuée ne serait plus potable.",
+     "episode_du_roman": "Séance 15 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Nommer les grands usages de l'eau douce",
+     "pourquoi_ce_savoir_ici": "La séance « Toulouse — Les usages de l'eau douce » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "calme",
+      "description": "L'eau circule étape par étape, du prélèvement au rejet en aval."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l15",
+     "type": "ordre",
+     "niveau_variantes": "Découverte (ordre) ; Agent CM1 (ordre) ; Agent CM2 (ordre) ; Géographe (ordre) ; Chef de mission (ordre). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "On prélève l'eau dans la rivière ou la nappe, on la rend potable, on la stocke dans un château d'eau, on la distribue aux habitations, puis on collecte les eaux usées, on les nettoie à la station d'épuration et on rejette l'eau épurée dans le milieu naturel.",
+     "matelot": {
+      "items": [
+       {
+        "txt": "Prélèvement dans la rivière ou dans la nappe",
+        "rang": 1
+       },
+       {
+        "txt": "Potabilisation dans l'usine d'eau potable",
+        "rang": 2
+       },
+       {
+        "txt": "Distribution jusqu'aux habitations",
+        "rang": 3
+       },
+       {
+        "txt": "Traitement des eaux usées à la station d'épuration",
+        "rang": 4
+       },
+       {
+        "txt": "Rejet de l'eau épurée dans le milieu naturel",
+        "rang": 5
+       }
+      ],
+      "consigne": "Lucas a mélangé les étapes du trajet de l'eau du robinet. Remets ces cinq étapes dans l'ordre.",
+      "indices": [
+       "On commence par prélever l'eau dans la rivière ou la nappe.",
+       "Il faut la rendre potable avant de la distribuer.",
+       "La station d'épuration nettoie les eaux usées avant le rejet."
+      ],
+      "dialogue": "Remets ces étapes dans le bon ordre, du prélèvement jusqu'au rejet."
+     },
+     "timonier": {
+      "items": [
+       {
+        "txt": "Prélèvement dans la rivière ou dans la nappe",
+        "rang": 1
+       },
+       {
+        "txt": "Potabilisation dans l'usine d'eau potable",
+        "rang": 2
+       },
+       {
+        "txt": "Stockage dans le château d'eau",
+        "rang": 3
+       },
+       {
+        "txt": "Distribution jusqu'aux habitations",
+        "rang": 4
+       },
+       {
+        "txt": "Collecte des eaux usées",
+        "rang": 5
+       },
+       {
+        "txt": "Traitement à la station d'épuration",
+        "rang": 6
+       },
+       {
+        "txt": "Rejet de l'eau épurée dans le milieu naturel",
+        "rang": 7
+       }
+      ],
+      "consigne": "Remets dans l'ordre les sept étapes du trajet de l'eau consommée, du prélèvement au rejet dans la nature.",
+      "indices": [
+       "Prélèvement → potabilisation → stockage → distribution.",
+       "Après l'utilisation, on collecte les eaux usées.",
+       "Le rejet dans le milieu naturel est la toute dernière étape."
+      ],
+      "dialogue": "Remets ces étapes dans le bon ordre, du prélèvement jusqu'au rejet."
+     },
+     "mousse": {
+      "type": "ordre",
+      "items": [
+       {
+        "txt": "On prélève l'eau dans la rivière",
+        "rang": 1
+       },
+       {
+        "txt": "On la rend potable",
+        "rang": 2
+       },
+       {
+        "txt": "On la distribue dans les maisons",
+        "rang": 3
+       },
+       {
+        "txt": "On la nettoie à la station d'épuration",
+        "rang": 4
+       }
+      ],
+      "consigne": "Remets ces quatre étapes du trajet de l'eau dans l'ordre.",
+      "indices": [
+       "Ouvre la fiche « Les usages de l'eau douce en France ».",
+       "On commence par prendre l'eau dans la nature.",
+       "La station d'épuration vient après l'utilisation à la maison."
+      ],
+      "dialogue": "Mes étapes sont mélangées. Remettez-les dans le bon ordre."
+     },
+     "lieutenant": {
+      "type": "ordre",
+      "items": [
+       {
+        "txt": "Prélèvement dans la rivière ou la nappe",
+        "rang": 1
+       },
+       {
+        "txt": "Potabilisation",
+        "rang": 2
+       },
+       {
+        "txt": "Stockage dans le château d'eau",
+        "rang": 3
+       },
+       {
+        "txt": "Distribution aux habitations",
+        "rang": 4
+       },
+       {
+        "txt": "Collecte des eaux usées",
+        "rang": 5
+       },
+       {
+        "txt": "Nettoyage en station d'épuration",
+        "rang": 6
+       },
+       {
+        "txt": "Rejet de l'eau épurée dans le milieu naturel",
+        "rang": 7
+       }
+      ],
+      "consigne": "Remets les sept étapes du trajet de l'eau consommée dans l'ordre, puis choisis la phrase de la fiche qui le résume.",
+      "indices": [
+       "On prélève, on rend potable, on stocke, on distribue.",
+       "Ensuite on collecte les eaux usées et on les nettoie.",
+       "Pour la justification : cherche « stockée dans un château d'eau »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche résume le trajet de l'eau consommée ?",
+       "options": [
+        "En France, l'eau douce sert surtout à l'agriculture (48 %), devant les usages domestique (24 %), énergétique (22 %) et industriel (6 %).",
+        "L'eau prélevée est potabilisée, stockée dans un château d'eau, distribuée, puis collectée et nettoyée en station d'épuration avant le rejet.",
+        "Un Français consomme en moyenne 150 litres d'eau par jour : la douche et les sanitaires comptent le plus, et la boisson seulement 1,5 litre.",
+        "L'eau rejetée en aval par la station d'épuration est propre pour la nature, mais elle n'est pas potable."
+       ],
+       "bonne": 1
+      },
+      "dialogue": "Mes étapes sont mélangées. Remettez-les dans le bon ordre."
+     },
+     "second": {
+      "type": "ordre",
+      "items": [
+       {
+        "txt": "Prélèvement dans la rivière ou la nappe",
+        "rang": 1
+       },
+       {
+        "txt": "Traitement à l'usine d'eau potable",
+        "rang": 2
+       },
+       {
+        "txt": "Stockage dans le château d'eau",
+        "rang": 3
+       },
+       {
+        "txt": "Distribution jusqu'au robinet",
+        "rang": 4
+       },
+       {
+        "txt": "Collecte des eaux usées",
+        "rang": 5
+       },
+       {
+        "txt": "Traitement en station d'épuration",
+        "rang": 6
+       },
+       {
+        "txt": "Rejet en aval dans le milieu naturel",
+        "rang": 7
+       }
+      ],
+      "consigne": "Reconstitue le cycle complet de l'eau domestique, du milieu naturel jusqu'au rejet, puis choisis la phrase de la fiche qui le décrit.",
+      "indices": [
+       "Potabilisation avant distribution, épuration avant rejet.",
+       "Le château d'eau stocke l'eau déjà potable.",
+       "Pour la justification : cherche « avant le rejet »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche décrit le trajet de l'eau consommée ?",
+       "options": [
+        "L'eau rejetée en aval par la station d'épuration est propre pour la nature, mais elle n'est pas potable.",
+        "En France, l'eau douce sert surtout à l'agriculture (48 %), devant les usages domestique (24 %), énergétique (22 %) et industriel (6 %).",
+        "Un Français consomme en moyenne 150 litres d'eau par jour : la douche et les sanitaires comptent le plus, et la boisson seulement 1,5 litre.",
+        "L'eau prélevée est potabilisée, stockée dans un château d'eau, distribuée, puis collectée et nettoyée en station d'épuration avant le rejet."
+       ],
+       "bonne": 3
+      },
+      "dialogue": "Mes étapes sont mélangées. Remettez-les dans le bon ordre."
+     }
+    },
+    {
+     "id": "e15-3",
+     "escale": 15,
+     "ordre": 3,
+     "titre": "Où va cette eau ?",
+     "decor": "toulouse-garonne",
+     "objet_principal": "objet-3",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "lucas",
+     "probleme_narratif": "Lucas t'invite à repérer chaque usage de l'eau dans le paysage.",
+     "enjeu": "Tous les usagers se partagent la même rivière, de l'amont à l'aval.",
+     "episode_du_roman": "Séance 15 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Nommer les grands usages de l'eau douce",
+     "pourquoi_ce_savoir_ici": "La séance « Toulouse — Les usages de l'eau douce » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "carte",
+      "description": "Chaque bâtiment et chaque parcelle reçoit son étiquette d'usage."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l15",
+     "type": "plan",
+     "niveau_variantes": "Découverte (vraifaux) ; Agent CM1 (plan) ; Agent CM2 (plan) ; Géographe (plan) ; Chef de mission (vraifaux). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "L'usage domestique se situe dans la ville et les maisons, l'usage agricole dans les champs, l'usage industriel à l'usine, l'usage énergétique au barrage en bas de la vallée et l'usage lié aux loisirs en montagne et sur les équipements de détente.",
+     "matelot": {
+      "titre": "Les usages de l'eau dans le paysage",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "Usage domestique"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "Usage agricole"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "Usage industriel"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "Usage énergétique"
+       }
+      ],
+      "consigne": "Lucas déplie le schéma de la vallée. Place chaque usage de l'eau sur le bon repère.<svg viewBox=\"0 0 900 480\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px' aria-label=\"Les usages de l'eau dans le paysage (repères numérotés)\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#cfe9f7\"/><path d=\"M0,150 L120,60 L230,140 L330,50 L450,150 L560,110 L700,160 L900,120 L900,480 L0,480 Z\" fill=\"#a9c98d\"/><path d=\"M0,150 L120,60 L230,140 L330,50 L450,150 L360,150 L0,180 Z\" fill=\"#cbb78e\"/><path d=\"M300,90 C330,180 260,240 320,300 C380,360 520,340 600,400 L900,430 L900,480 L520,480 Z\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"12\" stroke-linecap=\"round\"/><g fill=\"#e6e6ea\" stroke=\"#8c8c96\"><rect x=\"70\" y=\"300\" width=\"40\" height=\"90\"/><rect x=\"120\" y=\"330\" width=\"34\" height=\"60\"/><rect x=\"164\" y=\"310\" width=\"30\" height=\"80\"/></g><g fill=\"#e3d27a\" stroke=\"#b7a44e\"><rect x=\"480\" y=\"230\" width=\"130\" height=\"50\"/><rect x=\"630\" y=\"250\" width=\"120\" height=\"46\"/></g><g fill=\"#c9ced6\" stroke=\"#7d848f\"><rect x=\"760\" y=\"270\" width=\"90\" height=\"70\"/><rect x=\"800\" y=\"230\" width=\"16\" height=\"42\"/></g><text x=\"20\" y=\"30\" font-size=\"20\" font-weight=\"700\" fill=\"#0b3d91\">Où va cette eau ?</text><circle cx='135' cy='336' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='135' y='342' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='540' cy='254' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='540' y='260' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='792' cy='288' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='792' y='294' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='405' cy='422' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='405' y='428' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text></svg>",
+      "indices": [
+       "L'usage énergétique se trouve au niveau du barrage, en bas.",
+       "L'usage agricole correspond aux champs cultivés.",
+       "L'usage domestique est du côté des maisons."
+      ],
+      "dialogue": "Regarde cette vallée : montre-moi où va chaque usage de l'eau."
+     },
+     "timonier": {
+      "titre": "Les usages de l'eau dans le paysage",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "Usage domestique"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "Usage agricole"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "Usage industriel"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "Usage énergétique"
+       },
+       {
+        "libelle": "Repère 5",
+        "reponse": "Usage lié aux loisirs"
+       }
+      ],
+      "consigne": "Place les cinq usages de l'eau au bon endroit sur le paysage.<svg viewBox=\"0 0 900 480\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px' aria-label=\"Les usages de l'eau dans le paysage (repères numérotés)\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#cfe9f7\"/><path d=\"M0,150 L120,60 L230,140 L330,50 L450,150 L560,110 L700,160 L900,120 L900,480 L0,480 Z\" fill=\"#a9c98d\"/><path d=\"M0,150 L120,60 L230,140 L330,50 L450,150 L360,150 L0,180 Z\" fill=\"#cbb78e\"/><path d=\"M300,90 C330,180 260,240 320,300 C380,360 520,340 600,400 L900,430 L900,480 L520,480 Z\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"12\" stroke-linecap=\"round\"/><g fill=\"#e6e6ea\" stroke=\"#8c8c96\"><rect x=\"70\" y=\"300\" width=\"40\" height=\"90\"/><rect x=\"120\" y=\"330\" width=\"34\" height=\"60\"/><rect x=\"164\" y=\"310\" width=\"30\" height=\"80\"/></g><g fill=\"#e3d27a\" stroke=\"#b7a44e\"><rect x=\"480\" y=\"230\" width=\"130\" height=\"50\"/><rect x=\"630\" y=\"250\" width=\"120\" height=\"46\"/></g><g fill=\"#c9ced6\" stroke=\"#7d848f\"><rect x=\"760\" y=\"270\" width=\"90\" height=\"70\"/><rect x=\"800\" y=\"230\" width=\"16\" height=\"42\"/></g><text x=\"20\" y=\"30\" font-size=\"20\" font-weight=\"700\" fill=\"#0b3d91\">Où va cette eau ?</text><circle cx='135' cy='336' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='135' y='342' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='540' cy='254' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='540' y='260' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='792' cy='288' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='792' y='294' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='405' cy='422' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='405' y='428' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><circle cx='198' cy='144' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='198' y='150' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text></svg>",
+      "indices": [
+       "Le barrage produit de l'électricité : usage énergétique.",
+       "Les champs irrigués : usage agricole.",
+       "L'usine à droite : usage industriel."
+      ],
+      "dialogue": "Regarde cette vallée : montre-moi où va chaque usage de l'eau."
+     },
+     "mousse": {
+      "type": "vraifaux",
+      "affirmations": [
+       {
+        "txt": "L'eau prélevée dans la rivière est déjà potable.",
+        "vrai": false,
+        "explication": "Il faut d'abord la potabiliser."
+       },
+       {
+        "txt": "Les eaux usées sont nettoyées avant d'être rejetées.",
+        "vrai": true,
+        "explication": "C'est le rôle de la station d'épuration."
+       },
+       {
+        "txt": "On peut boire directement l'eau qui sort de la station d'épuration.",
+        "vrai": false,
+        "explication": "L'eau épurée n'est pas potable."
+       }
+      ],
+      "consigne": "Vrai ou faux sur l'eau que nous utilisons chaque jour ?",
+      "indices": [
+       "Ouvre la fiche « Les usages de l'eau douce en France ».",
+       "L'eau de la rivière doit être traitée avant d'être bue.",
+       "Épurée ne veut pas dire potable."
+      ],
+      "dialogue": "Voici mes affirmations. À vous de dire lesquelles sont vraies."
+     },
+     "lieutenant": {
+      "type": "plan",
+      "titre": "Les usages de l'eau dans le paysage",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "Usage domestique"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "Usage agricole"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "Usage industriel"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "Usage énergétique"
+       },
+       {
+        "libelle": "Repère 5",
+        "reponse": "Usage lié aux loisirs"
+       }
+      ],
+      "etiquettes": [
+       "Usage domestique",
+       "Usage agricole",
+       "Usage industriel",
+       "Usage énergétique",
+       "Usage lié aux loisirs"
+      ],
+      "consigne": "Place les cinq usages de l'eau sur le paysage, puis choisis la phrase de la fiche sur la consommation d'un Français.<svg viewBox=\"0 0 900 480\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px' aria-label=\"Les usages de l'eau dans le paysage (repères numérotés)\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#cfe9f7\"/><path d=\"M0,150 L120,60 L230,140 L330,50 L450,150 L560,110 L700,160 L900,120 L900,480 L0,480 Z\" fill=\"#a9c98d\"/><path d=\"M0,150 L120,60 L230,140 L330,50 L450,150 L360,150 L0,180 Z\" fill=\"#cbb78e\"/><path d=\"M300,90 C330,180 260,240 320,300 C380,360 520,340 600,400 L900,430 L900,480 L520,480 Z\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"12\" stroke-linecap=\"round\"/><g fill=\"#e6e6ea\" stroke=\"#8c8c96\"><rect x=\"70\" y=\"300\" width=\"40\" height=\"90\"/><rect x=\"120\" y=\"330\" width=\"34\" height=\"60\"/><rect x=\"164\" y=\"310\" width=\"30\" height=\"80\"/></g><g fill=\"#e3d27a\" stroke=\"#b7a44e\"><rect x=\"480\" y=\"230\" width=\"130\" height=\"50\"/><rect x=\"630\" y=\"250\" width=\"120\" height=\"46\"/></g><g fill=\"#c9ced6\" stroke=\"#7d848f\"><rect x=\"760\" y=\"270\" width=\"90\" height=\"70\"/><rect x=\"800\" y=\"230\" width=\"16\" height=\"42\"/></g><text x=\"20\" y=\"30\" font-size=\"20\" font-weight=\"700\" fill=\"#0b3d91\">Où va cette eau ?</text><circle cx='135' cy='336' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='135' y='342' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='540' cy='254' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='540' y='260' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='792' cy='288' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='792' y='294' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='405' cy='422' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='405' y='428' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><circle cx='198' cy='144' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='198' y='150' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text></svg>",
+      "indices": [
+       "Le barrage correspond à l'usage énergétique.",
+       "Les champs correspondent à l'usage agricole.",
+       "Pour la justification : cherche « 150 litres »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche précise la consommation quotidienne d'un Français ?",
+       "options": [
+        "En France, l'eau douce sert surtout à l'agriculture (48 %), devant les usages domestique (24 %), énergétique (22 %) et industriel (6 %).",
+        "Un Français consomme en moyenne 150 litres d'eau par jour : la douche et les sanitaires comptent le plus, et la boisson seulement 1,5 litre.",
+        "L'eau prélevée est potabilisée, stockée dans un château d'eau, distribuée, puis collectée et nettoyée en station d'épuration avant le rejet.",
+        "L'eau rejetée en aval par la station d'épuration est propre pour la nature, mais elle n'est pas potable."
+       ],
+       "bonne": 1
+      },
+      "dialogue": "Voici mon schéma. Placez chaque étiquette au bon endroit."
+     },
+     "second": {
+      "type": "vraifaux",
+      "affirmations": [
+       {
+        "txt": "L'eau est rejetée en aval de l'endroit où elle a été prélevée.",
+        "vrai": true,
+        "explication": "Pour ne pas polluer le point de prélèvement."
+       },
+       {
+        "txt": "L'eau consommée par les habitants sert en majorité à la boisson.",
+        "vrai": false,
+        "explication": "La boisson ne représente que 1,5 L sur 150 L."
+       },
+       {
+        "txt": "L'eau épurée est propre pour la nature, mais impropre à la consommation.",
+        "vrai": true,
+        "explication": "Elle n'est pas potable."
+       },
+       {
+        "txt": "L'usage domestique représente plus de la moitié de l'eau douce utilisée en France.",
+        "vrai": false,
+        "explication": "Il représente 24 %, soit environ un quart."
+       },
+       {
+        "txt": "L'eau qui arrive à la station d'épuration est déjà potable.",
+        "vrai": false,
+        "explication": "Ce sont les eaux usées."
+       }
+      ],
+      "consigne": "Vérifie ces cinq affirmations sur le cycle de l'eau consommée, puis choisis la phrase de la fiche sur l'eau épurée.",
+      "indices": [
+       "Relis la différence entre eau potable et eau épurée.",
+       "1,5 L sur 150 L, c'est très peu.",
+       "Pour la justification : cherche « propre pour la nature »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche précise le statut de l'eau épurée ?",
+       "options": [
+        "L'eau prélevée est potabilisée, stockée dans un château d'eau, distribuée, puis collectée et nettoyée en station d'épuration avant le rejet.",
+        "En France, l'eau douce sert surtout à l'agriculture (48 %), devant les usages domestique (24 %), énergétique (22 %) et industriel (6 %).",
+        "L'eau rejetée en aval par la station d'épuration est propre pour la nature, mais elle n'est pas potable.",
+        "Un Français consomme en moyenne 150 litres d'eau par jour : la douche et les sanitaires comptent le plus, et la boisson seulement 1,5 litre."
+       ],
+       "bonne": 2
+      },
+      "dialogue": "Voici mes affirmations. À vous de dire lesquelles sont vraies."
+     }
+    },
+    {
+     "id": "e15-4",
+     "escale": 15,
+     "ordre": 4,
+     "titre": "Les chiffres de l'agence",
+     "decor": "toulouse-garonne",
+     "objet_principal": "objet-4",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "lucas",
+     "probleme_narratif": "Lucas te fait relever les chiffres clés du dossier de l'agence.",
+     "enjeu": "Retenir les ordres de grandeur permet de mesurer sa propre consommation.",
+     "episode_du_roman": "Séance 15 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Nommer les grands usages de l'eau douce",
+     "pourquoi_ce_savoir_ici": "La séance « Toulouse — Les usages de l'eau douce » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "ouverture",
+      "description": "Les trois cadrans du compteur se calent sur les bons nombres."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l15",
+     "type": "code",
+     "niveau_variantes": "Agent CM2 (code) ; Géographe (vraifaux) ; Chef de mission (plan). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "Un Français consomme en moyenne 150 L d'eau par jour ; l'usage domestique représente 24 % de l'eau douce consommée en France (environ un quart) ; l'usage agricole représente 48 %.",
+     "niveaux": [
+      "timonier",
+      "lieutenant",
+      "second"
+     ],
+     "timonier": {
+      "champs": [
+       {
+        "libelle": "Consommation moyenne d'un Français (litres par jour)",
+        "valeur": "150",
+        "longueur": 3
+       },
+       {
+        "libelle": "Pourcentage de l'usage domestique",
+        "valeur": "24",
+        "longueur": 2
+       },
+       {
+        "libelle": "Pourcentage de l'usage agricole",
+        "valeur": "48",
+        "longueur": 2
+       }
+      ],
+      "consigne": "Lucas te demande de relever trois chiffres clés dans le dossier de l'agence de l'eau, puis d'ouvrir le cadenas.<div class='doc-carnet'><b>Statistiques de l'agence de l'eau (Toulouse).</b> Consommation moyenne quotidienne d'un Français : 150 L par jour (bain et douche 58,5 L ; sanitaires 30 L ; lave-linge 18 L ; vaisselle 15 L ; lavage voiture 9 L ; arrosage 9 L ; cuisine 9 L ; boisson 1,5 L). Part des usages de l'eau douce en France : agricole 48 %, domestique 24 % (environ un quart), énergétique 22 %, industriel 6 %.</div>",
+      "indices": [
+       "Lis la consommation moyenne quotidienne d'un Français dans le dossier.",
+       "Le pourcentage de l'usage domestique est aussi l'indice carré du carnet.",
+       "L'agriculture représente près de la moitié : 48 %."
+      ],
+      "dialogue": "Relevons les ordres de grandeur dans mon dossier."
+     },
+     "lieutenant": {
+      "type": "vraifaux",
+      "affirmations": [
+       {
+        "txt": "L'eau rejetée en aval par la station d'épuration est potable.",
+        "vrai": false,
+        "explication": "Elle est propre pour la nature, mais pas potable."
+       },
+       {
+        "txt": "La boisson ne représente qu'une toute petite part des 150 L quotidiens.",
+        "vrai": true,
+        "explication": "Seulement 1,5 L par jour."
+       },
+       {
+        "txt": "L'eau prélevée dans une rivière doit être potabilisée avant distribution.",
+        "vrai": true,
+        "explication": "Elle n'est pas potable au départ."
+       },
+       {
+        "txt": "L'agriculture est le premier consommateur d'eau douce en France.",
+        "vrai": true,
+        "explication": "48 % de l'eau douce."
+       }
+      ],
+      "consigne": "Vérifie ces affirmations sur l'eau potable et l'assainissement, puis choisis la phrase de la fiche sur l'eau épurée.",
+      "indices": [
+       "Ne confonds pas eau épurée et eau potable.",
+       "1,5 L sur 150 L : 1 % seulement.",
+       "Pour la justification : cherche « n'est pas potable »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche parle de l'eau rejetée par la station d'épuration ?",
+       "options": [
+        "L'eau prélevée est potabilisée, stockée dans un château d'eau, distribuée, puis collectée et nettoyée en station d'épuration avant le rejet.",
+        "Un Français consomme en moyenne 150 litres d'eau par jour : la douche et les sanitaires comptent le plus, et la boisson seulement 1,5 litre.",
+        "En France, l'eau douce sert surtout à l'agriculture (48 %), devant les usages domestique (24 %), énergétique (22 %) et industriel (6 %).",
+        "L'eau rejetée en aval par la station d'épuration est propre pour la nature, mais elle n'est pas potable."
+       ],
+       "bonne": 3
+      },
+      "dialogue": "Voici mes affirmations. À vous de dire lesquelles sont vraies."
+     },
+     "second": {
+      "type": "plan",
+      "titre": "Les usages de l'eau dans le paysage",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "Usage domestique"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "Usage agricole"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "Usage industriel"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "Usage énergétique"
+       },
+       {
+        "libelle": "Repère 5",
+        "reponse": "Usage lié aux loisirs"
+       }
+      ],
+      "etiquettes": [
+       "Usage domestique",
+       "Usage agricole",
+       "Usage industriel",
+       "Usage énergétique",
+       "Usage lié aux loisirs",
+       "Usage maritime"
+      ],
+      "consigne": "Place les cinq usages de l'eau sur le paysage (une étiquette est en trop), puis choisis la phrase de la fiche qui donne leur répartition.<svg viewBox=\"0 0 900 480\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style='max-width:100%;height:auto;display:block;margin:10px auto;border-radius:10px' aria-label=\"Les usages de l'eau dans le paysage (repères numérotés)\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#cfe9f7\"/><path d=\"M0,150 L120,60 L230,140 L330,50 L450,150 L560,110 L700,160 L900,120 L900,480 L0,480 Z\" fill=\"#a9c98d\"/><path d=\"M0,150 L120,60 L230,140 L330,50 L450,150 L360,150 L0,180 Z\" fill=\"#cbb78e\"/><path d=\"M300,90 C330,180 260,240 320,300 C380,360 520,340 600,400 L900,430 L900,480 L520,480 Z\" fill=\"none\" stroke=\"#2b86cd\" stroke-width=\"12\" stroke-linecap=\"round\"/><g fill=\"#e6e6ea\" stroke=\"#8c8c96\"><rect x=\"70\" y=\"300\" width=\"40\" height=\"90\"/><rect x=\"120\" y=\"330\" width=\"34\" height=\"60\"/><rect x=\"164\" y=\"310\" width=\"30\" height=\"80\"/></g><g fill=\"#e3d27a\" stroke=\"#b7a44e\"><rect x=\"480\" y=\"230\" width=\"130\" height=\"50\"/><rect x=\"630\" y=\"250\" width=\"120\" height=\"46\"/></g><g fill=\"#c9ced6\" stroke=\"#7d848f\"><rect x=\"760\" y=\"270\" width=\"90\" height=\"70\"/><rect x=\"800\" y=\"230\" width=\"16\" height=\"42\"/></g><text x=\"20\" y=\"30\" font-size=\"20\" font-weight=\"700\" fill=\"#0b3d91\">Où va cette eau ?</text><circle cx='135' cy='336' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='135' y='342' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='540' cy='254' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='540' y='260' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='792' cy='288' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='792' y='294' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='405' cy='422' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='405' y='428' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><circle cx='198' cy='144' r='13' fill='#7a1f2b' stroke='#fff' stroke-width='3'/><text x='198' y='150' text-anchor='middle' font-size='16' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text></svg>",
+      "indices": [
+       "« Usage maritime » est l'intrus : on étudie l'eau douce.",
+       "Le barrage est l'usage énergétique.",
+       "Pour la justification : cherche « 48 % »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche donne la répartition des usages de l'eau douce ?",
+       "options": [
+        "Un Français consomme en moyenne 150 litres d'eau par jour : la douche et les sanitaires comptent le plus, et la boisson seulement 1,5 litre.",
+        "En France, l'eau douce sert surtout à l'agriculture (48 %), devant les usages domestique (24 %), énergétique (22 %) et industriel (6 %).",
+        "L'eau prélevée est potabilisée, stockée dans un château d'eau, distribuée, puis collectée et nettoyée en station d'épuration avant le rejet.",
+        "L'eau rejetée en aval par la station d'épuration est propre pour la nature, mais elle n'est pas potable."
+       ],
+       "bonne": 1
+      },
+      "dialogue": "Voici mon schéma. Placez chaque étiquette au bon endroit."
+     }
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "id": "le-var-secheresse-et-piste-finale",
+   "titre": "Au secours, il n'y a plus d'eau !",
+   "lieu": "Le Var, au bord d'une rivière à sec et d'un lac très bas",
+   "matiere": "Géographie",
+   "periode_conseillee": "Période 5",
+   "episode": "Un lit de galets blancs presque à sec, des berges craquelées sous le soleil, des pins secs sur les collines et un arrêté préfectoral affiché sur un panneau.",
+   "scenarimage": "",
+   "mot": "PRIORITÉ",
+   "mot_origine": "Le mot-clé de la séance 16, à recopier sur la fiche de mission.",
+   "air": null,
+   "cinematique_ouverture": "transition-e16",
+   "cinematique_fin": "fin-e16",
+   "etats_decor": [],
+   "enigmes": [
+    {
+     "id": "e16-1",
+     "escale": 16,
+     "ordre": 1,
+     "titre": "L'arrêté du préfet",
+     "decor": "var-secheresse",
+     "objet_principal": "objet-1",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "samira",
+     "probleme_narratif": "Samira te tend l'arrêté du préfet et te demande de trier chaque usage.",
+     "enjeu": "En sécheresse, mal appliquer les règles aggrave la pénurie pour tous.",
+     "episode_du_roman": "Séance 16 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Comprendre ce qu'est un conflit d'usage en cas de sécheresse",
+     "pourquoi_ce_savoir_ici": "La séance « Le Var — Sécheresse et piste finale » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "calme",
+      "description": "Les décisions s'affichent clairement en trois colonnes sur le panneau."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l16",
+     "type": "tri",
+     "niveau_variantes": "Découverte (tri) ; Agent CM1 (tri) ; Agent CM2 (tri) ; Géographe (tri) ; Chef de mission (tri). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "Sont autorisés : boire et cuisiner, abreuver les animaux d'élevage, lutter contre un incendie. Sont autorisés avec restrictions : arroser les cultures, faire fonctionner une usine. Sont interdits : jardin, piscine privée, lavage de voiture chez soi, nettoyage de terrasse et loisirs nautiques.",
+     "matelot": {
+      "colonnes": [
+       {
+        "id": "ok",
+        "titre": "Autorisé"
+       },
+       {
+        "id": "res",
+        "titre": "Autorisé avec restrictions"
+       },
+       {
+        "id": "non",
+        "titre": "Interdit"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "Boire et cuisiner",
+        "col": "ok"
+       },
+       {
+        "txt": "Lutter contre un incendie",
+        "col": "ok"
+       },
+       {
+        "txt": "Arroser les cultures",
+        "col": "res"
+       },
+       {
+        "txt": "Faire fonctionner une usine",
+        "col": "res"
+       },
+       {
+        "txt": "Remplir une piscine privée",
+        "col": "non"
+       },
+       {
+        "txt": "Laver sa voiture chez soi",
+        "col": "non"
+       }
+      ],
+      "consigne": "Dans le Var, la rivière est à sec. Lis l'arrêté du préfet, puis range chaque usage dans la bonne colonne.<div class='doc-carnet'><b>Arrêté préfectoral simplifié — sécheresse dans le Var (alerte renforcée).</b> L'eau potable pour la consommation humaine est prioritaire. AUTORISÉ : boire et cuisiner ; abreuver les animaux d'élevage ; lutter contre un incendie. AUTORISÉ AVEC RESTRICTIONS : arroser les cultures (la nuit) ; faire fonctionner une usine. INTERDIT : arroser son jardin ou sa pelouse ; remplir une piscine privée ; laver sa voiture chez soi ; nettoyer terrasses et façades ; loisirs nautiques.</div>",
+      "indices": [
+       "Boire, les animaux et les incendies restent toujours autorisés.",
+       "Les cultures et les usines ont des restrictions.",
+       "Le jardin et la piscine sont interdits."
+      ],
+      "dialogue": "Bienvenue dans le Var, je suis Samira. Il n'a presque pas plu cette année : la rivière est à sec et tout le monde manque d'eau. Il faut comprendre les choix du préfet… et déchiffrer la dernière piste que les malfaiteurs viennent d'abandonner sur la berge."
+     },
+     "timonier": {
+      "colonnes": [
+       {
+        "id": "ok",
+        "titre": "Autorisé"
+       },
+       {
+        "id": "res",
+        "titre": "Autorisé avec restrictions"
+       },
+       {
+        "id": "non",
+        "titre": "Interdit"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "Boire et cuisiner",
+        "col": "ok"
+       },
+       {
+        "txt": "Abreuver les animaux d'élevage",
+        "col": "ok"
+       },
+       {
+        "txt": "Lutter contre un incendie",
+        "col": "ok"
+       },
+       {
+        "txt": "Arroser les cultures",
+        "col": "res"
+       },
+       {
+        "txt": "Faire fonctionner une usine",
+        "col": "res"
+       },
+       {
+        "txt": "Arroser son jardin",
+        "col": "non"
+       },
+       {
+        "txt": "Remplir une piscine privée",
+        "col": "non"
+       },
+       {
+        "txt": "Laver sa voiture chez soi",
+        "col": "non"
+       },
+       {
+        "txt": "Nettoyer sa terrasse au jet",
+        "col": "non"
+       },
+       {
+        "txt": "Pratiquer des loisirs nautiques",
+        "col": "non"
+       }
+      ],
+      "consigne": "Lis l'arrêté préfectoral, puis range les dix usages selon la décision du préfet.<div class='doc-carnet'><b>Arrêté préfectoral simplifié — sécheresse dans le Var (alerte renforcée).</b> L'eau potable pour la consommation humaine est prioritaire. AUTORISÉ : boire et cuisiner ; abreuver les animaux d'élevage ; lutter contre un incendie. AUTORISÉ AVEC RESTRICTIONS : arroser les cultures (la nuit) ; faire fonctionner une usine. INTERDIT : arroser son jardin ou sa pelouse ; remplir une piscine privée ; laver sa voiture chez soi ; nettoyer terrasses et façades ; loisirs nautiques.</div>",
+      "indices": [
+       "Trois usages autorisés, deux avec restrictions, cinq interdits.",
+       "« Autorisé avec restrictions » ne veut pas dire « interdit ».",
+       "Les usages de confort sont interdits en alerte renforcée."
+      ],
+      "dialogue": "Bienvenue dans le Var, je suis Samira. Il n'a presque pas plu cette année : la rivière est à sec et tout le monde manque d'eau. Il faut comprendre les choix du préfet… et déchiffrer la dernière piste que les malfaiteurs viennent d'abandonner sur la berge."
+     },
+     "mousse": {
+      "type": "tri",
+      "colonnes": [
+       {
+        "id": "ok",
+        "titre": "Autorisé"
+       },
+       {
+        "id": "non",
+        "titre": "Interdit"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "Boire et cuisiner",
+        "col": "ok"
+       },
+       {
+        "txt": "Lutter contre un incendie",
+        "col": "ok"
+       },
+       {
+        "txt": "Remplir sa piscine privée",
+        "col": "non"
+       },
+       {
+        "txt": "Laver sa voiture chez soi",
+        "col": "non"
+       }
+      ],
+      "consigne": "En période de sécheresse dans le Var, range chaque usage : autorisé ou interdit ?",
+      "indices": [
+       "Ouvre la fiche « L'eau, une ressource convoitée : les conflits d'usage ».",
+       "Boire et éteindre un incendie sont essentiels.",
+       "La piscine et la voiture sont interdites en sécheresse."
+      ],
+      "dialogue": "Bienvenue dans le Var, je suis Samira. Il n'a presque pas plu cette année : la rivière est à sec et tout le monde manque d'eau. Il faut comprendre les choix du préfet… et déchiffrer la dernière piste que les malfaiteurs viennent d'abandonner sur la berge."
+     },
+     "lieutenant": {
+      "type": "tri",
+      "colonnes": [
+       {
+        "id": "ok",
+        "titre": "Autorisé"
+       },
+       {
+        "id": "res",
+        "titre": "Autorisé avec restrictions"
+       },
+       {
+        "id": "non",
+        "titre": "Interdit"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "Boire et cuisiner",
+        "col": "ok"
+       },
+       {
+        "txt": "Abreuver les animaux d'élevage",
+        "col": "ok"
+       },
+       {
+        "txt": "Lutter contre un incendie",
+        "col": "ok"
+       },
+       {
+        "txt": "Arroser les cultures (la nuit)",
+        "col": "res"
+       },
+       {
+        "txt": "Faire fonctionner une usine",
+        "col": "res"
+       },
+       {
+        "txt": "Arroser son jardin",
+        "col": "non"
+       },
+       {
+        "txt": "Remplir une piscine privée",
+        "col": "non"
+       },
+       {
+        "txt": "Laver sa voiture chez soi",
+        "col": "non"
+       },
+       {
+        "txt": "Pratiquer des loisirs nautiques",
+        "col": "non"
+       }
+      ],
+      "consigne": "Classe ces neuf usages selon l'arrêté préfectoral du Var, puis choisis la phrase de la fiche qui explique le rôle du préfet.",
+      "indices": [
+       "Trois usages restent autorisés sans restriction.",
+       "Cultures et usines fonctionnent avec restrictions.",
+       "Pour la justification : cherche « protège l'intérêt général »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche explique le rôle de l'arrêté préfectoral ?",
+       "options": [
+        "Quand la pluie manque, les rivières baissent et la sécheresse provoque des conflits d'usage entre agriculture, habitants, industrie et énergie.",
+        "En période de sécheresse, l'eau potable destinée à la consommation humaine reste toujours prioritaire.",
+        "Le préfet protège l'intérêt général par un arrêté qui autorise la boisson, les animaux et les incendies, restreint l'irrigation et interdit les usages de confort.",
+        "Le changement climatique rend les sécheresses plus fréquentes : économiser et partager l'eau devient essentiel."
+       ],
+       "bonne": 2
+      },
+      "dialogue": "Bienvenue dans le Var, je suis Samira. Il n'a presque pas plu cette année : la rivière est à sec et tout le monde manque d'eau. Il faut comprendre les choix du préfet… et déchiffrer la dernière piste que les malfaiteurs viennent d'abandonner sur la berge."
+     },
+     "second": {
+      "type": "tri",
+      "colonnes": [
+       {
+        "id": "ok",
+        "titre": "Autorisé"
+       },
+       {
+        "id": "res",
+        "titre": "Autorisé avec restrictions"
+       },
+       {
+        "id": "non",
+        "titre": "Interdit"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "Boire et cuisiner",
+        "col": "ok"
+       },
+       {
+        "txt": "Abreuver les animaux d'élevage",
+        "col": "ok"
+       },
+       {
+        "txt": "Lutter contre un incendie",
+        "col": "ok"
+       },
+       {
+        "txt": "Arroser les cultures",
+        "col": "res"
+       },
+       {
+        "txt": "Faire fonctionner une usine",
+        "col": "res"
+       },
+       {
+        "txt": "Arroser sa pelouse",
+        "col": "non"
+       },
+       {
+        "txt": "Remplir une piscine privée",
+        "col": "non"
+       },
+       {
+        "txt": "Laver sa voiture hors station",
+        "col": "non"
+       },
+       {
+        "txt": "Nettoyer sa terrasse au jet",
+        "col": "non"
+       },
+       {
+        "txt": "Pratiquer des loisirs nautiques",
+        "col": "non"
+       }
+      ],
+      "consigne": "Classe les dix usages selon l'arrêté préfectoral en alerte renforcée, puis choisis la phrase de la fiche qui explique la naissance des conflits d'usage.",
+      "indices": [
+       "L'eau potable, les animaux et la lutte contre les incendies sont autorisés.",
+       "Les usages de confort sont interdits.",
+       "Pour la justification : cherche « provoque des conflits d'usage »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche explique ce qu'est un conflit d'usage ?",
+       "options": [
+        "Quand la pluie manque, les rivières baissent et la sécheresse provoque des conflits d'usage entre agriculture, habitants, industrie et énergie.",
+        "Le préfet protège l'intérêt général par un arrêté qui autorise la boisson, les animaux et les incendies, restreint l'irrigation et interdit les usages de confort.",
+        "En période de sécheresse, l'eau potable destinée à la consommation humaine reste toujours prioritaire.",
+        "Le changement climatique rend les sécheresses plus fréquentes : économiser et partager l'eau devient essentiel."
+       ],
+       "bonne": 0
+      },
+      "dialogue": "Bienvenue dans le Var, je suis Samira. Il n'a presque pas plu cette année : la rivière est à sec et tout le monde manque d'eau. Il faut comprendre les choix du préfet… et déchiffrer la dernière piste que les malfaiteurs viennent d'abandonner sur la berge."
+     }
+    },
+    {
+     "id": "e16-2",
+     "escale": 16,
+     "ordre": 2,
+     "titre": "Conflits d'usage et priorités",
+     "decor": "var-secheresse",
+     "objet_principal": "objet-2",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "samira",
+     "probleme_narratif": "Samira vérifie avec toi ce qui est vrai ou faux dans les décisions du préfet.",
+     "enjeu": "Quand l'eau manque, le préfet doit trancher les conflits d'usage pour l'intérêt général.",
+     "episode_du_roman": "Séance 16 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Comprendre ce qu'est un conflit d'usage en cas de sécheresse",
+     "pourquoi_ce_savoir_ici": "La séance « Le Var — Sécheresse et piste finale » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "carte",
+      "description": "Le tampon officiel valide chaque règle de priorité."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l16",
+     "type": "vraifaux",
+     "niveau_variantes": "Découverte (vraifaux) ; Agent CM1 (vraifaux) ; Agent CM2 (vraifaux) ; Géographe (qcm) ; Chef de mission (vraifaux). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "L'eau potable pour les habitants et l'abreuvement des animaux restent autorisés ; les cultures et les usines peuvent fonctionner avec restrictions ; la piscine privée et les loisirs nautiques sont interdits ; le préfet agit pour l'intérêt général, jamais dans son intérêt personnel.",
+     "matelot": {
+      "affirmations": [
+       {
+        "txt": "Les habitants peuvent continuer à boire de l'eau.",
+        "vrai": true,
+        "explication": "L'eau potable est prioritaire."
+       },
+       {
+        "txt": "Il est autorisé de remplir sa piscine privée.",
+        "vrai": false,
+        "explication": "C'est interdit en alerte renforcée."
+       },
+       {
+        "txt": "Les agriculteurs peuvent continuer à arroser leurs cultures avec des restrictions.",
+        "vrai": true,
+        "explication": "Par exemple la nuit."
+       },
+       {
+        "txt": "Le préfet prend ces décisions dans son intérêt personnel.",
+        "vrai": false,
+        "explication": "Il applique la loi pour protéger l'intérêt général."
+       }
+      ],
+      "consigne": "Samira te pose des questions sur les décisions du préfet. Pour chaque phrase, choisis « Vrai » ou « Faux ».<div class='doc-carnet'><b>Arrêté préfectoral simplifié — sécheresse dans le Var (alerte renforcée).</b> L'eau potable pour la consommation humaine est prioritaire. AUTORISÉ : boire et cuisiner ; abreuver les animaux d'élevage ; lutter contre un incendie. AUTORISÉ AVEC RESTRICTIONS : arroser les cultures (la nuit) ; faire fonctionner une usine. INTERDIT : arroser son jardin ou sa pelouse ; remplir une piscine privée ; laver sa voiture chez soi ; nettoyer terrasses et façades ; loisirs nautiques.</div>",
+      "indices": [
+       "Relis la liste des usages autorisés et interdits.",
+       "Les usines ne ferment pas : elles ont des restrictions.",
+       "Le préfet représente l'État et protège l'intérêt général."
+      ],
+      "dialogue": "Tout le monde veut la même eau. Vérifions ensemble les règles du préfet."
+     },
+     "timonier": {
+      "affirmations": [
+       {
+        "txt": "Les habitants peuvent continuer à boire de l'eau.",
+        "vrai": true,
+        "explication": "L'eau potable pour la consommation humaine est prioritaire."
+       },
+       {
+        "txt": "Il est autorisé de remplir sa piscine privée.",
+        "vrai": false,
+        "explication": "Le remplissage des piscines privées est interdit."
+       },
+       {
+        "txt": "Les agriculteurs peuvent continuer à arroser leurs cultures, mais avec des restrictions.",
+        "vrai": true,
+        "explication": "L'irrigation est limitée, par exemple à la nuit."
+       },
+       {
+        "txt": "Les usines doivent obligatoirement fermer.",
+        "vrai": false,
+        "explication": "Elles sont autorisées avec restrictions."
+       },
+       {
+        "txt": "Les animaux d'élevage peuvent continuer à être abreuvés.",
+        "vrai": true,
+        "explication": "C'est un usage autorisé."
+       },
+       {
+        "txt": "Les activités nautiques peuvent être interdites lorsque la sécheresse est importante.",
+        "vrai": true,
+        "explication": "Les loisirs nautiques sont interdits en alerte renforcée."
+       },
+       {
+        "txt": "Le préfet prend ces décisions dans son intérêt personnel.",
+        "vrai": false,
+        "explication": "Il agit au nom de l'État pour l'intérêt général."
+       }
+      ],
+      "consigne": "Vérifie ces affirmations sur l'arrêté du préfet et les conflits d'usage.<div class='doc-carnet'><b>Arrêté préfectoral simplifié — sécheresse dans le Var (alerte renforcée).</b> L'eau potable pour la consommation humaine est prioritaire. AUTORISÉ : boire et cuisiner ; abreuver les animaux d'élevage ; lutter contre un incendie. AUTORISÉ AVEC RESTRICTIONS : arroser les cultures (la nuit) ; faire fonctionner une usine. INTERDIT : arroser son jardin ou sa pelouse ; remplir une piscine privée ; laver sa voiture chez soi ; nettoyer terrasses et façades ; loisirs nautiques.</div>",
+      "indices": [
+       "« Autorisé avec restrictions » est différent d'« interdit ».",
+       "Les animaux d'élevage peuvent être abreuvés.",
+       "Le préfet applique la loi pour tous."
+      ],
+      "dialogue": "Tout le monde veut la même eau. Vérifions ensemble les règles du préfet."
+     },
+     "mousse": {
+      "type": "vraifaux",
+      "affirmations": [
+       {
+        "txt": "L'eau potable pour boire est toujours prioritaire.",
+        "vrai": true,
+        "explication": "C'est la règle principale."
+       },
+       {
+        "txt": "Le préfet décide pour aider tous les habitants.",
+        "vrai": true,
+        "explication": "Il protège l'intérêt général."
+       },
+       {
+        "txt": "En sécheresse, on peut remplir sa piscine sans limite.",
+        "vrai": false,
+        "explication": "C'est interdit."
+       }
+      ],
+      "consigne": "Samira te pose trois questions sur la sécheresse. Vrai ou faux ?",
+      "indices": [
+       "Ouvre la fiche « L'eau, une ressource convoitée : les conflits d'usage ».",
+       "Boire est indispensable.",
+       "Remplir une piscine est un usage de confort."
+      ],
+      "dialogue": "Voici mes affirmations. À vous de dire lesquelles sont vraies."
+     },
+     "lieutenant": {
+      "type": "qcm",
+      "questions": [
+       {
+        "q": "Qu'est-ce qu'un conflit d'usage autour de l'eau ?",
+        "options": [
+         "plusieurs acteurs veulent utiliser la même ressource devenue rare",
+         "une dispute entre deux rivières",
+         "une panne de château d'eau",
+         "un orage violent"
+        ],
+        "bonne": 0,
+        "explication": "Agriculture, habitants, industrie et énergie ont tous besoin d'eau."
+       },
+       {
+        "q": "Dans quel intérêt le préfet prend-il un arrêté sécheresse ?",
+        "options": [
+         "l'intérêt général, en appliquant la loi",
+         "son intérêt personnel",
+         "celui des propriétaires de piscines",
+         "celui des seuls touristes"
+        ],
+        "bonne": 0,
+        "explication": "Le préfet représente l'État dans le département."
+       },
+       {
+        "q": "Que deviennent les usines en alerte renforcée selon le tableau ?",
+        "options": [
+         "elles fonctionnent avec des restrictions",
+         "elles ferment toutes immédiatement",
+         "elles n'ont aucune règle",
+         "elles sont prioritaires sur l'eau potable"
+        ],
+        "bonne": 0,
+        "explication": "Autorisé avec restrictions n'est pas interdit."
+       }
+      ],
+      "consigne": "Réponds aux questions de Samira sur les conflits d'usage, puis choisis la phrase de la fiche qui les explique.",
+      "indices": [
+       "Chacun a besoin d'eau quand la pluie manque.",
+       "Le préfet représente l'État.",
+       "Pour la justification : cherche « conflits d'usage »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche explique les conflits d'usage ?",
+       "options": [
+        "Le préfet protège l'intérêt général par un arrêté qui autorise la boisson, les animaux et les incendies, restreint l'irrigation et interdit les usages de confort.",
+        "Quand la pluie manque, les rivières baissent et la sécheresse provoque des conflits d'usage entre agriculture, habitants, industrie et énergie.",
+        "En période de sécheresse, l'eau potable destinée à la consommation humaine reste toujours prioritaire.",
+        "Le changement climatique rend les sécheresses plus fréquentes : économiser et partager l'eau devient essentiel."
+       ],
+       "bonne": 1
+      },
+      "dialogue": "J'ai quelques questions pour vous. Lisez bien le document avant de répondre."
+     },
+     "second": {
+      "type": "vraifaux",
+      "affirmations": [
+       {
+        "txt": "Le préfet peut limiter l'irrigation agricole à certains horaires, comme la nuit.",
+        "vrai": true,
+        "explication": "C'est une autorisation avec restrictions."
+       },
+       {
+        "txt": "En alerte renforcée, les animaux d'élevage ne peuvent plus être abreuvés.",
+        "vrai": false,
+        "explication": "Abreuver les animaux reste autorisé."
+       },
+       {
+        "txt": "La lutte contre les incendies reste autorisée même en sécheresse.",
+        "vrai": true,
+        "explication": "C'est une question de sécurité."
+       },
+       {
+        "txt": "L'eau potable destinée aux habitants passe après les loisirs nautiques.",
+        "vrai": false,
+        "explication": "L'eau potable est toujours prioritaire."
+       },
+       {
+        "txt": "Le changement climatique risque de rendre ces sécheresses plus fréquentes.",
+        "vrai": true,
+        "explication": "Il faut donc mieux économiser et partager l'eau."
+       }
+      ],
+      "consigne": "Vérifie ces affirmations sur la gestion de la sécheresse, puis choisis la phrase de la fiche sur le rôle du préfet.",
+      "indices": [
+       "Distingue sécurité/besoins vitaux et loisirs.",
+       "Abreuver les animaux est autorisé.",
+       "Pour la justification : cherche « protège l'intérêt général »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche résume les décisions du préfet ?",
+       "options": [
+        "Quand la pluie manque, les rivières baissent et la sécheresse provoque des conflits d'usage entre agriculture, habitants, industrie et énergie.",
+        "En période de sécheresse, l'eau potable destinée à la consommation humaine reste toujours prioritaire.",
+        "Le changement climatique rend les sécheresses plus fréquentes : économiser et partager l'eau devient essentiel.",
+        "Le préfet protège l'intérêt général par un arrêté qui autorise la boisson, les animaux et les incendies, restreint l'irrigation et interdit les usages de confort."
+       ],
+       "bonne": 3
+      },
+      "dialogue": "Voici mes affirmations. À vous de dire lesquelles sont vraies."
+     }
+    },
+    {
+     "id": "e16-3",
+     "escale": 16,
+     "ordre": 3,
+     "titre": "Sécheresse et dernier indice",
+     "decor": "var-secheresse",
+     "objet_principal": "objet-3",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "samira",
+     "probleme_narratif": "Samira t'aide à relier la sécheresse, le climat et le dernier indice des malfaiteurs.",
+     "enjeu": "Ce dernier indice complète les six faits de ton carnet sur le pays de la valise.",
+     "episode_du_roman": "Séance 16 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Comprendre ce qu'est un conflit d'usage en cas de sécheresse",
+     "pourquoi_ce_savoir_ici": "La séance « Le Var — Sécheresse et piste finale » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "ouverture",
+      "description": "Le nom du pays apparaît en clair sur la carte marine."
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l16",
+     "type": "qcm",
+     "niveau_variantes": "Découverte (qcm) ; Agent CM1 (qcm) ; Agent CM2 (qcm) ; Géographe (trous) ; Chef de mission (qcm). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "Le changement climatique rend les épisodes de sécheresse plus fréquents. En cas de pénurie, l'eau potable est prioritaire. Les six indices du carnet (Amérique latine, hémisphère nord, drapeau vert-blanc-rouge, espagnol, océan Pacifique) désignent le Mexique.",
+     "matelot": {
+      "questions": [
+       {
+        "q": "Pourquoi les épisodes de sécheresse risquent-ils de devenir plus fréquents ?",
+        "options": [
+         "à cause du changement climatique",
+         "parce que les rivières s'usent",
+         "parce que la Terre s'éloigne du Soleil"
+        ],
+        "bonne": 0,
+        "explication": "Le réchauffement rend les sécheresses plus fréquentes."
+       },
+       {
+        "q": "En cas de sécheresse, quel usage reste toujours prioritaire ?",
+        "options": [
+         "l'eau potable pour les habitants",
+         "le remplissage des piscines",
+         "le lavage des voitures"
+        ],
+        "bonne": 0,
+        "explication": "L'eau potable pour la consommation humaine est prioritaire."
+       },
+       {
+        "q": "Amérique latine, hémisphère nord, espagnol, drapeau vert-blanc-rouge, océan Pacifique : quel est le pays de la valise ?",
+        "options": [
+         "le Mexique",
+         "l'Espagne",
+         "le Royaume-Uni"
+        ],
+        "bonne": 0,
+        "explication": "Le Mexique réunit les six indices."
+       }
+      ],
+      "consigne": "Au bord du lac presque vide, Samira te pose deux questions, puis vous ramassez une carte marine abandonnée par les malfaiteurs.",
+      "indices": [
+       "Le climat se réchauffe : l'évaporation augmente et les pluies sont moins régulières.",
+       "L'eau potable pour boire passe avant les loisirs.",
+       "Quel pays d'Amérique latine, au bord du Pacifique, a un drapeau vert, blanc et rouge ?"
+      ],
+      "dialogue": "Regarde ce que les malfaiteurs ont laissé sur la berge : tout s'assemble !"
+     },
+     "timonier": {
+      "questions": [
+       {
+        "q": "Pourquoi ces épisodes de sécheresse risquent-ils de devenir plus fréquents ?",
+        "options": [
+         "à cause du changement climatique",
+         "parce que les rivières s'usent avec le temps",
+         "parce que la Terre s'éloigne du Soleil",
+         "parce que les nappes se déplacent"
+        ],
+        "bonne": 0,
+        "explication": "Réchauffement, évaporation plus forte, pluies moins régulières."
+       },
+       {
+        "q": "Comment appelle-t-on le désaccord entre plusieurs utilisateurs d'une même ressource ?",
+        "options": [
+         "un conflit d'usage",
+         "un arrêté municipal",
+         "une confluence",
+         "un estuaire"
+        ],
+        "bonne": 0,
+        "explication": "Agriculture, industrie, énergie et habitants veulent la même eau."
+       },
+       {
+        "q": "Avec les six indices du carnet (Amérique latine, hémisphère nord, espagnol, drapeau vert-blanc-rouge, océan Pacifique), quel est le pays recherché ?",
+        "options": [
+         "le Mexique",
+         "l'Espagne",
+         "les États-Unis",
+         "le Royaume-Uni"
+        ],
+        "bonne": 0,
+        "explication": "Le Mexique est le seul pays qui réunit les six indices."
+       }
+      ],
+      "consigne": "Réponds aux questions de Samira sur la sécheresse et sur le dernier indice abandonné par les malfaiteurs.",
+      "indices": [
+       "Pense au changement climatique.",
+       "Relis tes six indices sur le pays : Amérique latine, hémisphère nord, espagnol, drapeau vert-blanc-rouge, Pacifique.",
+       "C'est le Mexique."
+      ],
+      "dialogue": "Regarde ce que les malfaiteurs ont laissé sur la berge : tout s'assemble !"
+     },
+     "mousse": {
+      "type": "qcm",
+      "questions": [
+       {
+        "q": "Pourquoi les sécheresses risquent-elles d'être plus fréquentes ?",
+        "options": [
+         "à cause du changement climatique",
+         "parce que les rivières s'usent",
+         "parce que la mer monte dans les montagnes"
+        ],
+        "bonne": 0,
+        "explication": "Le climat se réchauffe."
+       },
+       {
+        "q": "Amérique latine, hémisphère nord, espagnol, drapeau vert-blanc-rouge, océan Pacifique : quel est le pays ?",
+        "options": [
+         "le Mexique",
+         "l'Espagne",
+         "le Royaume-Uni"
+        ],
+        "bonne": 0,
+        "explication": "Le Mexique réunit tous les indices."
+       }
+      ],
+      "consigne": "Dernière énigme avant le coffre ! Réponds aux questions de Samira.",
+      "indices": [
+       "Ouvre la fiche « L'eau, une ressource convoitée : les conflits d'usage ».",
+       "Pense au changement climatique.",
+       "L'Espagne est en Europe ; le Mexique est en Amérique latine."
+      ],
+      "dialogue": "J'ai quelques questions pour vous. Lisez bien le document avant de répondre."
+     },
+     "lieutenant": {
+      "type": "trous",
+      "texte": "<p>Quand la pluie manque, la [[sécheresse]] crée un [[conflit]] d'usage. Le [[préfet]] fixe les règles, mais l'eau [[potable]] reste prioritaire. Le changement [[climatique]] rend ces épisodes plus fréquents.</p>",
+      "etiquettes": [
+       "sécheresse",
+       "conflit",
+       "préfet",
+       "potable",
+       "climatique",
+       "maritime"
+      ],
+      "consigne": "Complète la synthèse de Samira (un mot est en trop), puis choisis la phrase de la fiche sur le changement climatique.",
+      "indices": [
+       "Manque de pluie = sécheresse.",
+       "Le représentant de l'État dans le département est le préfet.",
+       "Pour la justification : cherche « plus fréquentes »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche relie sécheresse et changement climatique ?",
+       "options": [
+        "Le changement climatique rend les sécheresses plus fréquentes : économiser et partager l'eau devient essentiel.",
+        "Quand la pluie manque, les rivières baissent et la sécheresse provoque des conflits d'usage entre agriculture, habitants, industrie et énergie.",
+        "Le préfet protège l'intérêt général par un arrêté qui autorise la boisson, les animaux et les incendies, restreint l'irrigation et interdit les usages de confort.",
+        "En période de sécheresse, l'eau potable destinée à la consommation humaine reste toujours prioritaire."
+       ],
+       "bonne": 0
+      },
+      "dialogue": "Il manque des mots dans mon carnet. Remettez-les à leur place."
+     },
+     "second": {
+      "type": "qcm",
+      "questions": [
+       {
+        "q": "Quel pays réunit les six indices du carnet (Amérique latine, hémisphère nord, espagnol, drapeau vert-blanc-rouge, océan Pacifique) ?",
+        "options": [
+         "le Mexique",
+         "le Brésil",
+         "l'Argentine",
+         "l'Espagne"
+        ],
+        "bonne": 0,
+        "explication": "Le Brésil parle portugais, l'Argentine est dans l'hémisphère sud, l'Espagne en Europe."
+       },
+       {
+        "q": "Pourquoi les sécheresses deviennent-elles plus fréquentes ?",
+        "options": [
+         "à cause du changement climatique",
+         "à cause des marées",
+         "à cause des écluses",
+         "à cause des châteaux d'eau"
+        ],
+        "bonne": 0,
+        "explication": "Le réchauffement accentue évaporation et irrégularité des pluies."
+       },
+       {
+        "q": "Quelle est la ressource secrète que les malfaiteurs voulaient s'approprier ?",
+        "options": [
+         "l'eau douce",
+         "le pétrole",
+         "l'or",
+         "le charbon"
+        ],
+        "bonne": 0,
+        "explication": "Toute la dernière partie de la mission porte sur l'eau douce."
+       }
+      ],
+      "consigne": "Samira récapitule la fin de l'enquête. Réponds, puis choisis la phrase de la fiche qui fixe la priorité absolue.",
+      "indices": [
+       "Élimine les pays qui ne remplissent pas les 6 critères.",
+       "Pense au changement climatique.",
+       "Pour la justification : cherche « reste toujours prioritaire »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche énonce la règle prioritaire en cas de sécheresse ?",
+       "options": [
+        "Quand la pluie manque, les rivières baissent et la sécheresse provoque des conflits d'usage entre agriculture, habitants, industrie et énergie.",
+        "Le préfet protège l'intérêt général par un arrêté qui autorise la boisson, les animaux et les incendies, restreint l'irrigation et interdit les usages de confort.",
+        "En période de sécheresse, l'eau potable destinée à la consommation humaine reste toujours prioritaire.",
+        "Le changement climatique rend les sécheresses plus fréquentes : économiser et partager l'eau devient essentiel."
+       ],
+       "bonne": 2
+      },
+      "dialogue": "J'ai quelques questions pour vous. Lisez bien le document avant de répondre."
+     }
+    },
+    {
+     "id": "e16-4",
+     "escale": 16,
+     "ordre": 4,
+     "titre": "La piste finale : carte et cadenas",
+     "decor": "var-secheresse",
+     "objet_principal": "objet-4",
+     "objets_cliquables": [
+      "objet-1",
+      "objet-2",
+      "objet-3",
+      "objet-4"
+     ],
+     "personnage_emetteur": "samira",
+     "probleme_narratif": "Samira te tend ton carnet complet pour les derniers calculs de la mission.",
+     "enjeu": "Tes dix nombres du carnet donnent la case exacte en Corse et le code du cadenas.",
+     "episode_du_roman": "Séance 16 du livret « Mission géographique » (Année A)",
+     "competence_programme": "Comprendre ce qu'est un conflit d'usage en cas de sécheresse",
+     "pourquoi_ce_savoir_ici": "La séance « Le Var — Sécheresse et piste finale » repose sur cette notion.",
+     "reaction_du_decor": {
+      "effet": "lumiere",
+      "description": "Le cadenas cède dans un déclic : la valise s'ouvre enfin !"
+     },
+     "liberte_ou_anachronisme": "Aucune liberté particulière signalée (jeu migré).",
+     "lecon": "l16",
+     "type": "code",
+     "niveau_variantes": "Agent CM2 (code) ; Géographe (code) ; Chef de mission (code). Mousse : indices renvoyant à la fiche, énoncés courts ; lieutenant et second : justification par une phrase de la fiche.",
+     "correction_origine": "Colonne = 7 − 5 = 2. Ligne = 24 − 15 − 10 + 6 − 4 + 5 − 4 = 2 (case colonne 2, ligne 2 : les calanques de Piana). Code du cadenas = 7 × 5 = 35.",
+     "niveaux": [
+      "timonier",
+      "lieutenant",
+      "second"
+     ],
+     "timonier": {
+      "champs": [
+       {
+        "libelle": "Numéro de la colonne sur la carte",
+        "valeur": "2",
+        "longueur": 1
+       },
+       {
+        "libelle": "Numéro de la ligne sur la carte",
+        "valeur": "2",
+        "longueur": 1
+       },
+       {
+        "libelle": "Code à deux chiffres du cadenas de la valise",
+        "valeur": "35",
+        "longueur": 2
+       }
+      ],
+      "consigne": "Tu as identifié le pays : le Mexique. Utilise maintenant les dix nombres de ton carnet pour calculer la case de la carte (côte ouest de la Corse, calanques de Piana) et le code du cadenas de la valise !<div class='doc-carnet'><b>Les dix nombres de ton carnet de mission.</b> Étoile = 5 · Cercle = 7 · Nuage = 7 · Pentagone = 4 · Trapèze = 15 · Goutte = 5 · Hexagone = 4 · Losange = 6 · Cœur = 10 · Carré = 24. Formules de la piste finale : Colonne = Nuage − Étoile ; Ligne = Carré − Trapèze − Cœur + Losange − Hexagone + Goutte − Pentagone ; Code du cadenas = Cercle × Étoile.</div>",
+      "indices": [
+       "Colonne = Nuage (7) − Étoile (5).",
+       "Ligne : calcule étape par étape : 24 − 15 = 9, puis 9 − 10 + 6 = 5, puis 5 − 4 + 5 − 4.",
+       "Code du cadenas = Cercle (7) × Étoile (5)."
+      ],
+      "dialogue": "C'est le moment décisif : calcule la case et le code du cadenas !"
+     },
+     "lieutenant": {
+      "type": "code",
+      "champs": [
+       {
+        "libelle": "Numéro de la colonne (Nuage − Étoile)",
+        "valeur": "2",
+        "longueur": 1
+       },
+       {
+        "libelle": "Numéro de la ligne",
+        "valeur": "2",
+        "longueur": 1
+       },
+       {
+        "libelle": "Code du cadenas (Cercle × Étoile)",
+        "valeur": "35",
+        "longueur": 2
+       }
+      ],
+      "consigne": "Calcule la case de la carte (calanques de Piana, en Corse) et le code du cadenas grâce aux dix nombres de ton carnet, puis choisis la phrase de la fiche sur la priorité.<div class='doc-carnet'><b>Les dix nombres du carnet de mission.</b> Étoile = 5 · Cercle = 7 · Nuage = 7 · Pentagone = 4 · Trapèze = 15 · Goutte = 5 · Hexagone = 4 · Losange = 6 · Cœur = 10 · Carré = 24. Colonne = Nuage − Étoile ; Ligne = Carré − Trapèze − Cœur + Losange − Hexagone + Goutte − Pentagone ; Code du cadenas = Cercle × Étoile.</div>",
+      "indices": [
+       "7 − 5 = 2.",
+       "24 − 15 − 10 + 6 − 4 + 5 − 4 = 2.",
+       "7 × 5 = 35. Pour la justification : cherche « reste toujours prioritaire »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche rappelle quelle eau est prioritaire ?",
+       "options": [
+        "Quand la pluie manque, les rivières baissent et la sécheresse provoque des conflits d'usage entre agriculture, habitants, industrie et énergie.",
+        "En période de sécheresse, l'eau potable destinée à la consommation humaine reste toujours prioritaire.",
+        "Le préfet protège l'intérêt général par un arrêté qui autorise la boisson, les animaux et les incendies, restreint l'irrigation et interdit les usages de confort.",
+        "Le changement climatique rend les sécheresses plus fréquentes : économiser et partager l'eau devient essentiel."
+       ],
+       "bonne": 1
+      },
+      "dialogue": "Ce cadenas ne s'ouvre qu'avec le bon code. Lisez bien le document."
+     },
+     "second": {
+      "type": "code",
+      "champs": [
+       {
+        "libelle": "Colonne sur la carte de Corse",
+        "valeur": "2",
+        "longueur": 1
+       },
+       {
+        "libelle": "Ligne sur la carte de Corse",
+        "valeur": "2",
+        "longueur": 1
+       },
+       {
+        "libelle": "Code du cadenas de la valise",
+        "valeur": "35",
+        "longueur": 2
+       }
+      ],
+      "consigne": "Déchiffre la piste finale : calcule les coordonnées de la valise (colonne, ligne) et le code du cadenas à partir des dix nombres du carnet, puis choisis la phrase de la fiche sur l'avenir.<div class='doc-carnet'><b>Les dix nombres du carnet de mission.</b> Étoile = 5 · Cercle = 7 · Nuage = 7 · Pentagone = 4 · Trapèze = 15 · Goutte = 5 · Hexagone = 4 · Losange = 6 · Cœur = 10 · Carré = 24. Colonne = Nuage − Étoile ; Ligne = Carré − Trapèze − Cœur + Losange − Hexagone + Goutte − Pentagone ; Code du cadenas = Cercle × Étoile.</div>",
+      "indices": [
+       "Colonne = 7 − 5 = 2.",
+       "Ligne = 24 − 15 − 10 + 6 − 4 + 5 − 4 = 2.",
+       "Cadenas = 7 × 5 = 35. Pour la justification : cherche « économiser et partager »."
+      ],
+      "justification": {
+       "question": "Quelle phrase de la fiche explique l'enjeu de demain ?",
+       "options": [
+        "Quand la pluie manque, les rivières baissent et la sécheresse provoque des conflits d'usage entre agriculture, habitants, industrie et énergie.",
+        "Le préfet protège l'intérêt général par un arrêté qui autorise la boisson, les animaux et les incendies, restreint l'irrigation et interdit les usages de confort.",
+        "Le changement climatique rend les sécheresses plus fréquentes : économiser et partager l'eau devient essentiel.",
+        "En période de sécheresse, l'eau potable destinée à la consommation humaine reste toujours prioritaire."
+       ],
+       "bonne": 2
+      },
+      "dialogue": "Ce cadenas ne s'ouvre qu'avec le bon code. Lisez bien le document."
+     }
+    }
+   ]
   }
  ]
 }

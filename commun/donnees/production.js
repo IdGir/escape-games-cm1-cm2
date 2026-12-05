@@ -2,17 +2,17 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-01T18:38",
+"genere": "2026-12-05T19:17",
 "totaux": {
 "jeux": 25,
-"finis": 6,
+"finis": 8,
 "sensibles": 4,
-"images": 63,
-"videos": 76,
+"images": 50,
+"videos": 66,
 "sans_voix": 0,
-"a_verifier": 207,
+"a_verifier": 180,
 "sans_credit": 27,
-"en_cours": 19
+"en_cours": 17
 },
 "jeux": [
 {
@@ -183,7 +183,7 @@ var PRODUCTION = {
 "points": [
 "Sciences et technologie, cycles 2 et 3 : Arrêté du 5 juin 2026 — BO n° 24 du 11 juin 2026"
 ],
-"sans_credit": 1,
+"sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
 "manque": [
@@ -343,12 +343,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 5,
+"videos": 1,
 "exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
 "assets/videos/transition-e5.mp4"
 ]
 },
@@ -368,7 +364,7 @@ var PRODUCTION = {
 "sensible": "Formulations sensibles à relire",
 "etat": "en-cours",
 "manque": [
-"5 vidéos"
+"1 vidéo"
 ]
 },
 {
@@ -383,7 +379,7 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 1,
+"images": 0,
 "videos": 5,
 "exemples": [
 "assets/videos/transition-e1.mp4",
@@ -409,7 +405,6 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"1 image",
 "5 vidéos"
 ]
 },
@@ -426,10 +421,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 1,
-"exemples": [
-"assets/videos/transition-e4.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 54,
 "lecons": "traite-colonies/lecons-imprimables.html",
@@ -443,12 +436,10 @@ var PRODUCTION = {
 "Bordeaux",
 "Le Havre, La Rochelle, Saint-Malo, Honfleur"
 ],
-"sans_credit": 0,
+"sans_credit": 1,
 "sensible": "RELECTURE OBLIGATOIRE avant la classe (traite, esclavage)",
-"etat": "en-cours",
-"manque": [
-"1 vidéo"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "grandes-explorations",
@@ -462,14 +453,14 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 2,
+"images": 0,
 "videos": 5,
 "exemples": [
 "assets/videos/transition-e1.mp4",
-"assets/images/decors/pont.webp",
 "assets/videos/transition-e2.mp4",
 "assets/videos/transition-e3.mp4",
-"assets/images/decors/rivage.webp"
+"assets/videos/transition-e4.mp4",
+"assets/videos/transition-e5.mp4"
 ]
 },
 "voix": 56,
@@ -488,7 +479,6 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"2 images",
 "5 vidéos",
 "affiche",
 "bande-annonce",
@@ -508,14 +498,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 5,
-"exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 55,
 "lecons": "electricite/lecons-imprimables.html",
@@ -531,10 +515,8 @@ var PRODUCTION = {
 ],
 "sans_credit": 0,
 "sensible": "",
-"etat": "en-cours",
-"manque": [
-"5 vidéos"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "naissances-animaux",
@@ -636,14 +618,14 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 10,
+"images": 0,
 "videos": 5,
 "exemples": [
-"assets/images/decors/tente.webp",
 "assets/videos/transition-e1.mp4",
-"assets/images/decors/cabane.webp",
 "assets/videos/transition-e2.mp4",
-"assets/images/decors/carriere.webp"
+"assets/videos/transition-e3.mp4",
+"assets/videos/transition-e4.mp4",
+"assets/videos/transition-e5.mp4"
 ]
 },
 "voix": 53,
@@ -662,7 +644,6 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"10 images",
 "5 vidéos",
 "affiche",
 "bande-annonce",
@@ -919,26 +900,25 @@ var PRODUCTION = {
 "matiere": "Géographie",
 "annee": "B",
 "dossier": "mission-geo",
-"immersif": "",
-"grades": 0,
-"medias": null,
-"voix": 0,
+"immersif": "immersifs/mission-geo",
+"grades": 5,
+"medias": {
+"attendus": 48,
+"images": 0,
+"videos": 0,
+"exemples": []
+},
+"voix": 181,
 "lecons": "mission-geo/lecons-imprimables.html",
 "evaluations": "",
 "affiche": "mission-geo/assets/images/affiche.jpg",
 "bande_annonce": "mission-geo/assets/videos/bande-annonce.mp4",
-"a_verifier": 27,
-"points": [
-"Niveau de chaque séance au BO n° 22",
-"Libellés « BO » du README",
-"Chiffres des documents du livret",
-"Cartes"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 10,
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"variante immersive",
 "évaluations"
 ]
 },
@@ -992,18 +972,6 @@ var PRODUCTION = {
 "titre": "Radio Londres",
 "point": "RELECTURE OBLIGATOIRE avant la classe (Seconde Guerre mondiale, persécutions)",
 "priorite": 1
-},
-{
-"jeu": "mission-geo",
-"titre": "Mission géographique",
-"point": "Niveau de chaque séance au BO n° 22",
-"priorite": 2
-},
-{
-"jeu": "mission-geo",
-"titre": "Mission géographique",
-"point": "Libellés « BO » du README",
-"priorite": 2
 },
 {
 "jeu": "alimentation",
@@ -1147,6 +1115,18 @@ var PRODUCTION = {
 "jeu": "mouvement",
 "titre": "Le Grand Prix de l'observatoire",
 "point": "Salle 3 (comparer)",
+"priorite": 2
+},
+{
+"jeu": "grandes-explorations",
+"titre": "La Caravelle du capitaine",
+"point": "12 octobre 1492 : arrivée de Colomb dans une île des Bahamas (Guanahani) ; Colomb fait qua",
+"priorite": 2
+},
+{
+"jeu": "grandes-explorations",
+"titre": "La Caravelle du capitaine",
+"point": "Prise de Tenochtitlan en 1521 (13 août) ; capture d'Atahualpa par Pizarro en 1532 ; Tenoch",
 "priorite": 2
 }
 ]

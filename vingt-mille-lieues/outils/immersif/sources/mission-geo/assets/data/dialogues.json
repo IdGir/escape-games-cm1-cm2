@@ -54,6 +54,18 @@
   "remi": {
    "nom": "Rémi",
    "role": "Guide de haute montagne dans les Alpes, il lit les cartes du relief et des cours d'eau"
+  },
+  "claire": {
+   "nom": "Claire",
+   "role": "Hydrologue sur le bassin de la Seine, elle suit le fleuve de la source jusqu'à la mer"
+  },
+  "lucas": {
+   "nom": "Lucas",
+   "role": "Agent à l'agence de l'eau de Toulouse, il analyse les usages de l'eau douce"
+  },
+  "samira": {
+   "nom": "Samira",
+   "role": "Agente envoyée dans le Var, elle suit la dernière piste des malfaiteurs"
   }
  },
  "intro_accueil": "Bienvenue au bureau du Professeur Atlas. Une valise contenant des informations secrètes a été volée. Séance après séance, vous allez suivre sa trace à travers la France, puis le monde. Chaque séance réussie vous donne un mot pour le coffre et un indice pour votre carnet de mission.",
@@ -355,6 +367,75 @@
     "perso": "remi",
     "nom": "Rémi",
     "texte": "Cinq fleuves, six <b>MASSIFS</b> : la carte de France n'a plus de secret pour toi. Notez ce mot. Le nombre de massifs rejoint ton carnet. Le chemin de l'eau, lui, continue : la mission aussi."
+   }
+  },
+  {
+   "num": 14,
+   "titre": "Le trajet de l'eau, de la source à la mer",
+   "decor": "seine-source",
+   "motCle": "DÉBIT",
+   "lieu": "Le bassin de la Seine, de la source jusqu'à l'estuaire",
+   "description": "Un cours d'eau clair qui serpente entre des berges herbeuses, grossi par ses affluents jusqu'à un large fleuve bordé de digues, face à la mer.",
+   "sens": [
+    "À voir : les méandres de la rivière qui s'élargit jusqu'à l'estuaire",
+    "À entendre : le clapotis de l'eau et les oiseaux des berges",
+    "À sentir : la terre mouillée et l'air frais du fleuve"
+   ],
+   "dialogue_intro": {
+    "perso": "claire",
+    "nom": "Claire",
+    "texte": "Bonjour, je suis Claire, hydrologue sur le bassin de la Seine. Pour suivre l'eau jusqu'au bout, il faut connaître chaque étape de son trajet et les mots exacts qui décrivent un cours d'eau, de l'amont jusqu'à l'aval."
+   },
+   "dialogue_reussite": {
+    "perso": "claire",
+    "nom": "Claire",
+    "texte": "Bravo : tu sais pourquoi le <b>DÉBIT</b> d'un fleuve augmente de la source à la mer. Notez ce mot. Dix mots de vocabulaire étudiés : note ce nombre sous le cœur dans ton carnet. Direction Toulouse, à l'agence de l'eau."
+   }
+  },
+  {
+   "num": 15,
+   "titre": "Besoin en eau",
+   "decor": "toulouse-garonne",
+   "motCle": "USAGES",
+   "lieu": "Toulouse, à l'agence de l'eau au bord de la Garonne",
+   "description": "Des façades de briques roses au bord de la Garonne, un pont ancien et, dans le bureau de l'agence, de grands graphiques sur la consommation d'eau.",
+   "sens": [
+    "À voir : les ponts de brique sur la Garonne et les graphiques de l'agence",
+    "À entendre : l'eau qui coule sous les arches et le bourdonnement de la ville",
+    "À sentir : l'air doux du Sud-Ouest et le papier des dossiers"
+   ],
+   "dialogue_intro": {
+    "perso": "lucas",
+    "nom": "Lucas",
+    "texte": "Salut, je suis Lucas, à l'agence de l'eau de Toulouse. Maintenant que tu connais le trajet de l'eau, regardons à quoi elle sert vraiment en France, combien chacun consomme, et par où elle passe avant de revenir à la rivière."
+   },
+   "dialogue_reussite": {
+    "perso": "lucas",
+    "nom": "Lucas",
+    "texte": "Tu connais maintenant tous les <b>USAGES</b> de l'eau douce en France. Notez ce mot. Un quart seulement pour les habitants : 24 % rejoint ton carnet sous le carré. File dans le Var : Samira est sur les talons des malfaiteurs."
+   }
+  },
+  {
+   "num": 16,
+   "titre": "Au secours, il n'y a plus d'eau !",
+   "decor": "var-secheresse",
+   "motCle": "PRIORITÉ",
+   "lieu": "Le Var, au bord d'une rivière à sec et d'un lac très bas",
+   "description": "Un lit de galets blancs presque à sec, des berges craquelées sous le soleil, des pins secs sur les collines et un arrêté préfectoral affiché sur un panneau.",
+   "sens": [
+    "À voir : le lit de galets à sec et le panneau de l'arrêté préfectoral",
+    "À entendre : le chant des cigales et le vent sec dans les pins",
+    "À sentir : la poussière chaude et la résine des pins"
+   ],
+   "dialogue_intro": {
+    "perso": "samira",
+    "nom": "Samira",
+    "texte": "Bienvenue dans le Var, je suis Samira. Il n'a presque pas plu cette année : la rivière est à sec et tout le monde manque d'eau. Il faut comprendre les choix du préfet… et déchiffrer la dernière piste que les malfaiteurs viennent d'abandonner sur la berge."
+   },
+   "dialogue_reussite": {
+    "perso": "samira",
+    "nom": "Samira",
+    "texte": "L'eau potable reste toujours la <b>PRIORITÉ</b>. Notez ce dernier mot ! Et regarde la carte marine abandonnée sur la berge : océan Pacifique ! Tous tes indices sont réunis : ouvre le coffre pour retrouver la valise."
    }
   }
  ]

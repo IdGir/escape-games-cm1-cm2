@@ -8,7 +8,7 @@ textes du coffre, reprise des parties) → embarquer-donnees.py → test-immersi
 Tout est régénérable : on ne modifie jamais immersifs/mission-geo/ à la main (sauf les médias, conservés d'une construction à l'autre).
 Variable NODE_PATH : dossier qui contient jsdom (par défaut ~/node_modules).
 """
-import json, os, re, shutil, subprocess, sys
+import json, os, re, shutil, subprocess, sys, time
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.abspath(os.path.join(ICI, "..", "..", ".."))
@@ -34,9 +34,12 @@ INDICES = {
     11: {"type": "fait", "texte": "Dans le pays recherché, on parle espagnol.", "libelle": "Radio entendue dans le vestiaire de l'usine"},
     12: {"type": "nombre", "symbole": "hexagone", "valeur": 4, "libelle": "Chiffre des unités des kilomètres alimentaires"},
     13: {"type": "nombre", "symbole": "losange", "valeur": 6, "libelle": "Nombre de grands massifs montagneux français"},
+    14: {"type": "nombre", "symbole": "coeur", "valeur": 10, "libelle": "Nombre de mots du vocabulaire du cours d'eau étudiés"},
+    15: {"type": "nombre", "symbole": "carre", "valeur": 24, "libelle": "Pourcentage de l'eau consommée pour l'usage domestique"},
+    16: {"type": "fait", "texte": "Le pays recherché est bordé par l'océan Pacifique.", "libelle": "Carte marine abandonnée sur la berge"},
 }
-SYMBOLES = {"etoile": "l'étoile", "cercle": "le cercle", "nuage": "le nuage", "pentagone": "le pentagone", "trapeze": "le trapèze", "goutte": "la goutte", "hexagone": "l'hexagone", "losange": "le losange"}
-PERIODES = {1: "Période 1", 2: "Période 1", 3: "Période 1", 4: "Période 1", 5: "Période 1", 6: "Période 2", 7: "Période 2", 8: "Période 2", 9: "Période 3", 10: "Période 3", 11: "Période 4", 12: "Période 4", 13: "Période 4"}
+SYMBOLES = {"etoile": "l'étoile", "cercle": "le cercle", "nuage": "le nuage", "pentagone": "le pentagone", "trapeze": "le trapèze", "goutte": "la goutte", "hexagone": "l'hexagone", "losange": "le losange", "coeur": "le cœur", "carre": "le carré"}
+PERIODES = {1: "Période 1", 2: "Période 1", 3: "Période 1", 4: "Période 1", 5: "Période 1", 6: "Période 2", 7: "Période 2", 8: "Période 2", 9: "Période 3", 10: "Période 3", 11: "Période 4", 12: "Période 4", 13: "Période 4", 14: "Période 5", 15: "Période 5", 16: "Période 5"}
 
 
 def go(titre, cmd, cwd=RACINE, fin=4, obligatoire=True):
@@ -49,12 +52,27 @@ def go(titre, cmd, cwd=RACINE, fin=4, obligatoire=True):
     return r.returncode
 
 
+def ecrire_texte(chemin, contenu):
+    tmp = chemin + ".tmp"
+    for essai in range(5):
+        try:
+            with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+                f.write(contenu)
+            os.replace(tmp, chemin)
+            return
+        except OSError:
+            if essai == 4:
+                raise
+            time.sleep(0.25)
+
+
 def lire(n):
-    return json.load(open(os.path.join(DEST, "assets", "data", n), encoding="utf-8"))
+    with open(os.path.join(DEST, "assets", "data", n), encoding="utf-8") as f:
+        return json.load(f)
 
 
 def ecrire(n, o):
-    json.dump(o, open(os.path.join(DEST, "assets", "data", n), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+    ecrire_texte(os.path.join(DEST, "assets", "data", n), json.dumps(o, ensure_ascii=False, indent=1))
 
 
 def texte_indice(n):
@@ -83,10 +101,12 @@ def finitions():
                              "la montagne vit du TOURISME ; la station BALNÉAIRE attire tant de visiteurs que le LITTORAL change de visage chaque été ; "
                              "dans le monde, de fortes INÉGALITÉS séparent les pays riches des pays pauvres ; les PRATIQUES alimentaires dépendent surtout des revenus ; "
                              "les produits TRANSFORMÉS sont fabriqués à partir de produits agricoles ; une CHAÎNE de production mène du pré à l'assiette ; "
-                             "les KILOMÈTRES alimentaires mesurent la distance parcourue par un aliment ; et la France a six MASSIFS qui nourrissent ses fleuves.")
-    DL["cinematiques"]["fin"]["plans"][0]["texte"] = ("Le coffre est ouvert. Vous savez comment s'organise le territoire, d'où vient ce que l'on mange et où coule l'eau. "
-                                                      "Votre carnet s'est bien rempli : le pays recherché est en Amérique latine, dans l'hémisphère nord ; son drapeau est vert, blanc et rouge ; on y parle espagnol. "
-                                                      "La valise est ailleurs. Gardez précieusement votre carnet : la piste de l'eau continue à la séance suivante.")
+                             "les KILOMÈTRES alimentaires mesurent la distance parcourue par un aliment ; la France a six MASSIFS qui nourrissent ses fleuves ; "
+                             "le DÉBIT augmente de la source à la mer ; l'eau douce répond à plusieurs USAGES ; et en cas de sécheresse, l'eau potable reste la PRIORITÉ.")
+    DL["cinematiques"]["fin"]["plans"][0]["texte"] = ("Le coffre est ouvert et la piste finale est résolue ! Les six indices du carnet désignent le Mexique ; "
+                                                      "vos calculs désignent la case colonne 2, ligne 2 sur la côte ouest de la Corse, aux calanques de Piana ; "
+                                                      "et le code 35 fait céder le cadenas de la valise. À l'intérieur : des relevés et des cartes sur la ressource la plus précieuse, "
+                                                      "l'eau douce, et les moyens de la partager équitablement. Bravo, agents : mission accomplie !")
     ecrire("enigmes.json", E)
     ecrire("dialogues.json", DL)
     P = lire("personnages.json")
@@ -95,19 +115,23 @@ def finitions():
     # reprise des parties : bloc placé avant « window.VML_JEU = » dans js/jeu-config.js
     esc = {s["numero"]: {"mot": s["mot"], "titre": s["titre"], "ids": [e["id"] for e in s["enigmes"]], "indice": INDICES.get(s["numero"])} for s in E["escales"]}
     cfg_p = os.path.join(DEST, "js", "jeu-config.js")
-    cfg = open(cfg_p, encoding="utf-8").read()
+    with open(cfg_p, encoding="utf-8") as f:
+        cfg = f.read()
     cle = json.loads(re.search(r"window\.VML_JEU = (\{[\s\S]*\});", cfg).group(1))["prefixeStockage"] + "_partie"
-    bloc = open(os.path.join(ICI, "reprise-immersif.js"), encoding="utf-8").read().replace("__ESCALES__", json.dumps(esc, ensure_ascii=False)).replace("__CLE__", json.dumps(cle))
+    with open(os.path.join(ICI, "reprise-immersif.js"), encoding="utf-8") as f:
+        bloc = f.read().replace("__ESCALES__", json.dumps(esc, ensure_ascii=False)).replace("__CLE__", json.dumps(cle))
     i = cfg.index("window.VML_JEU =")
-    open(cfg_p, "w", encoding="utf-8", newline="\n").write(cfg[:i] + bloc + "\n" + cfg[i:])
-    json.loads(re.search(r"window\.VML_JEU = (\{[\s\S]*\});", open(cfg_p, encoding="utf-8").read()).group(1))   # l'objet reste lisible
+    ecrire_texte(cfg_p, cfg[:i] + bloc + "\n" + cfg[i:])
+    with open(cfg_p, encoding="utf-8") as f:
+        json.loads(re.search(r"window\.VML_JEU = (\{[\s\S]*\});", f.read()).group(1))   # l'objet reste lisible
     r = os.path.join(DEST, "MIGRATION-RAPPORT.md")
-    t = open(r, encoding="utf-8").read()
+    with open(r, encoding="utf-8") as f:
+        t = f.read()
     note = ("> **Construit par `mission-geo/tests/donnees/construire-immersif.py`** : les points 2, 3 et 5 ci-dessous sont faits (narration, phrases "
             "des personnages, 5 grades). Restent : zones des décors (après dépôt des images), médias (photos Wikimedia Commons pour les lieux réels), "
             "voix mp3. Ne pas modifier ce dossier à la main : relancer le script (voir mission-geo/REFONTE-IMMERSIVE.md, § 3).\n\n")
     t = t.replace("\n\n", "\n\n" + note, 1)
-    open(r, "w", encoding="utf-8", newline="\n").write(t)
+    ecrire_texte(r, t)
     print("finitions :", ", ".join(mots))
 
 

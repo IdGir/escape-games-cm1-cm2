@@ -13,3 +13,7 @@ Chaque média déposé avec importer-image.py ajoute une ligne : fichier · sour
 - `assets/images/personnages/itzel.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-11-29
 - `assets/images/personnages/rosa.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-11-29
 - `assets/images/personnages/simon.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-11-29
+- `assets/images/decors/pont.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
+- `assets/medias-depart/transition-e2.jpg` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
+- `assets/images/decors/rivage.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
+- `assets/medias-depart/transition-e4.jpg` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02

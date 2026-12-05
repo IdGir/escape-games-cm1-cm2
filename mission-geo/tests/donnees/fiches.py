@@ -191,6 +191,32 @@ F_NEIGE = "Les montagnes retiennent la neige : en fondant au printemps, elle ali
 LECON_FLEUVES = [("Fleuves et rivières", [F_FLEUVE, F_CINQ, F_SEINE, F_LOIRE, F_GARONNE, F_RHONE, F_RHIN]),
                  ("Les grands massifs montagneux", [F_SIX, F_ALPES, F_PYRENEES, F_JURA, F_VOLCANS, F_NEIGE])]
 
+# ---------------------------------------------------------------- Séance 14 : le trajet de l'eau, de la source à la mer
+T_TRAJET = "De la pluie et de la fonte des neiges jusqu'à la mer, l'eau suit le trajet : source, torrent, ruisseau, rivière, fleuve, estuaire, mer."
+T_AMONT = "L'amont est la partie du cours d'eau située vers la source ; l'aval est la partie située vers l'embouchure."
+T_AFFLUENT = "Un affluent est un cours d'eau qui se jette dans un autre cours d'eau ; l'endroit où ils se rejoignent s'appelle une confluence."
+T_MEANDRE = "Un méandre est une courbe formée par un cours d'eau, et la berge est la bande de terre qui le borde."
+T_EMBOUCHURE = "L'embouchure est l'endroit où le fleuve se jette dans la mer : elle peut former un estuaire simple ou un delta ramifié."
+T_DEBIT = "En descendant vers l'aval, le débit du fleuve augmente parce qu'il reçoit l'eau de ses affluents."
+LECON_TRAJET = [("De l'amont vers l'aval", [T_TRAJET, T_AMONT]),
+                ("Le vocabulaire du cours d'eau", [T_AFFLUENT, T_MEANDRE, T_EMBOUCHURE, T_DEBIT])]
+
+# ---------------------------------------------------------------- Séance 15 : les usages de l'eau douce en France
+U_PART = "En France, l'eau douce sert surtout à l'agriculture (48 %), devant les usages domestique (24 %), énergétique (22 %) et industriel (6 %)."
+U_CONSO = "Un Français consomme en moyenne 150 litres d'eau par jour : la douche et les sanitaires comptent le plus, et la boisson seulement 1,5 litre."
+U_TRAJET = "L'eau prélevée est potabilisée, stockée dans un château d'eau, distribuée, puis collectée et nettoyée en station d'épuration avant le rejet."
+U_EPUREE = "L'eau rejetée en aval par la station d'épuration est propre pour la nature, mais elle n'est pas potable."
+LECON_USAGES = [("Qui consomme l'eau douce ?", [U_PART, U_CONSO]),
+                ("Le trajet de l'eau consommée", [U_TRAJET, U_EPUREE])]
+
+# ---------------------------------------------------------------- Séance 16 : conflits d'usage et sécheresse
+S_CONFLIT = "Quand la pluie manque, les rivières baissent et la sécheresse provoque des conflits d'usage entre agriculture, habitants, industrie et énergie."
+S_PREFET = "Le préfet protège l'intérêt général par un arrêté qui autorise la boisson, les animaux et les incendies, restreint l'irrigation et interdit les usages de confort."
+S_PRIO = "En période de sécheresse, l'eau potable destinée à la consommation humaine reste toujours prioritaire."
+S_CLIMAT = "Le changement climatique rend les sécheresses plus fréquentes : économiser et partager l'eau devient essentiel."
+LECON_SECHERESSE = [("Sécheresse et conflits d'usage", [S_CONFLIT, S_PREFET]),
+                    ("Des priorités pour demain", [S_PRIO, S_CLIMAT])]
+
 
 def html(sections):
     """Texte CM2 d'une fiche : un titre et un paragraphe par section, phrases reprises telles quelles."""

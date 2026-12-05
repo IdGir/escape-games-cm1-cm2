@@ -172,3 +172,41 @@ def fleuves(idx, titre="La France : fleuves et massifs (repères numérotés)"):
 
 def pays9(idx, titre="Le planisphère d'Aminata"):
     return avec_reperes("planisphere-muet", [(x, y) for _, x, y in [PAYS9[i] for i in idx]], titre, r=14)
+
+
+# ---------------------------------------------------------------- période 5 (séances 14 à 16)
+COURS_EAU = [
+    ("Amont", 27, 17), ("La source", 31, 28), ("Un torrent", 17, 44),
+    ("Un méandre", 37, 62), ("Une confluence", 52, 71), ("Un affluent", 67, 80),
+    ("Aval", 80, 72), ("L'estuaire", 88, 86), ("La mer", 93, 93),
+]
+PAYSAGE_EAU = [
+    ("Usage domestique", 15, 70), ("Usage agricole", 60, 53), ("Usage industriel", 88, 60),
+    ("Usage énergétique", 45, 88), ("Usage lié aux loisirs", 22, 30),
+]
+
+
+def cours_eau(idx, titre="Vue d'ensemble d'un cours d'eau (repères numérotés)"):
+    return avec_reperes("cours-eau", [(x, y) for _, x, y in [COURS_EAU[i] for i in idx]], titre, r=13)
+
+
+def paysage_eau(idx, titre="Les usages de l'eau dans le paysage (repères numérotés)"):
+    return avec_reperes("paysage-eau", [(x, y) for _, x, y in [PAYSAGE_EAU[i] for i in idx]], titre, r=13)
+
+
+def usages_eau(titre="Répartition des usages de l'eau douce en France (%)"):
+    """Graphique en barres SVG des quatre grands usages."""
+    vals = [("Usage agricole", 48, "#2f7a4a"), ("Usage domestique", 24, "#1d3b5c"),
+            ("Usage énergétique", 22, "#c9a24a"), ("Usage industriel", 6, "#6f5a47")]
+    o = [f"<svg viewBox='0 0 640 195' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"{titre}\" {STYLE}>",
+         "<rect width='640' height='195' rx='12' fill='#f4efe4'/>",
+         f"<text x='320' y='26' text-anchor='middle' font-size='15' font-weight='700' fill='#1b2a3a' {POLICE}>{titre}</text>"]
+    for i, (nom, pct, col) in enumerate(vals):
+        y = 46 + i * 32
+        w = round(pct / 50 * 350)
+        o.append(f"<text x='176' y='{y + 15}' text-anchor='end' font-size='14' fill='#1b2a3a' {POLICE}>{nom}</text>")
+        o.append(f"<rect x='186' y='{y}' width='{w}' height='20' rx='4' fill='{col}'/>")
+        o.append(f"<text x='{194 + w}' y='{y + 15}' font-size='13' font-weight='700' fill='#1b2a3a' {POLICE}>{pct} %</text>")
+    o.append(f"<text x='320' y='182' text-anchor='middle' font-size='11' font-style='italic' fill='#4b3a2c' {POLICE}>Source : livret « Mission géographique », séance 15.</text>")
+    o.append("</svg>")
+    return "".join(o)

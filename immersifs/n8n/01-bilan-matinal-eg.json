@@ -1,0 +1,187 @@
+{
+  "name": "Envoyer le bilan matinal Escape Games (7 h 30)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "30 7 * * *"
+            }
+          ]
+        }
+      },
+      "id": "bm-cron-1",
+      "name": "Chaque matin à 7 h 30",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/IdGir/escape-games-cm1-cm2/escape-games/commun/donnees/production.js",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "bm-http-prod",
+      "name": "Lire production.js sur GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 220],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/IdGir/escape-games-cm1-cm2/escape-games/outils-medias/nuit/derniere-nuit.json",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 15000
+        }
+      },
+      "id": "bm-http-nuit",
+      "name": "Lire derniere-nuit.json sur GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [720, 220],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const prodRaw = $('Lire production.js sur GitHub').first().json.data || '';\nconst m = prodRaw.match(/var PRODUCTION = (\\{[\\s\\S]*\\});/);\nif (!m) throw new Error('Format production.js inattendu sur GitHub');\nconst prod = JSON.parse(m[1]);\nconst nuit = $input.first().json || {};\n\nconst t = prod.totaux || {};\nconst enCours = (prod.jeux || []).filter(j => j.etat !== 'fini');\nconst top5 = enCours.slice(0, 5).map(j =>\n  `- ${j.num} ${j.titre} (${j.id}) : ${(j.manque || []).join(', ') || 'à finaliser'}`\n).join('\\n');\n\nconst nuitLigne = nuit.date\n  ? `Dernière nuit (${nuit.date}) : ${nuit.images || 0} image(s), ${nuit.videos || 0} vidéo(s), ${nuit.refus || 0} refus.${nuit.arret ? ' Arrêt : ' + nuit.arret : ''}`\n  : 'Aucun bilan derniere-nuit.json disponible.';\n\nconst sujet = `[Escape Games] Bilan ${new Date().toISOString().slice(0, 10)} — ${t.finis}/${t.jeux} finis`;\nconst texte = [\n  `Bonjour,`,\n  ``,\n  `=== ÉTAT GLOBAL (GitHub, généré le ${prod.genere || '?'}) ===`,\n  `- Jeux finis : ${t.finis} / ${t.jeux} (${t.en_cours} en cours)`,\n  `- Médias manquants : ${t.images} image(s), ${t.videos} vidéo(s)`,\n  `- Points A-VERIFIER.md : ${t.a_verifier} (dont ${t.sensibles} sujets sensibles)`,\n  `- Médias sans crédit : ${t.sans_credit}`,\n  ``,\n  `=== FABRIQUE DE NUIT ===`,\n  nuitLigne,\n  ``,\n  `=== PROCHAINS JEUX PRIORITAIRES ===`,\n  top5 || 'Aucun jeu en cours.',\n  ``,\n  `Rappel : passer les nouvelles images/vidéos au contrôle Strates 3 & 4 (immersifs/PROTOCOLE-VERIFICATION.md) avant tout git push.`\n].join('\\n');\n\nreturn [{ json: { sujet, texte } }];"
+      },
+      "id": "bm-code-1",
+      "name": "Composer le bilan matinal",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [980, 220],
+      "notes": "Parse var PRODUCTION = {...}; depuis GitHub et croise avec derniere-nuit.json."
+    },
+    {
+      "parameters": {
+        "fromEmail": "escape-games@votre-domaine.fr",
+        "toEmail": "votre.email@exemple.fr",
+        "subject": "={{ $json.sujet }}",
+        "emailFormat": "text",
+        "text": "={{ $json.texte }}"
+      },
+      "id": "bm-mail-ok",
+      "name": "Envoyer le bilan par e-mail",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [1240, 220],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "smtp": {
+          "id": "",
+          "name": "SMTP Escape Games (à sélectionner)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "fromEmail": "escape-games@votre-domaine.fr",
+        "toEmail": "votre.email@exemple.fr",
+        "subject": "[Escape Games] Échec lecture GitHub (bilan matinal)",
+        "emailFormat": "text",
+        "text": "=Impossible de lire production.js ou derniere-nuit.json sur GitHub ce matin.\nDétail : {{ $json.error?.message || JSON.stringify($json) }}"
+      },
+      "id": "bm-mail-err",
+      "name": "Notifier l'échec de lecture",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [980, 440],
+      "credentials": {
+        "smtp": {
+          "id": "",
+          "name": "SMTP Escape Games (à sélectionner)"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Chaque matin à 7 h 30": {
+      "main": [
+        [
+          {
+            "node": "Lire production.js sur GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lire production.js sur GitHub": {
+      "main": [
+        [
+          {
+            "node": "Lire derniere-nuit.json sur GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Notifier l'échec de lecture",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lire derniere-nuit.json sur GitHub": {
+      "main": [
+        [
+          {
+            "node": "Composer le bilan matinal",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Notifier l'échec de lecture",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Composer le bilan matinal": {
+      "main": [
+        [
+          {
+            "node": "Envoyer le bilan par e-mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Paris"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}
