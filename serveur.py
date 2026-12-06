@@ -844,7 +844,11 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         parsed = urlparse(self.path)
         path = parsed.path
-        if path.startswith("/api/"):
+        if path in ("/prof", "/prof/", "/eg", "/eg/"):
+            self.send_response(302)
+            self.send_header("Location", "/enseignant.html")
+            self.end_headers()
+        elif path.startswith("/api/"):
             self.router_api("GET", path, {})
         else:
             self.servir_fichier(path)

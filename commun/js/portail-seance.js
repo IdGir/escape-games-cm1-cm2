@@ -1,15 +1,15 @@
 /* ============================================================
    PORTAIL À TROIS BOUTONS (B1) — espace enseignant
    ------------------------------------------------------------
-   En haut d'enseignant.html : le feu vert (A4), le jeu prévu pour la
-   période (calendrier du catalogue ; Année A en 2026-2027), puis :
+   Dans l'onglet « En classe » d'enseignant.html : le feu vert (A4),
+   le jeu prévu pour la période (calendrier du catalogue ; Année A en
+   2026-2027), puis :
      1 · Préparer  → revérifie le feu vert, ouvre le pack d'impression (B2) ;
      2 · Lancer    → fixe la séance du jour (A1, serveur local) et ouvre
                      la page à projeter avec le QR code (A2) ; sans
                      serveur : fabrique le lien « ?jeu=… » des élèves ;
      3 · Terminer  → bilan de séance imprimable + passeport (A5,
                      resultats.html?fin=<jeu>) et fin de la séance.
-   Les 24 tuiles d'avant restent, repliées sous « Tout le reste ».
    ============================================================ */
 (function(){
   "use strict";
@@ -22,12 +22,6 @@
   const tous = C.jeux.filter(S.jouable);
   const etat = { jeu: "", grade: "", serveur: false, local: false, seance: null };
   const memo = S.choixLocal() || {};
-
-  /* ---- Tout le reste : replié, mais s'ouvre pour un lien #ancre ou l'impression ---- */
-  const reste = $("tout-le-reste");
-  const ouvrirSiAncre = () => { const h = location.hash && document.getElementById(location.hash.slice(1)); if(h && reste && reste.contains(h)){ reste.open = true; setTimeout(() => h.scrollIntoView(), 30); } };
-  window.addEventListener("hashchange", ouvrirSiAncre); ouvrirSiAncre();
-  window.addEventListener("beforeprint", () => { if(reste) reste.open = true; });
 
   /* ---- Choix du jeu ---- */
   $("periode").textContent = `Période ${P.slice(1)} (${S.NOMS_PERIODES[P]}) · Année ${A} — ${prevus.length ? (prevus.length > 1 ? "jeux prévus" : "jeu prévu") + " au calendrier :" : "aucun jeu prévu au calendrier pour cette période : choisissez-en un."}`;
@@ -52,9 +46,15 @@
     S.choixLocal({ jeu: etat.jeu, grade: etat.grade });
     afficherEtat();
   }
+  window.__portailChoisir = choisir;
   $("choix-jeux").addEventListener("click", e => { const b = e.target.closest("button[data-jeu]"); if(b) choisir(b.dataset.jeu, etat.grade); });
   $("autre-jeu").addEventListener("change", e => { if(e.target.value) choisir(e.target.value, etat.grade); else if(prevus[0]) choisir(S.idDe(prevus[0]), etat.grade); });
   $("choix-grade").addEventListener("change", e => { etat.grade = e.target.value; S.choixLocal({ jeu: etat.jeu, grade: etat.grade }); });
+  if($("btn-tester-seance")){
+    $("btn-tester-seance").addEventListener("click", () => {
+      if(etat.jeu && typeof window.ouvrirTesteurEnigmes === "function") window.ouvrirTesteurEnigmes(etat.jeu, etat.grade);
+    });
+  }
 
   /* ---- État de la séance ---- */
   const titre = id => (S.infoJeu(C, id) || {}).titre || id;
@@ -62,22 +62,30 @@
     const s = etat.seance, p = $("etat-seance");
     if(s && s.jeu) p.innerHTML = `🟢 <b>Séance en cours</b> : ${esc(titre(s.jeu))}${s.grade ? " · grade imposé" : ""}${s.depuis ? " · depuis " + esc(String(s.depuis).slice(11, 16).replace(":", " h ")) : ""}. Les élèves ne voient qu'un bouton « Jouer ». <a href="tableau.html" target="_blank" rel="noopener">QR code à projeter</a>`;
     else if(etat.serveur) p.innerHTML = `⚪ Aucune séance lancée : l'accueil des élèves montre tous les jeux.`;
-    else p.innerHTML = `ℹ️ Serveur local non lancé : « Lancer » fabrique un lien pour les élèves (site en ligne). Pour enregistrer les résultats sur ce PC, double-clic sur <code>lancer.bat</code>.`;
+    else p.innerHTML = `ℹ️ Serveur local non lancé : « Lancer » fabrique un lien pour les élèves (site en ligne). Pour enregistrer les résultats sur ce PC, lancez <code>Escape-Games.exe</code> (ou <code>lancer.bat</code>).`;
   }
 
   /* ---- Feu vert (A4) ---- */
   function voyant(v){
     return `<div class="voyant ${esc(v.etat)}" data-id="${esc(v.id || "")}" tabindex="0" title="${esc(v.message)}"><span class="pastille" aria-hidden="true"></span><span><b>${esc(v.nom)} — ${({ vert: "OK", orange: "à regarder", rouge: "bloquant" })[v.etat] || ""}</b><span class="msg">${esc(v.message)}</span>${v.action ? `<span class="action">➜ ${esc(v.action)}</span>` : ""}</span></div>`;
   }
+  function majResume(voyants){
+    const r = $("etat-resume"); if(!r) return;
+    const rouges = voyants.filter(v => v.etat === "rouge").length;
+    const oranges = voyants.filter(v => v.etat === "orange").length;
+    if(rouges) r.textContent = `🔴 ${rouges} point${rouges > 1 ? "s" : ""} bloquant${rouges > 1 ? "s" : ""}`;
+    else if(oranges) r.textContent = `🟠 ${oranges} point${oranges > 1 ? "s" : ""} à regarder`;
+    else r.textContent = `🟢 Tout est prêt pour la classe (${voyants.length} contrôles OK)`;
+  }
   async function feuVert(){
     const z = $("feu");
     const r = await S.sante("");
-    if(r && r.voyants){ z.innerHTML = r.voyants.map(voyant).join(""); z.dataset.etat = r.etat; return r; }
+    if(r && r.voyants){ z.innerHTML = r.voyants.map(voyant).join(""); z.dataset.etat = r.etat; majResume(r.voyants); return r; }
     const i = await S.info("");
-    const v = i ? [{ nom: "Serveur", etat: "orange", message: "Le serveur répond, mais le feu vert n'est lisible que sur le PC qui fait tourner le serveur.", action: "Ouvrez http://127.0.0.1:8000/enseignant.html sur ce PC." }]
-      : [{ nom: "Serveur", etat: "orange", message: "Serveur local non lancé (ou page ouverte depuis le site en ligne) : les résultats restent dans les Chromebooks.",
-           action: "Sur le PC de la classe : double-clic sur lancer.bat (ou installer-ecole.bat une fois pour qu'il démarre tout seul)." }];
-    z.innerHTML = v.map(voyant).join(""); z.dataset.etat = "orange";
+    const v = i ? [{ id: "serveur", nom: "Serveur", etat: "orange", message: "Le serveur répond, mais le feu vert n'est lisible que sur le PC qui fait tourner le serveur.", action: "Ouvrez http://127.0.0.1:8000/enseignant.html sur ce PC." }]
+      : [{ id: "serveur", nom: "Serveur", etat: "orange", message: "Serveur local non lancé (ou page ouverte depuis le site en ligne) : les résultats restent dans les Chromebooks.",
+           action: "Sur le PC de la classe : double-clic sur Escape-Games.exe (ou lancer.bat)." }];
+    z.innerHTML = v.map(voyant).join(""); z.dataset.etat = "orange"; majResume(v);
     return null;
   }
 

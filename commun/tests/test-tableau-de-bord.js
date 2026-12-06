@@ -43,16 +43,23 @@ SECTIONS.SANS = async () => {
   const r = await charger(RACINE, "", { page: "enseignant.html", attente: 900 });
   const d = r.w.document;
   await attendreQue(() => r.w.__tdbPret, 3000);
-  ok(/Mon tableau de bord/.test(d.querySelector("h1").textContent) && /Tableau de bord/.test(d.title), "titre : tableau de bord de l'enseignant");
-  const onglets = [...d.querySelectorAll(".onglets a")].map(a => a.getAttribute("href"));
-  ok(onglets.join(" ") === "#seance #direct #apres-seance a-relire.html #production #installations #aide-actions #tout-le-reste", "rubriques : " + onglets.join(" "));
-  ok(onglets.filter(h => h[0] === "#").every(h => d.getElementById(h.slice(1))), "chaque rubrique existe dans la page");
-  ok(d.getElementById("seance").firstElementChild === d.getElementById("feu"), "barre d'état (voyants) tout en haut de la séance");
-  const ordre = ["seance", "direct", "apres-seance", "production", "installations", "aide-actions", "tout-le-reste"].map(id => d.getElementById(id));
-  ok(ordre.every((x, i) => i === 0 || (ordre[i - 1].compareDocumentPosition(x) & 4)), "ordre : barre d'état, séance, en direct, après, production, installations, aide, tout le reste");
+  ok(/Espace Enseignant/.test(d.querySelector("h1").textContent) && /Tableau de bord/.test(d.title), "titre : espace enseignant");
+  const onglets = [...d.querySelectorAll(".onglets [data-tab]")].map(b => b.dataset.tab);
+  ok(onglets.join(" ") === "classe jeux resultats outils", "4 onglets clairs : " + onglets.join(" "));
+  ok(onglets.every(t => d.getElementById("tab-" + t)), "chaque panneau d'onglet existe dans la page");
+  ok(d.getElementById("tab-classe").contains(d.getElementById("feu")) && d.getElementById("tab-classe").contains(d.getElementById("seance")), "barre d'état (voyants) et séance dans l'onglet En classe");
+  ok(!d.getElementById("tab-classe").hidden && d.getElementById("tab-jeux").hidden && d.getElementById("tab-resultats").hidden && d.getElementById("tab-outils").hidden, "seul l'onglet En classe est visible au départ");
+  ok(d.querySelector("#grille-jeux .carte-jeu") && d.querySelectorAll("#grille-jeux .carte-jeu").length >= 20, "onglet Jeux & Énigmes : tous les escape games accessibles (" + d.querySelectorAll("#grille-jeux .carte-jeu").length + ")");
+  d.querySelector('[data-tester-jeu="lumiere"]').click();
+  await attendreQue(() => d.querySelectorAll("#modale-enigmes .btn-enigme").length > 3, 2000);
+  ok(d.querySelector('#modale-enigmes a[href*="verif=1"][href*="enigme="]'), "testeur d'énigmes : liens directs ?verif=1&enigme=… pour tester chaque énigme");
+  d.getElementById("modale-enigmes-fermer").click();
+  d.querySelector('.onglets [data-tab="resultats"]').click(); await dodo(20);
+  ok(!d.getElementById("tab-resultats").hidden && d.getElementById("tab-classe").hidden, "clic sur Résultats & Bilans : change d'onglet");
+  d.querySelector('.onglets [data-tab="classe"]').click(); await dodo(20);
   ok(d.querySelector("#qr-eleves svg path") && /idgir\.github\.io/.test(d.getElementById("adresse-eleves").textContent), "QR code du site en ligne dessiné dans la page");
-  ok(/lancer\.bat/.test(d.getElementById("direct-etat").textContent) && !d.querySelector("#equipes table"), "en direct : sans serveur, la page dit quoi faire");
-  ok(d.querySelectorAll(".gros-boutons a.gros:not([hidden])").length === 6 && d.querySelector('.gros-boutons a[href="importer-parties.html"]') && d.getElementById("lien-export").hidden, "après la séance : bilan, passeport, résultats, classement, trophées (export seulement avec le serveur)");
+  ok(/Escape-Games\.exe|lancer\.bat/.test(d.getElementById("direct-etat").textContent) && !d.querySelector("#equipes table"), "en direct : sans serveur, la page dit quoi faire");
+  ok(d.querySelectorAll("#apres-seance a.gros:not([hidden])").length === 6 && d.querySelector('#apres-seance a[href="importer-parties.html"]') && d.getElementById("lien-export").hidden, "après la séance : bilan, passeport, résultats, classement, trophées, import (export seulement avec le serveur)");
   await attendreQue(() => /resultats\.html\?fin=/.test(d.getElementById("lien-bilan").getAttribute("href")), 2500);
   ok(/resultats\.html\?fin=[a-z-]+/.test(d.getElementById("lien-bilan").getAttribute("href")), "bilan : celui du jeu de la séance (" + d.getElementById("lien-bilan").getAttribute("href") + ")");
   ok(/Photographie du/.test(d.getElementById("production-source").textContent), "production : photographie de production.js (sans serveur)");
@@ -67,7 +74,7 @@ SECTIONS.SANS = async () => {
   ok(lignes.length === 5 && /PC principal/.test(lignes[0].textContent) && /PC de l'école/.test(lignes[1].textContent) && /Nextcloud/.test(lignes[2].textContent) && /GitHub Pages/.test(lignes[3].textContent) && /Chromebooks/.test(lignes[4].textContent),
      "mes installations : PC principal, PC de l'école, Nextcloud, site en ligne, Chromebooks");
   ok(d.getElementById("btn-maj").disabled && /lancer\.bat/.test(d.getElementById("installations-ici").textContent), "sans serveur : bouton de mise à jour inactif, la page dit pourquoi");
-  const aides = d.querySelectorAll("#aide-actions details");
+  const aides = d.querySelectorAll("#aide-actions .aides details");
   ok(aides.length === 9 && [...aides].every(x => x.querySelectorAll("ol li").length >= 2), `aide : ${aides.length} pas-à-pas numérotés`);
   ok([...aides].filter(x => /Outil :/.test(x.textContent)).length >= 7, "chaque pas-à-pas dit quel outil ouvrir");
   d.getElementById("btn-projection").click(); await dodo(20);
@@ -75,7 +82,7 @@ SECTIONS.SANS = async () => {
   ok(r.w.localStorage.getItem("eg_tdb_projection") === "1", "mode projection : retenu sur ce navigateur");
   d.getElementById("btn-projection").click(); await dodo(20);
   ok(!d.body.classList.contains("projection"), "mode projection : désactivé");
-  ok(d.querySelector("#tout-le-reste .carte") && d.querySelectorAll("#tout-le-reste .carte").length === 24, "les 24 ressources restent dans « Tout le reste »");
+  ok(d.querySelector("#recap-table table tbody tr") && d.querySelectorAll("#preparer-presenter .carte-outil, #adapter-verifier .carte-outil").length >= 8, "ressources et tableau récapitulatif présents dans leurs onglets");
   ok(r.erreurs.length === 0, "erreurs JS : " + r.erreurs.join(" | "));
 };
 

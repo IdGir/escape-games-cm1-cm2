@@ -95,10 +95,8 @@ SECTIONS.B1 = async () => {
   let d = r.w.document;
   const boutons = ["btn-preparer", "btn-lancer", "btn-terminer"].map(id => d.getElementById(id));
   ok(boutons.every(Boolean) && /Préparer/.test(boutons[0].textContent) && /Lancer/.test(boutons[1].textContent) && /Terminer/.test(boutons[2].textContent), "trois boutons : Préparer, Lancer, Terminer");
-  ok(d.getElementById("seance").compareDocumentPosition(d.getElementById("tout-le-reste")) & 4, "la séance est en haut, avant « Tout le reste »");
-  const reste = d.getElementById("tout-le-reste");
-  ok(reste.tagName === "DETAILS" && !reste.open && reste.querySelectorAll(".carte").length === 24, `les 24 tuiles restent, repliées sous « Tout le reste » (${reste.querySelectorAll(".carte").length})`);
-  ok(reste.querySelector("table tbody tr") && reste.querySelector("#filtre"), "le tableau jeu par jeu est toujours là");
+  ok(d.getElementById("tab-classe").contains(d.getElementById("seance")) && !d.getElementById("tab-classe").hidden, "la séance est en tête de l'onglet « En classe »");
+  ok(d.querySelector("#recap-table table tbody tr") && d.querySelector("#filtre"), "le tableau jeu par jeu est toujours là");
   ok(/Période 2 .*Année A/.test(d.getElementById("periode").textContent), "période 2, année A (2026-2027)");
   const puces = [...d.querySelectorAll("#choix-jeux button")];
   ok(puces.length === 3 && puces[0].getAttribute("aria-pressed") === "true", "jeux prévus au calendrier, le premier choisi (" + puces.map(b => b.textContent.trim()).join(" / ") + ")");
@@ -110,8 +108,8 @@ SECTIONS.B1 = async () => {
   const g = d.getElementById("choix-grade"); g.value = "matelot"; g.dispatchEvent(new r.w.Event("change"));
   d.getElementById("btn-lancer").click(); await dodo(150);
   ok(!d.getElementById("lien-eleves").hidden && /\?jeu=lumiere&grade=matelot/.test(d.getElementById("lien-eleves").textContent), "Lancer sans serveur : lien ?jeu= pour les élèves");
-  r.w.location.hash = "#apres"; r.w.dispatchEvent(new r.w.HashChangeEvent("hashchange")); await dodo(60);
-  ok(reste.open, "un lien vers une ressource (#apres) ouvre « Tout le reste »");
+  r.w.location.hash = "#installations"; r.w.dispatchEvent(new r.w.HashChangeEvent("hashchange")); await dodo(60);
+  ok(!d.getElementById("tab-outils").hidden, "un lien vers une ressource (#installations) ouvre l'onglet correspondant");
   ok(r.erreurs.length === 0, "erreurs JS : " + r.erreurs.join(" | "));
 
   console.log("   … avec le serveur local");
