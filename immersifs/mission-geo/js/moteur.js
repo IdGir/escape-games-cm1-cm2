@@ -99,8 +99,10 @@ VML.ouvrirEnigme = function(e, o = {}){
             <div class="episode">📖 ${e.episode_du_roman.split(":")[0]}</div></div>
         </div>
         <div class="bandeau-bareme">🎯 Tout juste du premier coup : <b>${VML.BAREME.premierCoup} points</b> · après une erreur : ${VML.BAREME.apresErreur} points · indice : −${VML.BAREME.indice}</div>
-        ${v.consigne ? `<div class="consigne">${v.consigne}</div>` : ""}
-        <div class="enigme-corps">${corpsFn(v.donnees, ee)}</div>
+        <div class="enigme-grille">
+          ${v.consigne ? `<div class="consigne">${v.consigne}</div>` : ""}
+          <div class="enigme-corps">${corpsFn(v.donnees, ee)}</div>
+        </div>
         <div class="sas-voile" hidden><div class="sas-boite"><div class="sas-titre">🔒 Sas de sécurité</div><p class="sas-message"></p><div class="sas-compte"></div></div></div>
         <div class="feedback" id="fb-${e.id}" role="status"></div>
         <div class="barre-outils">
@@ -117,6 +119,42 @@ VML.ouvrirEnigme = function(e, o = {}){
   const carte = overlay.querySelector(".enigme-carte");
   VML.installerPortrait(carte.querySelector(".portrait-ovale"));
   carte.querySelectorAll(".doc-manometre").forEach(m => m.innerHTML = VML.manometreSVG(+m.dataset.valeur, +m.dataset.max || 8));
+  /* ---- Cartes & plans : vue côte à côte + agrandissement plein écran ---- */
+  const visuelCarte = carte.querySelector(".consigne img, .consigne svg");
+  if(visuelCarte){
+    carte.classList.add("avec-carte");
+    panneau.classList.add("panneau-large");
+    visuelCarte.classList.add("carte-zoomable");
+    visuelCarte.title = "Cliquer pour agrandir la carte";
+    const btnZoom = document.createElement("button");
+    btnZoom.type = "button";
+    btnZoom.className = "btn-laiton petit btn-zoom-carte";
+    btnZoom.textContent = "🔍 Agrandir la carte";
+    visuelCarte.after(btnZoom);
+    const ouvrirZoom = () => {
+      let lb = document.getElementById("carte-lightbox");
+      if(lb) lb.remove();
+      lb = document.createElement("div");
+      lb.id = "carte-lightbox";
+      lb.className = "carte-lightbox";
+      lb.setAttribute("role", "dialog");
+      lb.setAttribute("aria-modal", "true");
+      lb.innerHTML = `<div class="carte-lightbox-boite"><button type="button" class="btn-laiton carte-lightbox-fermer" aria-label="Fermer">✕ Fermer</button><div class="carte-lightbox-contenu"></div></div>`;
+      const cont = lb.querySelector(".carte-lightbox-contenu");
+      const clone = visuelCarte.cloneNode(true);
+      clone.removeAttribute("style");
+      clone.className = "carte-lightbox-visuel";
+      cont.appendChild(clone);
+      const fermer = () => { lb.remove(); document.removeEventListener("keydown", onEsc); };
+      const onEsc = ev => { if(ev.key === "Escape") fermer(); };
+      lb.querySelector(".carte-lightbox-fermer").addEventListener("click", fermer);
+      lb.addEventListener("click", ev => { if(ev.target === lb) fermer(); });
+      document.addEventListener("keydown", onEsc);
+      document.body.appendChild(lb);
+    };
+    visuelCarte.addEventListener("click", ouvrirZoom);
+    btnZoom.addEventListener("click", ouvrirZoom);
+  }
   const fb = carte.querySelector("#fb-" + e.id);
 
   /* ---- Justification (Lieutenant, Second) ---- */

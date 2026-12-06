@@ -157,15 +157,15 @@ var VML = window.VML || (window.VML = {});
     },
 
     /* ---- Ambiances ajoutées : sobres, sans va-et-vient régulier (donc jamais de ressac) ---- */
-    piece(){ return nappe("lowpass", 150, 0.5, 0.03); },
+    piece(){ return nappe("lowpass", 140, 0.5, 0.008); },
     brise(){
       const s = bruit(), f = ctx.createBiquadFilter(), g = ctx.createGain();
-      f.type = "bandpass"; f.frequency.value = 650; f.Q.value = 0.45; g.gain.value = 0.012;
+      f.type = "bandpass"; f.frequency.value = 1400; f.Q.value = 0.8; g.gain.value = 0.004;
       s.connect(f); f.connect(g); g.connect(maitre); s.start();
-      const r = hasard(4500, 11000, t => {          // rafales irrégulières : montée lente, retombée plus lente
-        f.frequency.setTargetAtTime(420 + Math.random() * 520, t, 1.4);
-        g.gain.setTargetAtTime(0.03 + Math.random() * 0.05, t, 1.6);
-        g.gain.setTargetAtTime(0.012, t + 2.4 + Math.random() * 1.5, 2.4);
+      const r = hasard(6000, 14000, t => {          // bruissement léger dans les feuilles, sans ressac grave
+        f.frequency.setTargetAtTime(1100 + Math.random() * 700, t, 1.8);
+        g.gain.setTargetAtTime(0.009 + Math.random() * 0.006, t, 2.0);
+        g.gain.setTargetAtTime(0.004, t + 2.2 + Math.random() * 1.2, 2.5);
       });
       return { stop(){ r.stop(); try{ g.gain.setTargetAtTime(0, ctx.currentTime, 0.4); s.stop(ctx.currentTime + 1.8); }catch(e){} } };
     },

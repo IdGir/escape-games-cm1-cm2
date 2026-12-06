@@ -535,6 +535,13 @@ namespace EscapeGamesLauncher
 
         private static Icon CreerIcone()
         {
+            try
+            {
+                Icon assoc = Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location);
+                if (assoc != null) return assoc;
+            }
+            catch { }
+
             Bitmap bmp = new Bitmap(32, 32);
             using (Graphics g = Graphics.FromImage(bmp))
             {

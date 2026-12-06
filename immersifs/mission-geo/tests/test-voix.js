@@ -26,7 +26,8 @@ const prises = {};
 for(const [id, p] of Object.entries(persos)){
   const e = p.voix && p.voix.edge;
   if(!e) continue;                                  // jeux sans voix Edge : voix du navigateur
-  t(/^fr-[A-Z]{2}-\w+Neural$/.test(e), `${id} : identifiant de voix Edge valide (${e})`);
+  // Les voix fr-* natives étant limitées à 7 voix féminines actives sur Edge, les voix MultilingualNeural officielles sont acceptées.
+  t(/^(?:fr-[A-Z]{2}-\w+Neural|(?:en|pt|de|it|es)-[A-Z]{2}-\w+MultilingualNeural)$/.test(e), `${id} : identifiant de voix Edge valide (${e})`);
   (prises[e] = prises[e] || []).push(id);
 }
 for(const [v, qui] of Object.entries(prises)) t(qui.length === 1, `voix ${v} partagée par ${qui.join(", ")}`);
