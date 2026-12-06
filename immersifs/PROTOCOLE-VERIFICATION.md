@@ -30,6 +30,9 @@ Pour chaque jeu (`<slug>/` et `immersifs/<slug>/`) :
 3. **Traçabilité et licences des médias** :
    - Exécuter `python outils-docs/audit-licences.py` et `python outils-docs/gen-a-relire.py`.
    - Zéro média « sans crédit » pour les jeux prêts à publier ; les photos de lieux réels doivent être de vraies photos libres (Wikimedia Commons / Gallica / Openverse) sourcées.
+4. **Clôture automatique de `A-VERIFIER.md`** :
+   - À chaque création ou modification d'un jeu, vérifier immédiatement chaque point de `<slug>/A-VERIFIER.md` sur source officielle et le marquer `✅` avec sa référence datée.
+   - Exécuter `node outils-tests/verifier-a-verifier.js` (`0 point ouvert` attendu, également contrôlé automatiquement par `outils-tests/hooks/pre-push`) puis `python outils-docs/etat-production.py`.
 
 ---
 
@@ -97,4 +100,4 @@ Pour chaque jeu (`<slug>/` et `immersifs/<slug>/`) :
    - Journalisation des rejets et corrections dans `medias.csv` / `A-VERIFIER.md`.
 3. **Validation & publication** :
    - Régénération de `commun/donnees/production.js` (`python outils-docs/etat-production.py`) et `sw-fichiers.js` (`python outils-pwa/maj-hors-ligne.py`).
-   - Commit propre (jamais de `git push` automatique : validation finale par l'enseignant).
+   - Commit propre (publication `git push` uniquement sur demande ou validation explicite de l'enseignant).
