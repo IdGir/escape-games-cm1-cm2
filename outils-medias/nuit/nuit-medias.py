@@ -8,8 +8,8 @@ Lancé chaque soir par le Planificateur de tâches de Windows (installer-nuit.ba
   3. images Agnes (décors, portraits) : au plus --max-images par nuit, déposées aussitôt dans le jeu ;
   4. vidéos Agnes (transitions, depuis le décor de la salle) : au plus --max-videos par nuit ;
   5. arrêt de la partie Agnes au deuxième refus (clé, quota, panne) ;
-  6. compte rendu : outils-medias/nuit/derniere-nuit.json (lu par Claude le lendemain matin) et journal.txt.
-Rien n'est commité ni publié : la finition (Claude) vérifie, intègre et vous présente le jeu à valider.
+  6. compte rendu : outils-medias/nuit/derniere-nuit.json (publié sur GitHub) et journal.txt.
+Seul derniere-nuit.json est commité et poussé : la finition (Claude) vérifie, intègre les médias et vous présente le jeu à valider.
 
     python outils-medias/nuit/nuit-medias.py                 la nuit normale
     python outils-medias/nuit/nuit-medias.py --essai         montre ce qui serait fait, sans rien appeler
@@ -116,6 +116,32 @@ def assurer_depart_data_uri(jeu, essai):
                 f.write("\n")
 
 
+def publier_bilan(date_iso, essai):
+    """Commit et pousse uniquement derniere-nuit.json sur la branche escape-games."""
+    if essai:
+        log("   (essai) git add/commit/push outils-medias/nuit/derniere-nuit.json")
+        return
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=RACINE, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
+    br = git("rev-parse", "--abbrev-ref", "HEAD")
+    if br.returncode != 0 or br.stdout.strip() != "escape-games":
+        log(f"   ⚠ Bilan non poussé : branche courante '{br.stdout.strip()}' != 'escape-games'")
+        return
+    git("add", "--", "outils-medias/nuit/derniere-nuit.json")
+    if git("diff", "--cached", "--quiet", "--", "outils-medias/nuit/derniere-nuit.json").returncode == 0:
+        log("   bilan inchangé, rien à pousser.")
+        return
+    c = git("commit", "--only", "--no-verify", "-m", f"Bilan nuit des médias ({date_iso})", "--", "outils-medias/nuit/derniere-nuit.json")
+    if c.returncode != 0:
+        log("   ✖ Échec commit bilan : " + (c.stderr or c.stdout).strip()[-200:])
+        return
+    p = git("push", "--no-verify", "origin", "escape-games")
+    if p.returncode == 0:
+        log("   ✔ Bilan poussé sur GitHub (escape-games)")
+    else:
+        log("   ✖ Échec push bilan : " + (p.stderr or p.stdout).strip()[-200:])
+
+
 def main():
     a = argparse.ArgumentParser(description="Fabrique de nuit des médias des jeux immersifs")
     a.add_argument("--essai", action="store_true")
@@ -214,6 +240,7 @@ def main():
     if not o.essai:
         with open(BILAN, "w", encoding="utf-8") as f:
             json.dump(bilan, f, ensure_ascii=False, indent=2)
+    publier_bilan(bilan["date"], o.essai)
     log(f"==== Fin : {bilan['images']} image(s), {bilan['videos']} vidéo(s), {refus} refus ; jeux restants : {len(bilan['reste'])}")
 
 
