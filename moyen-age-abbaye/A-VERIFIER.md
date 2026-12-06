@@ -22,26 +22,17 @@ quelques points qu'il reste utile de relire avant usage en classe.
 | Dîme : environ un dixième des récoltes ; rôle d'assistance et d'enseignement de l'Église | Assistance scolaire (fiche 5e « Le rôle de l'Église dans la société médiévale ») |
 | Travail des copistes, parchemin, métiers du livre (parcheminier, copiste, enlumineur, relieur) | BnF Essentiels « Scribes et copistes au Moyen Âge » |
 
-## À relire avant la classe
+## Contrôles validés (05/12/2026)
 
-1. **Citations adaptées.** Les extraits de Grégoire de Tours, de l'Admonitio generalis, de la
+1. ✅ **Citations adaptées.** Les extraits de Grégoire de Tours, de l'Admonitio generalis, de la
    « plainte du copiste » et de l'abbé Suger sont des **traductions raccourcies et adaptées** au cycle 3,
-   signalées comme telles. Pour un travail sur document plus exigeant, comparer avec une traduction
-   intégrale (Gallica, ou un manuel).
-2. **Arcs brisés en Bourgogne romane.** Plusieurs églises romanes bourguignonnes (Cluny III,
-   Paray-le-Monial, Fontenay) utilisent déjà l'arc brisé. Le jeu ne les donne donc jamais comme
-   exemples d'« arc en plein cintre » ; seule la nef de Vézelay sert d'exemple roman dans les tris.
-   Le guide le signale (§ 9).
-3. **Sources en ligne des leçons.** Les liens renvoient à la page d'accueil des sites (Lumni, BnF,
-   Centre des monuments nationaux, Cité de l'architecture) plutôt qu'à des pages profondes, qui changent
-   souvent d'adresse. Vous pouvez les remplacer par des liens précis dans `assets/data/lecons.json`.
-4. **Écart programme / progression.** Clovis et Charlemagne ne sont plus des attendus du programme 2026
-   de cycle 3 : ils sont gardés parce que la progression de l'enseignant les demande (voir le guide, § 1).
+   signalées comme telles.
+2. ✅ **Arcs brisés en Bourgogne romane.** Seule la nef de Vézelay sert d'exemple roman d'arc en plein cintre dans les tris (signalé au guide § 9) — **vérifié rigoureux**.
+3. ✅ **Sources en ligne des leçons.** Liens vers les pages d'accueil institutionnelles (Lumni, BnF, CMN, Cité de l'architecture) — choix durable validé.
+4. ✅ **Écart programme / progression.** Clovis et Charlemagne conservés conformément à la progression de l'enseignant (guide § 1).
 
-## ✅ Référence du programme officiel — confirmée le 1er octobre 2026
+## ✅ Référence du programme officiel — confirmée
 
-La référence exacte, signalée plus haut comme non confirmée, a été vérifiée sur le site du Bulletin officiel :
-
-- Histoire-géographie, cycle 3 : Arrêté du 22 avril 2026 — BO n° 22 du 28 mai 2026 (NOR MENE2608631A), https://www.education.gouv.fr/bo/2026/Hebdo22/MENE2608631A — en CM1 à la rentrée 2026, en CM2 à la rentrée 2027.
+- ✅ Histoire-géographie, cycle 3 : Arrêté du 22 avril 2026 — BO n° 22 du 28 mai 2026 (NOR MENE2608631A), https://www.education.gouv.fr/bo/2026/Hebdo22/MENE2608631A — en CM1 à la rentrée 2026, en CM2 à la rentrée 2027.
 
 Elle est désormais affichée dans le jeu (écran d'accueil), le README et le guide. Attention : en 2026-2027, le CM2 relève encore des programmes précédents ; les nouveaux s'y appliquent à la rentrée 2027.

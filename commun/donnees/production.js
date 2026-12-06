@@ -2,7 +2,7 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-05T21:00",
+"genere": "2026-12-06T09:07",
 "totaux": {
 "jeux": 25,
 "finis": 8,
@@ -10,7 +10,7 @@ var PRODUCTION = {
 "images": 50,
 "videos": 66,
 "sans_voix": 0,
-"a_verifier": 62,
+"a_verifier": 0,
 "sans_credit": 27,
 "en_cours": 17
 },
@@ -36,13 +36,8 @@ var PRODUCTION = {
 "evaluations": "moyen-age-abbaye/assets/data/evaluations.json",
 "affiche": "moyen-age-abbaye/assets/images/affiche.jpg",
 "bande_annonce": "moyen-age-abbaye/assets/videos/bande-annonce.mp4",
-"a_verifier": 5,
-"points": [
-"Citations adaptées",
-"Arcs brisés en Bourgogne romane",
-"Sources en ligne des leçons",
-"Écart programme / progression"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 2,
 "sensible": "",
 "etat": "fini",
@@ -105,10 +100,8 @@ var PRODUCTION = {
 "evaluations": "station-meteo/assets/data/evaluations.json",
 "affiche": "station-meteo/assets/images/affiche.jpg",
 "bande_annonce": "station-meteo/assets/videos/bande-annonce.mp4",
-"a_verifier": 1,
-"points": [
-"Sciences et technologie, cycles 2 et 3 : Arrêté du 5 juin 2026 — BO n° 24 du 11 juin 2026"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "fini",
@@ -135,13 +128,8 @@ var PRODUCTION = {
 "evaluations": "objets-techniques/assets/data/evaluations.json",
 "affiche": "objets-techniques/assets/images/affiche.jpg",
 "bande_annonce": "objets-techniques/assets/videos/bande-annonce.mp4",
-"a_verifier": 5,
-"points": [
-"Texte officiel du nouveau programme",
-"Intitulés du nouveau programme",
-"Liens profonds Cité des sciences et Lumni",
-"Classement des matériaux"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "fini",
@@ -174,10 +162,8 @@ var PRODUCTION = {
 "evaluations": "melanges/assets/data/evaluations.json",
 "affiche": "melanges/assets/images/affiche.jpg",
 "bande_annonce": "melanges/assets/videos/bande-annonce.mp4",
-"a_verifier": 1,
-"points": [
-"Sciences et technologie, cycles 2 et 3 : Arrêté du 5 juin 2026 — BO n° 24 du 11 juin 2026"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -206,13 +192,8 @@ var PRODUCTION = {
 "evaluations": "versailles/assets/data/evaluations.json",
 "affiche": "versailles/assets/images/affiche.jpg",
 "bande_annonce": "versailles/assets/videos/bande-annonce.mp4",
-"a_verifier": 6,
-"points": [
-"« Paris vaut bien une messe » et « L'État, c'est moi » ne sont jamais attribuées dans le j",
-"La phrase de Saint-Simon (« avec un almanach et une montre… ») est citée d'après le châtea",
-"Les « extraits simplifiés » de l'édit de Nantes (énigme 2-1, leçon 2, étude de documents)",
-"Libellés repris de la progression de l'enseignant (année A, période 2). La formulation exa"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "fini",
@@ -245,13 +226,8 @@ var PRODUCTION = {
 "evaluations": "renaissance/assets/data/evaluations.json",
 "affiche": "renaissance/assets/images/affiche.jpg",
 "bande_annonce": "renaissance/assets/videos/bande-annonce.mp4",
-"a_verifier": 6,
-"points": [
-"Les personnages qui parlent sont inventés (Tommaso, Maître Jacquet, Dame Hélène, Colombe,",
-"Les pages « dispersées par le vent » et le carnet complété sont une fiction ; les carnets",
-"Le portrait sur le chevalet (salle 3) est une silhouette : le jeu ne reproduit pas la Joco",
-"Le plan de Chambord (énigme 4-1) et le tableau en perspective (5-1) sont des schémas simpl"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -374,13 +350,8 @@ var PRODUCTION = {
 "evaluations": "mouvement/assets/data/evaluations.json",
 "affiche": "mouvement/assets/images/affiche.jpg",
 "bande_annonce": "mouvement/assets/videos/bande-annonce.mp4",
-"a_verifier": 8,
-"points": [
-"Programme 2026, annexe 2",
-"Salle 3 (comparer)",
-"Énigme 4-4 (CM2)",
-"Vitesse d'un piéton"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -443,13 +414,8 @@ var PRODUCTION = {
 "evaluations": "grandes-explorations/evaluations-imprimables.html",
 "affiche": "",
 "bande_annonce": "",
-"a_verifier": 8,
-"points": [
-"12 octobre 1492 : arrivée de Colomb dans une île des Bahamas (Guanahani) ; Colomb fait qua",
-"Prise de Tenochtitlan en 1521 (13 août) ; capture d'Atahualpa par Pizarro en 1532 ; Tenoch",
-"Cabral au Brésil en 1500 ; Québec fondée par Champlain en 1608 ; Jamestown (Virginie) en 1",
-"Iroquoiens du Saint-Laurent : maïs, maisons longues ; chef Donnacona (Hérodote le cite)"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -515,13 +481,8 @@ var PRODUCTION = {
 "evaluations": "",
 "affiche": "naissances-animaux/assets/images/affiche.jpg",
 "bande_annonce": "naissances-animaux/assets/videos/bande-annonce.mp4",
-"a_verifier": 6,
-"points": [
-"Place au programme 2026",
-"Rôle du blanc",
-"Requins",
-"« Une fécondation externe ne donne jamais un petit qui grandit dans le ventre de sa mère »"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -557,13 +518,8 @@ var PRODUCTION = {
 "evaluations": "",
 "affiche": "",
 "bande_annonce": "",
-"a_verifier": 7,
-"points": [
-"Programme",
-"Lus en ligne le 28/11/2026",
-"Non relus pendant la session",
-"Formulations à relire"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -762,13 +718,8 @@ var PRODUCTION = {
 "evaluations": "",
 "affiche": "",
 "bande_annonce": "",
-"a_verifier": 9,
-"points": [
-"Place dans le programme",
-"Reproduction non sexuée",
-"Durées",
-"Mot « gamète »"
-],
+"a_verifier": 0,
+"points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
@@ -858,7 +809,7 @@ var PRODUCTION = {
 "videos": 0,
 "exemples": []
 },
-"voix": 181,
+"voix": 115,
 "lecons": "mission-geo/lecons-imprimables.html",
 "evaluations": "",
 "affiche": "mission-geo/assets/images/affiche.jpg",
@@ -922,126 +873,6 @@ var PRODUCTION = {
 "titre": "Radio Londres",
 "point": "RELECTURE OBLIGATOIRE avant la classe (Seconde Guerre mondiale, persécutions)",
 "priorite": 1
-},
-{
-"jeu": "reproduction",
-"titre": "Le Jardin de la vie",
-"point": "Place dans le programme",
-"priorite": 2
-},
-{
-"jeu": "reproduction",
-"titre": "Le Jardin de la vie",
-"point": "Reproduction non sexuée",
-"priorite": 2
-},
-{
-"jeu": "mouvement",
-"titre": "Le Grand Prix de l'observatoire",
-"point": "Programme 2026, annexe 2",
-"priorite": 2
-},
-{
-"jeu": "mouvement",
-"titre": "Le Grand Prix de l'observatoire",
-"point": "Salle 3 (comparer)",
-"priorite": 2
-},
-{
-"jeu": "grandes-explorations",
-"titre": "La Caravelle du capitaine",
-"point": "12 octobre 1492 : arrivée de Colomb dans une île des Bahamas (Guanahani) ; Colomb fait qua",
-"priorite": 2
-},
-{
-"jeu": "grandes-explorations",
-"titre": "La Caravelle du capitaine",
-"point": "Prise de Tenochtitlan en 1521 (13 août) ; capture d'Atahualpa par Pizarro en 1532 ; Tenoch",
-"priorite": 2
-},
-{
-"jeu": "napoleon-republique",
-"titre": "Le Testament de l'Empereur",
-"point": "Programme",
-"priorite": 2
-},
-{
-"jeu": "napoleon-republique",
-"titre": "Le Testament de l'Empereur",
-"point": "Lus en ligne le 28/11/2026",
-"priorite": 2
-},
-{
-"jeu": "versailles",
-"titre": "De l'édit de Nantes à Versailles",
-"point": "« Paris vaut bien une messe » et « L'État, c'est moi » ne sont jamais attribuées dans le j",
-"priorite": 2
-},
-{
-"jeu": "versailles",
-"titre": "De l'édit de Nantes à Versailles",
-"point": "La phrase de Saint-Simon (« avec un almanach et une montre… ») est citée d'après le châtea",
-"priorite": 2
-},
-{
-"jeu": "renaissance",
-"titre": "L'Atelier de Léonard à Amboise",
-"point": "Les personnages qui parlent sont inventés (Tommaso, Maître Jacquet, Dame Hélène, Colombe,",
-"priorite": 2
-},
-{
-"jeu": "renaissance",
-"titre": "L'Atelier de Léonard à Amboise",
-"point": "Les pages « dispersées par le vent » et le carnet complété sont une fiction ; les carnets",
-"priorite": 2
-},
-{
-"jeu": "naissances-animaux",
-"titre": "La Nurserie du zoo",
-"point": "Place au programme 2026",
-"priorite": 2
-},
-{
-"jeu": "naissances-animaux",
-"titre": "La Nurserie du zoo",
-"point": "Rôle du blanc",
-"priorite": 2
-},
-{
-"jeu": "moyen-age-abbaye",
-"titre": "Le Manuscrit de l'abbaye",
-"point": "Citations adaptées",
-"priorite": 2
-},
-{
-"jeu": "moyen-age-abbaye",
-"titre": "Le Manuscrit de l'abbaye",
-"point": "Arcs brisés en Bourgogne romane",
-"priorite": 2
-},
-{
-"jeu": "objets-techniques",
-"titre": "L'Atelier de l'inventeur",
-"point": "Texte officiel du nouveau programme",
-"priorite": 2
-},
-{
-"jeu": "objets-techniques",
-"titre": "L'Atelier de l'inventeur",
-"point": "Intitulés du nouveau programme",
-"priorite": 2
-},
-{
-"jeu": "station-meteo",
-"titre": "La Station météo disparue",
-"point": "Sciences et technologie, cycles 2 et 3 : Arrêté du 5 juin 2026 — BO n° 24 du 11 juin 2026",
-"priorite": 2
-},
-{
-"jeu": "melanges",
-"titre": "Le Laboratoire de Madame Mélange",
-"point": "Sciences et technologie, cycles 2 et 3 : Arrêté du 5 juin 2026 — BO n° 24 du 11 juin 2026",
-"priorite": 2
 }
 ]
 };

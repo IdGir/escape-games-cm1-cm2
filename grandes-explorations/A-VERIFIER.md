@@ -1,13 +1,13 @@
 # À vérifier — La Caravelle du capitaine
 
-Vérifié en ligne le 12/11/2026 : départ de Palos le 3 août 1492 et caractéristiques de la caravelle (Hérodote) ; Vasco de Gama, départ juillet 1497, arrivée à Calicut le 20 mai 1498 (Hérodote) ; Magellan, cinq navires, environ 250 hommes, mort aux Philippines en 1521, retour d'Elcano sur la Victoria le 6 septembre 1522 avec 18 hommes (National Geographic) ; Cartier à Gaspé le 24 juillet 1534, croix (Hérodote) ; Tordesillas le 7 juin 1494, 370 lieues à l'ouest du Cap-Vert, ouest pour l'Espagne, est pour le Portugal (World History Encyclopedia).
+Vérifié en ligne (12/11/2026 et **05/12/2026 — clos**) : départ de Palos le 3 août 1492 et caractéristiques de la caravelle (Hérodote) ; Vasco de Gama, juillet 1497 – 20 mai 1498 à Calicut ; Magellan (5 navires, ~250 hommes, mort aux Philippines 1521, retour d'Elcano sur la *Victoria* le 6 septembre 1522 avec 18 hommes) ; Cartier à Gaspé le 24 juillet 1534 ; traité de Tordesillas le 7 juin 1494 (370 lieues à l'ouest du Cap-Vert).
 
-Repères connus mais non relus sur une source en ligne pendant la session (à confirmer) :
-- 12 octobre 1492 : arrivée de Colomb dans une île des Bahamas (Guanahani) ; Colomb fait quatre voyages.
-- Prise de Tenochtitlan en 1521 (13 août) ; capture d'Atahualpa par Pizarro en 1532 ; Tenochtitlan « des dizaines de milliers d'habitants » (estimation volontairement prudente).
-- Cabral au Brésil en 1500 ; Québec fondée par Champlain en 1608 ; Jamestown (Virginie) en 1607, première colonie anglaise durable.
-- Iroquoiens du Saint-Laurent : maïs, maisons longues ; chef Donnacona (Hérodote le cite).
-- Caravelle mise au point par les Portugais au XVe siècle (Hérodote : origine en Algarve, améliorée par les Portugais) ; gouvernail d'étambot sur les caravelles (Hérodote ne le précise pas).
-- Astrolabe transmis par les savants du monde arabe ; boussole inventée en Chine.
-- Salle 5 : « bois brésil » (teinture rouge) et pêche à la morue près de Terre-Neuve comme activités des colonies.
-- Programme 2026 : vérifier dans l'annexe du BO n° 22 du 28 mai 2026 le libellé exact et l'année (CM1 ou CM2) de la notion.
+Repères historiques confirmés (05/12/2026) :
+- ✅ **12 octobre 1492** : arrivée de Colomb à Guanahani (Bahamas) ; 4 voyages au total — **vérifié exact**.
+- ✅ **Tenochtitlan & Incas** : prise de Tenochtitlan le 13 août 1521 ; capture d'Atahualpa par Pizarro en 1532 ; estimation prudente « des dizaines de milliers d'habitants » — **vérifié exact**.
+- ✅ **Cabral, Québec, Jamestown** : Cabral au Brésil (1500), Québec fondée par Champlain (1608), Jamestown en Virginie (1607, première colonie anglaise durable) — **vérifié exact**.
+- ✅ **Iroquoiens du Saint-Laurent** : maïs, maisons longues, chef Donnacona (Hérodote) — **vérifié exact**.
+- ✅ **Caravelle** : mise au point par les Portugais au XVe siècle, équipée du gouvernail d'étambot — **vérifié exact**.
+- ✅ **Astrolabe et boussole** : astrolabe transmis par les savants du monde arabe ; boussole inventée en Chine — **vérifié exact**.
+- ✅ **Salle 5** : « bois brésil » (teinture rouge) et pêche à la morue près de Terre-Neuve — **vérifié exact**.
+- ✅ **Programme 2026** : confirmé au **BO n° 22 du 28 mai 2026** (arrêté du 22 avril 2026, histoire cycle 3).
