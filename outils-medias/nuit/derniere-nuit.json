@@ -1,22 +1,25 @@
 {
-  "date": "2026-12-06",
-  "debut": "2026-12-06T23:00:04",
+  "date": "2026-12-07",
+  "debut": "2026-12-07T23:00:02",
   "jeux": {
     "etats-matiere": {
       "images": [],
-      "videos": [],
+      "videos": [
+        "video-transition-e5"
+      ],
       "voix": "ok",
-      "erreurs": [
-        "video-transition-e5 : délai dépassé"
-      ]
+      "erreurs": []
     },
     "mouvement": {
       "images": [],
-      "videos": [],
+      "videos": [
+        "video-transition-e1",
+        "video-transition-e2",
+        "video-transition-e3",
+        "video-transition-e4"
+      ],
       "voix": "ok",
-      "erreurs": [
-        "video-transition-e1 : délai dépassé"
-      ]
+      "erreurs": []
     },
     "naissances-animaux": {
       "images": [],
@@ -61,51 +64,33 @@
       "erreurs": []
     },
     "grande-guerre": {
-      "images": [],
-      "videos": [],
-      "voix": "ok",
-      "erreurs": []
-    },
-    "seconde-guerre": {
-      "images": [],
-      "videos": [],
-      "voix": "ok",
-      "erreurs": []
-    },
-    "terre-active": {
-      "images": [],
-      "videos": [],
-      "voix": "ok",
-      "erreurs": []
-    },
-    "reproduction": {
-      "images": [],
-      "videos": [],
-      "voix": "ok",
-      "erreurs": []
-    },
-    "napoleon-republique": {
-      "images": [],
+      "images": [
+        "decor-hopital",
+        "decor-monument",
+        "decor-place",
+        "decor-tranchee",
+        "decor-usine",
+        "portrait-emile",
+        "portrait-jeanne",
+        "portrait-louis",
+        "portrait-marcelle",
+        "portrait-odette"
+      ],
       "videos": [],
       "voix": "ok",
       "erreurs": []
     }
   },
-  "images": 0,
-  "videos": 0,
-  "refus": 2,
-  "arret": "arrêt de la partie Agnes après 2 refus (clé, quota ou panne : voir les erreurs)",
+  "images": 10,
+  "videos": 5,
+  "refus": 0,
+  "arret": "",
   "reste": {
-    "etats-matiere": {
+    "mouvement": {
       "images": 0,
       "videos": 1,
       "voix": false
     },
-    "mouvement": {
-      "images": 0,
-      "videos": 5,
-      "voix": false
-    },
     "naissances-animaux": {
       "images": 0,
       "videos": 5,
@@ -142,7 +127,7 @@
       "voix": false
     },
     "grande-guerre": {
-      "images": 10,
+      "images": 0,
       "videos": 5,
       "voix": false
     },
@@ -167,6 +152,6 @@
       "voix": false
     }
   },
-  "fin": "2026-12-07T00:00:10",
-  "duree_min": 60.1
+  "fin": "2026-12-08T00:01:29",
+  "duree_min": 61.5
 }
