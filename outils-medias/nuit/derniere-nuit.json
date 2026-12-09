@@ -1,29 +1,24 @@
 {
-  "date": "2026-12-07",
-  "debut": "2026-12-07T23:00:02",
+  "date": "2026-12-09",
+  "debut": "2026-12-09T23:00:02",
   "jeux": {
-    "etats-matiere": {
-      "images": [],
-      "videos": [
-        "video-transition-e5"
-      ],
-      "voix": "ok",
-      "erreurs": []
-    },
     "mouvement": {
+      "images": [],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": [
+        "video-transition-e5 : délai dépassé"
+      ]
+    },
+    "naissances-animaux": {
       "images": [],
       "videos": [
         "video-transition-e1",
         "video-transition-e2",
         "video-transition-e3",
-        "video-transition-e4"
+        "video-transition-e4",
+        "video-transition-e5"
       ],
-      "voix": "ok",
-      "erreurs": []
-    },
-    "naissances-animaux": {
-      "images": [],
-      "videos": [],
       "voix": "ok",
       "erreurs": []
     },
@@ -64,17 +59,23 @@
       "erreurs": []
     },
     "grande-guerre": {
+      "images": [],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": []
+    },
+    "seconde-guerre": {
       "images": [
-        "decor-hopital",
-        "decor-monument",
-        "decor-place",
-        "decor-tranchee",
-        "decor-usine",
-        "portrait-emile",
-        "portrait-jeanne",
-        "portrait-louis",
-        "portrait-marcelle",
-        "portrait-odette"
+        "decor-classe",
+        "decor-epicerie",
+        "decor-gare",
+        "decor-mairie",
+        "decor-maquis",
+        "portrait-bastien",
+        "portrait-lucie",
+        "portrait-madeleine",
+        "portrait-marc",
+        "portrait-paul"
       ],
       "videos": [],
       "voix": "ok",
@@ -83,17 +84,12 @@
   },
   "images": 10,
   "videos": 5,
-  "refus": 0,
+  "refus": 1,
   "arret": "",
   "reste": {
     "mouvement": {
       "images": 0,
       "videos": 1,
-      "voix": false
-    },
-    "naissances-animaux": {
-      "images": 0,
-      "videos": 5,
       "voix": false
     },
     "grandes-explorations": {
@@ -132,7 +128,7 @@
       "voix": false
     },
     "seconde-guerre": {
-      "images": 10,
+      "images": 0,
       "videos": 5,
       "voix": false
     },
@@ -152,6 +148,6 @@
       "voix": false
     }
   },
-  "fin": "2026-12-08T00:01:29",
-  "duree_min": 61.5
+  "fin": "2026-12-10T00:44:46",
+  "duree_min": 104.7
 }
