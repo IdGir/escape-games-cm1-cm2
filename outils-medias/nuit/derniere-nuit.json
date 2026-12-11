@@ -1,22 +1,10 @@
 {
-  "date": "2026-12-09",
-  "debut": "2026-12-09T23:00:02",
+  "date": "2026-12-10",
+  "debut": "2026-12-10T23:00:02",
   "jeux": {
     "mouvement": {
       "images": [],
-      "videos": [],
-      "voix": "ok",
-      "erreurs": [
-        "video-transition-e5 : délai dépassé"
-      ]
-    },
-    "naissances-animaux": {
-      "images": [],
       "videos": [
-        "video-transition-e1",
-        "video-transition-e2",
-        "video-transition-e3",
-        "video-transition-e4",
         "video-transition-e5"
       ],
       "voix": "ok",
@@ -24,9 +12,16 @@
     },
     "grandes-explorations": {
       "images": [],
-      "videos": [],
+      "videos": [
+        "video-transition-e1",
+        "video-transition-e2",
+        "video-transition-e4",
+        "video-transition-e5"
+      ],
       "voix": "ok",
-      "erreurs": []
+      "erreurs": [
+        "video-transition-e3 : 00:28:03 agnes : HTTP 503, nouvel essai dans 60 s\n✖ HTTP 503 : {\"code\":\"video_queue_full\",\"message\":\"video queue is full, please retry later (request id: 20261210232904609365026KX2GrxpR)\",\"data\":null}"
+      ]
     },
     "melanges": {
       "images": [],
@@ -65,17 +60,23 @@
       "erreurs": []
     },
     "seconde-guerre": {
+      "images": [],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": []
+    },
+    "terre-active": {
       "images": [
-        "decor-classe",
-        "decor-epicerie",
-        "decor-gare",
-        "decor-mairie",
-        "decor-maquis",
-        "portrait-bastien",
-        "portrait-lucie",
-        "portrait-madeleine",
-        "portrait-marc",
-        "portrait-paul"
+        "decor-cartes",
+        "decor-cratere",
+        "decor-galerie",
+        "decor-secours",
+        "decor-sismographes",
+        "portrait-adele",
+        "portrait-ines",
+        "portrait-maeva",
+        "portrait-noe",
+        "portrait-samuel"
       ],
       "videos": [],
       "voix": "ok",
@@ -87,14 +88,9 @@
   "refus": 1,
   "arret": "",
   "reste": {
-    "mouvement": {
-      "images": 0,
-      "videos": 1,
-      "voix": false
-    },
     "grandes-explorations": {
       "images": 0,
-      "videos": 5,
+      "videos": 1,
       "voix": false
     },
     "melanges": {
@@ -133,7 +129,7 @@
       "voix": false
     },
     "terre-active": {
-      "images": 10,
+      "images": 0,
       "videos": 5,
       "voix": false
     },
@@ -148,6 +144,6 @@
       "voix": false
     }
   },
-  "fin": "2026-12-10T00:44:46",
-  "duree_min": 104.7
+  "fin": "2026-12-11T01:20:36",
+  "duree_min": 140.6
 }
