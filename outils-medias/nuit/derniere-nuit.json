@@ -1,33 +1,27 @@
 {
-  "date": "2026-12-10",
-  "debut": "2026-12-10T23:00:02",
+  "date": "2026-12-11",
+  "debut": "2026-12-11T23:00:02",
   "jeux": {
-    "mouvement": {
+    "grandes-explorations": {
       "images": [],
       "videos": [
-        "video-transition-e5"
+        "video-transition-e3"
       ],
       "voix": "ok",
       "erreurs": []
     },
-    "grandes-explorations": {
+    "melanges": {
       "images": [],
       "videos": [
         "video-transition-e1",
         "video-transition-e2",
-        "video-transition-e4",
-        "video-transition-e5"
+        "video-transition-e3"
       ],
       "voix": "ok",
       "erreurs": [
-        "video-transition-e3 : 00:28:03 agnes : HTTP 503, nouvel essai dans 60 s\n✖ HTTP 503 : {\"code\":\"video_queue_full\",\"message\":\"video queue is full, please retry later (request id: 20261210232904609365026KX2GrxpR)\",\"data\":null}"
+        "video-transition-e4 : 00:52:17 agnes : HTTP 503, nouvel essai dans 60 s\n✖ HTTP 503 : {\"code\":\"video_queue_full\",\"message\":\"video queue is full, please retry later (request id: 20261211235319282021445zYDF2chf)\",\"data\":null}",
+        "video-transition-e5 : 01:22:10 agnes : HTTP 503, nouvel essai dans 60 s\n✖ HTTP 503 : {\"code\":\"video_queue_full\",\"message\":\"video queue is full, please retry later (request id: 20261212002312489651596iuNuxjRn)\",\"data\":null}"
       ]
-    },
-    "melanges": {
-      "images": [],
-      "videos": [],
-      "voix": "ok",
-      "erreurs": []
     },
     "chateau-fort": {
       "images": [],
@@ -66,36 +60,32 @@
       "erreurs": []
     },
     "terre-active": {
-      "images": [
-        "decor-cartes",
-        "decor-cratere",
-        "decor-galerie",
-        "decor-secours",
-        "decor-sismographes",
-        "portrait-adele",
-        "portrait-ines",
-        "portrait-maeva",
-        "portrait-noe",
-        "portrait-samuel"
-      ],
+      "images": [],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": []
+    },
+    "reproduction": {
+      "images": [],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": []
+    },
+    "napoleon-republique": {
+      "images": [],
       "videos": [],
       "voix": "ok",
       "erreurs": []
     }
   },
-  "images": 10,
-  "videos": 5,
-  "refus": 1,
-  "arret": "",
+  "images": 0,
+  "videos": 4,
+  "refus": 2,
+  "arret": "arrêt de la partie Agnes après 2 refus (clé, quota ou panne : voir les erreurs)",
   "reste": {
-    "grandes-explorations": {
-      "images": 0,
-      "videos": 1,
-      "voix": false
-    },
     "melanges": {
       "images": 0,
-      "videos": 5,
+      "videos": 2,
       "voix": false
     },
     "chateau-fort": {
@@ -144,6 +134,6 @@
       "voix": false
     }
   },
-  "fin": "2026-12-11T01:20:36",
-  "duree_min": 140.6
+  "fin": "2026-12-12T01:23:16",
+  "duree_min": 143.2
 }
