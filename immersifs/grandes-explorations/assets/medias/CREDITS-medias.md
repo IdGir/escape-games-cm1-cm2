@@ -17,3 +17,8 @@ Chaque média déposé avec importer-image.py ajoute une ligne : fichier · sour
 - `assets/medias-depart/transition-e2.jpg` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
 - `assets/images/decors/rivage.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
 - `assets/medias-depart/transition-e4.jpg` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-02
+- `assets/videos/transition-e1.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-10
+- `assets/videos/transition-e2.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-10
+- `assets/videos/transition-e4.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-11
+- `assets/videos/transition-e5.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-11
+- `assets/videos/transition-e3.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-11

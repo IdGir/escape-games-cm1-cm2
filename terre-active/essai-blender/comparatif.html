@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Essai Blender — Coupe de volcan (Terre active)</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <style>
+    :root {
+      --parchemin: #f4e9d0;
+      --parchemin-clair: #fbf3dd;
+      --parchemin-ombre: #e0cfa6;
+      --encre: #2b1d10;
+      --encre-doux: #4a3825;
+      --blanc: #fbf6e9;
+      --or: #c9a227;
+      --bleu: #1d3a8a;
+      --rouge: #b22222;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #141c2c;
+      color: var(--encre);
+      padding: 24px 16px 48px;
+      line-height: 1.5;
+    }
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--parchemin);
+      border: 2px solid var(--parchemin-ombre);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      color: var(--bleu);
+    }
+    header p {
+      margin: 4px 0 0;
+      color: var(--encre-doux);
+      font-size: 0.98rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--or);
+      color: #3a2a00;
+      font-weight: bold;
+      padding: 6px 14px;
+      border-radius: 30px;
+      font-size: 0.9rem;
+    }
+    .carte {
+      background: var(--parchemin);
+      border: 2px solid var(--parchemin-ombre);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 22px;
+    }
+    .carte h2 {
+      margin: 0 0 8px;
+      color: var(--bleu);
+      font-size: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .poids {
+      font-size: 0.88rem;
+      font-weight: normal;
+      background: var(--parchemin-clair);
+      border: 1px solid var(--parchemin-ombre);
+      padding: 3px 11px;
+      border-radius: 20px;
+      color: var(--encre-doux);
+    }
+    .desc {
+      margin: 0 0 14px;
+      color: var(--encre-doux);
+      font-size: 0.95rem;
+    }
+    model-viewer {
+      width: 100%;
+      height: 460px;
+      background: radial-gradient(circle at 50% 35%, #eef4fb 0%, #c9d8ec 100%);
+      border-radius: 10px;
+      border: 1px solid var(--parchemin-ombre);
+    }
+    .hotspot {
+      background: var(--parchemin-clair);
+      color: var(--encre);
+      border: 2px solid var(--rouge);
+      border-radius: 20px;
+      padding: 4px 10px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+      transition: transform 0.15s ease;
+    }
+    .hotspot:hover {
+      transform: scale(1.06);
+      background: var(--or);
+      color: #3a2a00;
+    }
+    .barre-outils {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      align-items: center;
+    }
+    button.btn {
+      font-family: inherit;
+      background: var(--bleu);
+      color: var(--blanc);
+      border: none;
+      border-radius: 30px;
+      padding: 8px 16px;
+      font-size: 0.92rem;
+      cursor: pointer;
+      box-shadow: 0 3px 0 #102359;
+    }
+    button.btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #102359; }
+    button.btn.sec {
+      background: var(--rouge);
+      box-shadow: 0 3px 0 #7a1414;
+    }
+    #info-repere {
+      margin-top: 12px;
+      background: var(--parchemin-clair);
+      border-left: 4px solid var(--rouge);
+      padding: 10px 14px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      min-height: 44px;
+    }
+    .grille-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .media-box {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #1b2436;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--parchemin-ombre);
+    }
+    .media-box img,
+    .media-box video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .note-locale {
+      font-size: 0.88rem;
+      color: var(--encre-doux);
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1>🌋 Essai Blender — Coupe de volcan</h1>
+        <p>Comparatif pour <strong>L’Observatoire des volcans</strong> (<em>Terre active</em>, CM1/CM2)</p>
+      </div>
+      <span class="badge">Généré 100 % en local · Blender 5.2</span>
+    </header>
+
+    <section class="carte">
+      <h2>
+        <span>1. Objet 3D interactif (à faire tourner à la souris ou au doigt)</span>
+        <span class="poids" id="poids-glb">volcan-coupe.glb · 149 Ko</span>
+      </h2>
+      <p class="desc">
+        Fais glisser pour tourner autour du volcan, zoome avec la molette, et clique sur les étiquettes pour afficher la légende pédagogique.
+      </p>
+
+      <model-viewer
+        id="viewer"
+        src="volcan-coupe.glb"
+        alt="Maquette 3D en coupe d'un volcan"
+        camera-controls
+        auto-rotate
+        auto-rotate-delay="4000"
+        rotation-per-second="12deg"
+        camera-orbit="42deg 66deg 9.2m"
+        shadow-intensity="0.9"
+        exposure="1.05"
+      >
+        <button class="hotspot" slot="hotspot-chambre" data-position="0.25m -0.68m 0.25m" data-normal="1m 0m 1m"
+          data-info="Chambre magmatique : réservoir souterrain où s’accumule le magma avant de remonter.">
+          Chambre magmatique
+        </button>
+        <button class="hotspot" slot="hotspot-cheminee" data-position="0.16m 0.85m 0.16m" data-normal="1m 0m 1m"
+          data-info="Cheminée principale : conduit par lequel le magma monte vers la surface.">
+          Cheminée
+        </button>
+        <button class="hotspot" slot="hotspot-cratere" data-position="0.0m 2.25m 0.0m" data-normal="0m 1m 0m"
+          data-info="Cratère : ouverture au sommet du volcan d’où sortent la lave, les gaz et les cendres.">
+          Cratère
+        </button>
+        <button class="hotspot" slot="hotspot-lave" data-position="-1.05m 1.15m 1.35m" data-normal="-1m 0.4m 1m"
+          data-info="Coulée de lave : magma arrivé à la surface qui s’écoule sur les flancs du volcan.">
+          Coulée de lave
+        </button>
+        <button class="hotspot" slot="hotspot-croute" data-position="2.3m -0.25m 0.05m" data-normal="0m 0m 1m"
+          data-info="Croûte terrestre : mince enveloppe rocheuse solide sur laquelle reposent les volcans.">
+          Croûte
+        </button>
+      </model-viewer>
+
+      <div class="barre-outils">
+        <button class="btn" id="btn-reset">Réinitialiser la vue</button>
+        <button class="btn sec" id="btn-labels">Masquer les étiquettes</button>
+      </div>
+      <div id="info-repere">Clique sur une étiquette du volcan pour lire sa définition.</div>
+      <p class="note-locale">
+        Note : pour charger le fichier 3D sans blocage navigateur, ouvrir cette page via le serveur local du projet (<code>lancer.bat</code>).
+      </p>
+    </section>
+
+    <div class="grille-2">
+      <section class="carte">
+        <h2>
+          <span>2. Image fixe (PNG)</span>
+          <span class="poids" id="poids-png">volcan-coupe.png · 657 Ko</span>
+        </h2>
+        <p class="desc">Rendu direct Blender 1280×720, utilisable tel quel comme décor ou illustration de leçon A4.</p>
+        <div class="media-box">
+          <img src="volcan-coupe.png" alt="Rendu fixe de la coupe de volcan">
+        </div>
+      </section>
+
+      <section class="carte">
+        <h2>
+          <span>3. Boucle vidéo (MP4)</span>
+          <span class="poids" id="poids-mp4">volcan-coupe.mp4 · 140 Ko</span>
+        </h2>
+        <p class="desc">Rotation fluide 360° (4 secondes, 960×540), directement compatible avec le moteur vidéo actuel.</p>
+        <div class="media-box">
+          <video src="volcan-coupe.mp4" autoplay loop muted playsinline controls></video>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const viewer = document.getElementById('viewer');
+    const info = document.getElementById('info-repere');
+    const hotspots = Array.from(document.querySelectorAll('.hotspot'));
+    let labelsVisibles = true;
+
+    hotspots.forEach(btn => {
+      btn.addEventListener('click', () => {
+        info.textContent = btn.dataset.info;
+      });
+    });
+
+    document.getElementById('btn-reset').addEventListener('click', () => {
+      viewer.cameraOrbit = '42deg 66deg 9.2m';
+      viewer.fieldOfView = 'auto';
+    });
+
+    document.getElementById('btn-labels').addEventListener('click', (e) => {
+      labelsVisibles = !labelsVisibles;
+      hotspots.forEach(b => b.style.display = labelsVisibles ? 'block' : 'none');
+      e.target.textContent = labelsVisibles ? 'Masquer les étiquettes' : 'Afficher les étiquettes';
+    });
+  </script>
+</body>
+</html>

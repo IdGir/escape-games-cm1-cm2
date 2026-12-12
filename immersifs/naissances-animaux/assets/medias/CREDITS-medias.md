@@ -17,3 +17,8 @@ Chaque média déposé avec importer-image.py ajoute une ligne : fichier · sour
 - `assets/images/personnages/malo.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-11-29
 - `assets/images/personnages/sacha.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-11-29
 - `assets/images/personnages/theo.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-11-29
+- `assets/videos/transition-e1.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-09
+- `assets/videos/transition-e2.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-09
+- `assets/videos/transition-e3.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-10
+- `assets/videos/transition-e4.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-10
+- `assets/videos/transition-e5.mp4` · Agnes AI (génération de nuit) · Vidéo générée par IA · 2026-12-10
