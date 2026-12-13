@@ -2,17 +2,17 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-06T09:07",
+"genere": "2026-12-13T11:38",
 "totaux": {
 "jeux": 25,
-"finis": 8,
+"finis": 11,
 "sensibles": 4,
-"images": 50,
-"videos": 66,
+"images": 23,
+"videos": 47,
 "sans_voix": 0,
 "a_verifier": 0,
 "sans_credit": 27,
-"en_cours": 17
+"en_cours": 14
 },
 "jeux": [
 {
@@ -148,11 +148,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 5,
+"videos": 2,
 "exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
 "assets/videos/transition-e4.mp4",
 "assets/videos/transition-e5.mp4"
 ]
@@ -168,7 +165,7 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"5 vidéos"
+"2 vidéos"
 ]
 },
 {
@@ -304,10 +301,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 1,
-"exemples": [
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 54,
 "lecons": "etats-matiere/lecons-imprimables.html",
@@ -318,10 +313,8 @@ var PRODUCTION = {
 "points": [],
 "sans_credit": 0,
 "sensible": "Formulations sensibles à relire",
-"etat": "en-cours",
-"manque": [
-"1 vidéo"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "mouvement",
@@ -336,14 +329,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 5,
-"exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 55,
 "lecons": "mouvement/lecons-imprimables.html",
@@ -354,10 +341,8 @@ var PRODUCTION = {
 "points": [],
 "sans_credit": 0,
 "sensible": "",
-"etat": "en-cours",
-"manque": [
-"5 vidéos"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "traite-colonies",
@@ -400,31 +385,20 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 5,
-"exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 56,
 "lecons": "grandes-explorations/lecons-imprimables.html",
 "evaluations": "grandes-explorations/evaluations-imprimables.html",
-"affiche": "",
-"bande_annonce": "",
+"affiche": "grandes-explorations/assets/images/affiche.jpg",
+"bande_annonce": "grandes-explorations/assets/videos/bande-annonce.mp4",
 "a_verifier": 0,
 "points": [],
 "sans_credit": 0,
 "sensible": "",
-"etat": "en-cours",
-"manque": [
-"5 vidéos",
-"affiche",
-"bande-annonce",
-"carte de l'accueil « médias en attente »"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "electricite",
@@ -467,14 +441,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 5,
-"exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 49,
 "lecons": "immersifs/naissances-animaux/lecons-imprimables.html",
@@ -487,7 +455,6 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"5 vidéos",
 "évaluations"
 ]
 },
@@ -557,18 +524,15 @@ var PRODUCTION = {
 "voix": 53,
 "lecons": "vivant-ecosystemes/lecons-imprimables.html",
 "evaluations": "vivant-ecosystemes/evaluations-imprimables.html",
-"affiche": "",
-"bande_annonce": "",
+"affiche": "vivant-ecosystemes/assets/images/affiche.jpg",
+"bande_annonce": "vivant-ecosystemes/assets/videos/bande-annonce.mp4",
 "a_verifier": 0,
 "points": [],
 "sans_credit": 0,
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"5 vidéos",
-"affiche",
-"bande-annonce",
-"carte de l'accueil « médias en attente »"
+"5 vidéos"
 ]
 },
 {
@@ -583,14 +547,14 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 10,
+"images": 1,
 "videos": 5,
 "exemples": [
 "assets/images/decors/place.webp",
 "assets/videos/transition-e1.mp4",
-"assets/images/decors/tranchee.webp",
 "assets/videos/transition-e2.mp4",
-"assets/images/decors/usine.webp"
+"assets/videos/transition-e3.mp4",
+"assets/videos/transition-e4.mp4"
 ]
 },
 "voix": 54,
@@ -604,7 +568,7 @@ var PRODUCTION = {
 "sensible": "RELECTURE OBLIGATOIRE avant la classe (Première Guerre mondiale)",
 "etat": "en-cours",
 "manque": [
-"10 images",
+"1 image",
 "5 vidéos",
 "affiche",
 "bande-annonce",
@@ -623,14 +587,14 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 10,
+"images": 1,
 "videos": 5,
 "exemples": [
-"assets/images/decors/classe.webp",
 "assets/videos/transition-e1.mp4",
-"assets/images/decors/gare.webp",
 "assets/videos/transition-e2.mp4",
-"assets/images/decors/epicerie.webp"
+"assets/videos/transition-e3.mp4",
+"assets/videos/transition-e4.mp4",
+"assets/images/decors/mairie.webp"
 ]
 },
 "voix": 48,
@@ -644,7 +608,7 @@ var PRODUCTION = {
 "sensible": "RELECTURE OBLIGATOIRE avant la classe (Seconde Guerre mondiale, persécutions)",
 "etat": "en-cours",
 "manque": [
-"10 images",
+"1 image",
 "5 vidéos",
 "affiche",
 "bande-annonce",
@@ -663,14 +627,14 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 10,
+"images": 1,
 "videos": 5,
 "exemples": [
-"assets/images/decors/galerie.webp",
 "assets/videos/transition-e1.mp4",
-"assets/images/decors/cartes.webp",
 "assets/videos/transition-e2.mp4",
-"assets/images/decors/cratere.webp"
+"assets/videos/transition-e3.mp4",
+"assets/images/decors/sismographes.webp",
+"assets/videos/transition-e4.mp4"
 ]
 },
 "voix": 56,
@@ -684,7 +648,7 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"10 images",
+"1 image",
 "5 vidéos",
 "affiche",
 "bande-annonce",

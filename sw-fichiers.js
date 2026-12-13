@@ -1,6 +1,6 @@
 /* Fichier GÉNÉRÉ par outils-pwa/maj-hors-ligne.py — ne pas modifier à la main.
    Liste des fichiers gardés hors connexion par sw.js (application installable). */
-self.VERSION_HORS_LIGNE = "d1b17d0d78";
+self.VERSION_HORS_LIGNE = "3163ff80ac";
 self.FICHIERS_CODE = [
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/index.html",
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/package-lock.json",
@@ -1430,6 +1430,9 @@ self.IMAGES_JEUX = {
 "etats-matiere/assets/images/affiche-fond.jpg",
 "etats-matiere/assets/images/affiche.jpg"
 ],
+"grandes-explorations": [
+"grandes-explorations/assets/images/affiche.jpg"
+],
 "immersifs": [
 "immersifs/alimentation/assets/images/decors/cabinet.webp",
 "immersifs/alimentation/assets/images/decors/degustation.webp",
@@ -2028,5 +2031,8 @@ self.IMAGES_JEUX = {
 "vingt-mille-lieues/assets/medias-depart/transition-e7.jpg",
 "vingt-mille-lieues/assets/medias-depart/transition-e8.jpg",
 "vingt-mille-lieues/assets/medias-depart/transition-e9.jpg"
+],
+"vivant-ecosystemes": [
+"vivant-ecosystemes/assets/images/affiche.jpg"
 ]
 };

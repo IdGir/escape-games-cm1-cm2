@@ -321,7 +321,6 @@ var CATALOGUE = {
     "#c9a227"
    ],
    "resume": "Au festival de la mer de Saint-Malo, une tempête a dispersé le journal de bord de la Rose des vents : les mousses retrouvent les cinq mots du coffre, des épices aux premiers empires.",
-   "medias_en_attente": true,
    "prompt": "13-grandes-explorations.md",
    "programme": [
     "hg2026"
@@ -419,7 +418,6 @@ var CATALOGUE = {
     "#e3b23c"
    ],
    "resume": "Le ruisseau a inondé le campement de l'expédition : les jeunes naturalistes de la réserve du Val-des-Saules reconstituent la carte du vivant, de l'espèce au réseau alimentaire.",
-   "medias_en_attente": true,
    "prompt": "17-vivant-ecosystemes.md",
    "programme": [
     "st2026"
