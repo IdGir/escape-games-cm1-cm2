@@ -1,6 +1,6 @@
 /* Fichier GÉNÉRÉ par outils-pwa/maj-hors-ligne.py — ne pas modifier à la main.
    Liste des fichiers gardés hors connexion par sw.js (application installable). */
-self.VERSION_HORS_LIGNE = "9e7c366ec4";
+self.VERSION_HORS_LIGNE = "d1b17d0d78";
 self.FICHIERS_CODE = [
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/index.html",
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/package-lock.json",
@@ -1511,7 +1511,6 @@ self.IMAGES_JEUX = {
 "immersifs/etats-matiere/assets/medias-depart/transition-e5.jpg",
 "immersifs/grande-guerre/assets/images/decors/hopital.webp",
 "immersifs/grande-guerre/assets/images/decors/monument.webp",
-"immersifs/grande-guerre/assets/images/decors/place.webp",
 "immersifs/grande-guerre/assets/images/decors/tranchee.webp",
 "immersifs/grande-guerre/assets/images/decors/usine.webp",
 "immersifs/grande-guerre/assets/images/personnages/emile.webp",
@@ -1520,7 +1519,6 @@ self.IMAGES_JEUX = {
 "immersifs/grande-guerre/assets/images/personnages/marcelle.webp",
 "immersifs/grande-guerre/assets/images/personnages/odette.webp",
 "immersifs/grande-guerre/assets/images/ui/icone.svg",
-"immersifs/grande-guerre/assets/medias-depart/transition-e1.jpg",
 "immersifs/grande-guerre/assets/medias-depart/transition-e2.jpg",
 "immersifs/grande-guerre/assets/medias-depart/transition-e3.jpg",
 "immersifs/grande-guerre/assets/medias-depart/transition-e4.jpg",
@@ -1733,7 +1731,6 @@ self.IMAGES_JEUX = {
 "immersifs/seconde-guerre/assets/images/decors/classe.webp",
 "immersifs/seconde-guerre/assets/images/decors/epicerie.webp",
 "immersifs/seconde-guerre/assets/images/decors/gare.webp",
-"immersifs/seconde-guerre/assets/images/decors/mairie.webp",
 "immersifs/seconde-guerre/assets/images/decors/maquis.webp",
 "immersifs/seconde-guerre/assets/images/personnages/bastien.webp",
 "immersifs/seconde-guerre/assets/images/personnages/lucie.webp",
@@ -1745,7 +1742,6 @@ self.IMAGES_JEUX = {
 "immersifs/seconde-guerre/assets/medias-depart/transition-e2.jpg",
 "immersifs/seconde-guerre/assets/medias-depart/transition-e3.jpg",
 "immersifs/seconde-guerre/assets/medias-depart/transition-e4.jpg",
-"immersifs/seconde-guerre/assets/medias-depart/transition-e5.jpg",
 "immersifs/station-meteo/assets/images/decors/abri.webp",
 "immersifs/station-meteo/assets/images/decors/bureau.webp",
 "immersifs/station-meteo/assets/images/decors/mat.webp",
@@ -1765,7 +1761,6 @@ self.IMAGES_JEUX = {
 "immersifs/terre-active/assets/images/decors/cratere.webp",
 "immersifs/terre-active/assets/images/decors/galerie.webp",
 "immersifs/terre-active/assets/images/decors/secours.webp",
-"immersifs/terre-active/assets/images/decors/sismographes.webp",
 "immersifs/terre-active/assets/images/personnages/adele.webp",
 "immersifs/terre-active/assets/images/personnages/ines.webp",
 "immersifs/terre-active/assets/images/personnages/maeva.webp",
@@ -1775,7 +1770,6 @@ self.IMAGES_JEUX = {
 "immersifs/terre-active/assets/medias-depart/transition-e1.jpg",
 "immersifs/terre-active/assets/medias-depart/transition-e2.jpg",
 "immersifs/terre-active/assets/medias-depart/transition-e3.jpg",
-"immersifs/terre-active/assets/medias-depart/transition-e4.jpg",
 "immersifs/terre-active/assets/medias-depart/transition-e5.jpg",
 "immersifs/traite-colonies/assets/images/decors/cartes.webp",
 "immersifs/traite-colonies/assets/images/decors/colonies.webp",
