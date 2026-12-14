@@ -433,13 +433,16 @@ var CATALOGUE = {
     "P4"
    ],
    "competences": "Traduire un langage simple en langage naturel ; utiliser un programme pour agir sur un objet technique.",
-   "dossier": null,
+   "dossier": "programmation-robot",
+   "immersif": "immersifs/programmation-robot",
+   "classique": false,
    "icone": "🤖",
    "couleurs": [
-    "#2b5d6b",
-    "#7fb3c8"
+    "#2b6c8f",
+    "#e07a2e"
    ],
-   "resume": "",
+   "resume": "Une coupure de courant a mélangé la mémoire de Boulon, le robot de l'atelier : les jeunes programmeurs apprennent à lire, exécuter, répéter, faire réagir et corriger un programme pour lui rendre son programme de sortie.",
+   "medias_en_attente": true,
    "prompt": "18-programmation-robot.md",
    "programme": [
     "st2026"
