@@ -1,0 +1,128 @@
+{
+ "_commentaire": "Généré par outils-lecons/construire.py — ne pas modifier à la main : éditer outils-lecons/jeux/reproduction.py puis relancer.",
+ "jeu": {
+  "titre": "Le Jardin de la vie",
+  "matiere": "Sciences et technologie",
+  "theme": "La reproduction des êtres vivants : la fleur, la pollinisation, les graines, la fécondation chez les animaux, ovipares et vivipares",
+  "couleur": "#2f5d2a",
+  "accent": "#e0a526",
+  "couleur_pale": "#e5efe2",
+  "accent_pale": "#fbf0d6"
+ },
+ "lecons": {
+  "fleur": {
+   "competence": "Identifier les organes reproducteurs de la fleur : étamines, pollen, pistil, ovaire, ovules (première approche de la reproduction des plantes à fleurs, programme de 6e).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Les organes d'une fleur"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Les pièces de la fleur",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"Tableau : les pièces de la fleur et leur rôle\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#2f5d2a\"/><text x=\"78.3\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Pièce</text><text x=\"258.3\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Son rôle</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >sépales</text><text x=\"161.5\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >protègent le bouton</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >pétales</text><text x=\"161.5\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >attirent les insectes</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >étamines (mâle)</text><text x=\"161.5\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >fabriquent le pollen</text><rect x=\"0.5\" y=\"114.2\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >pistil (femelle)</text><text x=\"161.5\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >contient les ovules</text><line x1=\"156.5\" y1=\"0\" x2=\"156.5\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"144.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Chez certaines plantes, comme le noisetier, les fleurs mâles et les fleurs femelles sont séparées."
+    },
+    {
+     "type": "svg",
+     "etiquette": "Expérience",
+     "titre": "Disséquer une fleur",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 251\" role=\"img\" aria-label=\"Étapes de la dissection d&#x27;une fleur\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10z\" fill=\"#6b7580\"/></marker></defs><rect x=\"2\" y=\"2.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#b07a12\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"2.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#b07a12\"/><text x=\"17.6\" y=\"30.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >1</text><text x=\"41.1\" y=\"21.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#b07a12\" font-weight=\"700\" >Sépales</text><text x=\"41.1\" y=\"38.2\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >on les détache en premier</text><line x1=\"180.0\" y1=\"49.8\" x2=\"180.0\" y2=\"65.7\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"68.7\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#b07a12\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"68.7\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#b07a12\"/><text x=\"17.6\" y=\"97.4\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >2</text><text x=\"41.1\" y=\"87.8\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#b07a12\" font-weight=\"700\" >Pétales, étamines</text><text x=\"41.1\" y=\"104.8\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >on les détache ensuite</text><line x1=\"180.0\" y1=\"116.5\" x2=\"180.0\" y2=\"132.3\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"135.3\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#b07a12\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"135.3\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#b07a12\"/><text x=\"17.6\" y=\"164.1\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >3</text><text x=\"41.1\" y=\"154.5\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#b07a12\" font-weight=\"700\" >Pistil</text><text x=\"41.1\" y=\"171.5\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >il reste au centre</text><line x1=\"180.0\" y1=\"183.1\" x2=\"180.0\" y2=\"199.0\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"202.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#b07a12\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"202.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#b07a12\"/><text x=\"17.6\" y=\"230.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >4</text><text x=\"41.1\" y=\"221.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#b07a12\" font-weight=\"700\" >Coller</text><text x=\"41.1\" y=\"238.1\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >les pièces sur une feuille</text></svg>",
+     "legende": "On détache les pièces de l'extérieur vers le centre."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>La <b>fleur</b> sert à la <b>reproduction</b> de la plante.</li><li>Les <b>sépales</b>, verts, protègent le bouton ; les <b>pétales</b>, colorés, attirent les insectes.</li><li>Les <b>étamines</b> sont les organes <b>mâles</b> : elles fabriquent le <b>pollen</b>.</li><li>Le <b>pistil</b>, au centre, est l'organe <b>femelle</b> : il contient les <b>ovules</b>.</li></ul><div class='encadre'><b>À retenir :</b> étamines = mâle (pollen) ; pistil = femelle (ovules).</div>",
+    "cm2": "<ul><li>La fleur est l'<b>organe de la reproduction</b> des plantes à fleurs.</li><li><b>Sépales</b> : protègent le bouton ; <b>pétales</b> : attirent les insectes.</li><li><b>Étamines</b> (organes mâles) : fabriquent le <b>pollen</b>.</li><li><b>Pistil</b> (organe femelle) : l'<b>ovaire</b> contient les <b>ovules</b> ; le <b>stigmate</b>, collant, reçoit le pollen.</li><li>Pour observer une fleur, on la <b>dissèque</b>, de l'extérieur vers le centre.</li></ul><div class='encadre'><b>À retenir :</b> le pollen doit arriver sur le stigmate du pistil.</div>"
+   }
+  },
+  "pollen": {
+   "competence": "Mettre en évidence le rôle de la pollinisation dans la transformation de la fleur en fruit et des ovules en graines ; illustrer la coopération par la pollinisation ; relier insecticides et pollinisateurs (programme de 6e, première approche).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "De la fleur au fruit"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Les transporteurs du pollen",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 87\" role=\"img\" aria-label=\"Tableau : les transporteurs du pollen\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#2f5d2a\"/><text x=\"86.1\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Qui transporte le pollen ?</text><text x=\"266.1\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Exemples</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >les insectes</text><text x=\"177.2\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >abeille, bourdon, papillon</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >le vent</text><text x=\"177.2\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >maïs, graminées, noisetier</text><line x1=\"172.2\" y1=\"0\" x2=\"172.2\" y2=\"86.1\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"86.1\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Les fleurs pollinisées par le vent sont discrètes et leur pollen est très abondant. Sources : MNHN et OFB (Spipoll)."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>La <b>pollinisation</b> : le pollen va des étamines jusqu'au pistil d'une fleur de la <b>même espèce</b>.</li><li>Les <b>abeilles</b>, les bourdons et les papillons le transportent en buvant le <b>nectar</b>. Le <b>vent</b> transporte aussi le pollen (maïs).</li><li>Ensuite, les ovules sont <b>fécondés</b> : l'ovaire devient le <b>fruit</b>, les ovules deviennent les <b>graines</b>.</li></ul><div class='encadre'><b>À retenir :</b> sans pollinisation, pas de fruit ni de graines.</div>",
+    "cm2": "<ul><li><b>Pollinisation</b> : transport du pollen des étamines au pistil d'une fleur de la même espèce, par les <b>insectes</b> ou par le <b>vent</b> (maïs, graminées, noisetier).</li><li><b>Fécondation</b> : le pollen féconde les ovules ; l'<b>ovaire</b> grossit et devient le <b>fruit</b>, les <b>ovules</b> deviennent les <b>graines</b> ; pétales et étamines fanent.</li><li>C'est une <b>coopération</b> : l'insecte se nourrit, la plante est fécondée.</li><li>Trop d'<b>insecticides</b> : moins de pollinisateurs, moins de fruits.</li></ul><div class='encadre'><b>À retenir :</b> fleur → pollinisation → fécondation → fruit et graines.</div>"
+   }
+  },
+  "graines": {
+   "competence": "Ordonner les étapes de la vie d'une plante à fleurs : germination, croissance, fleur, fruit, dispersion des graines (rappel du CE2) ; identifier les besoins de la germination par une démarche expérimentale.",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Le cycle de vie d'une plante à fleurs"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Le voyage des graines",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 116\" role=\"img\" aria-label=\"Tableau : la dispersion des graines par le vent, les animaux et l&#x27;eau\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#2f5d2a\"/><text x=\"60.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Transport</text><text x=\"240.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Exemples de graines</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >le vent</text><text x=\"125.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >pissenlit (aigrettes), érable (ailes)</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >les animaux</text><text x=\"125.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >bardane (poils), gland (geai)</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >l'eau</text><text x=\"125.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >noix de coco</text><line x1=\"120.0\" y1=\"0\" x2=\"120.0\" y2=\"115.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"115.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "La dispersion permet à l'espèce de s'installer dans de nouveaux lieux."
+    },
+    {
+     "type": "svg",
+     "etiquette": "Expérience",
+     "titre": "De quoi la graine a-t-elle besoin pour germer ?",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 116\" role=\"img\" aria-label=\"Tableau : les besoins de la germination\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#b07a12\"/><text x=\"120.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >La graine a…</text><text x=\"300.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Elle germe ?</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >eau, air, douceur</text><text x=\"245.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >oui</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >pas d'eau</text><text x=\"245.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >non</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >eau, air, douceur, dans le noir</text><text x=\"245.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >oui</text><line x1=\"240.0\" y1=\"0\" x2=\"240.0\" y2=\"115.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"115.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Après la germination, la jeune plante a besoin de lumière pour grandir. Source : La main à la pâte."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>Une <b>graine</b> contient une future plante et des réserves.</li><li>La <b>dispersion</b> : les graines s'éloignent grâce au <b>vent</b> (pissenlit), aux <b>animaux</b> (bardane, glands) ou à l'<b>eau</b> (noix de coco).</li><li>Pour <b>germer</b>, la graine a besoin d'<b>eau</b>, d'<b>air</b> et de <b>douceur</b> ; elle germe même dans le noir.</li><li>Ensuite, la jeune plante a besoin de <b>lumière</b> pour grandir.</li></ul><div class='encadre'><b>À retenir :</b> graine → germination → plante → fleur → fruit → graines.</div>",
+    "cm2": "<ul><li>Une graine contient l'<b>embryon</b> (future plante) et des <b>réserves</b>, protégés par une enveloppe.</li><li><b>Dispersion</b> : vent (aigrettes du pissenlit, ailes de l'érable), animaux (bardane, glands oubliés par le geai), eau (noix de coco). L'espèce s'installe dans de nouveaux lieux.</li><li><b>Germination</b> : la racine sort, puis la tige et les premières feuilles ; besoins : <b>eau, air, température douce</b> (pas de lumière pour la plupart des graines).</li></ul><div class='encadre'><b>À retenir :</b> le cycle de vie recommence : graine, germination, croissance, fleur, fruit, graines.</div>"
+   }
+  },
+  "fecondation": {
+   "competence": "Mettre en relation le type de fécondation (interne ou externe) avec le mode de reproduction des animaux (CM1).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Deux façons de féconder"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Dedans ou dehors ?",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"Tableau : fécondation interne ou externe selon l&#x27;animal\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#2f5d2a\"/><text x=\"48.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Animal</text><text x=\"144.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Fécondation</text><text x=\"276.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Où ?</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >poule</text><text x=\"101.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >interne</text><text x=\"197.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >dans le corps de la femelle</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >vache</text><text x=\"101.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >interne</text><text x=\"197.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >dans le corps de la femelle</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >grenouille</text><text x=\"101.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >externe</text><text x=\"197.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >dans l'eau</text><rect x=\"0.5\" y=\"114.2\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >truite</text><text x=\"101.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >externe</text><text x=\"197.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >dans l'eau</text><line x1=\"96.0\" y1=\"0\" x2=\"96.0\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><line x1=\"192.0\" y1=\"0\" x2=\"192.0\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"144.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "La fécondation externe se fait dans l'eau : les cellules reproductrices ne survivraient pas à l'air libre."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>Pour avoir des petits, il faut en général un <b>mâle</b> et une <b>femelle</b> de la <b>même espèce</b>.</li><li>La <b>fécondation</b> est la rencontre d'une cellule reproductrice mâle et d'une cellule reproductrice femelle.</li><li>Oiseaux et mammifères (poule, vache, lapin) : fécondation <b>dans le corps</b> de la femelle.</li><li>Grenouille, truite : fécondation <b>dans l'eau</b>.</li></ul><div class='encadre'><b>À retenir :</b> la fécondation est le début d'un nouvel être vivant.</div>",
+    "cm2": "<ul><li>Les cellules reproductrices s'appellent les <b>gamètes</b> : le mâle produit les gamètes mâles, la femelle les gamètes femelles.</li><li>La <b>fécondation</b> donne la première cellule d'un nouvel être vivant.</li><li><b>Fécondation interne</b> : dans le corps de la femelle (oiseaux, mammifères).</li><li><b>Fécondation externe</b> : dehors, dans l'eau (grenouille, beaucoup de poissons) ; ces animaux pondent souvent un très grand nombre d'œufs.</li></ul><div class='encadre'><b>À retenir :</b> la fécondation externe se fait toujours dans l'eau.</div>"
+   }
+  },
+  "naitre": {
+   "competence": "Décrire les étapes du développement des animaux, de la fécondation à la naissance ; distinguer ovipares et vivipares ; définir une espèce comme un ensemble d'individus qui peuvent se reproduire entre eux (CM1) ; diversité des individus (6e).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Un œuf de poule fécondé, en coupe"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Naître ou éclore",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"Tableau : ovipares et vivipares, durées de développement\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#2f5d2a\"/><text x=\"49.7\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Animal</text><text x=\"167.6\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Ovipare ou vivipare ?</text><text x=\"297.9\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Durée (CM2)</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >poule</text><text x=\"104.3\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >ovipare</text><text x=\"240.9\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >environ 21 jours</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >vache</text><text x=\"104.3\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >vivipare</text><text x=\"240.9\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >environ 9 mois</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >brebis</text><text x=\"104.3\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >vivipare</text><text x=\"240.9\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >environ 5 mois</text><rect x=\"0.5\" y=\"114.2\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >grenouille</text><text x=\"104.3\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >ovipare</text><text x=\"240.9\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >têtard (larve)</text><line x1=\"99.3\" y1=\"0\" x2=\"99.3\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><line x1=\"235.9\" y1=\"0\" x2=\"235.9\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"144.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Durées approximatives (voir A-VERIFIER.md du jeu). Le têtard est une larve : il deviendra grenouille."
+    }
+   ],
+   "texte": {
+    "cm1": "<ul><li>Après la fécondation, l'<b>embryon</b> se développe.</li><li><b>Ovipares</b> (poule, tortue, grenouille) : il grandit dans un <b>œuf pondu</b>, puis le petit sort : c'est l'<b>éclosion</b>.</li><li><b>Vivipares</b> (vache, brebis, lapine) : il grandit dans le <b>ventre de sa mère</b>, puis le petit naît.</li><li>Le <b>têtard</b> est une larve qui deviendra grenouille.</li></ul><div class='encadre'><b>À retenir :</b> un petit est de la même espèce que ses parents, mais chaque individu est unique.</div>",
+    "cm2": "<ul><li><b>Ovipares</b> : l'embryon se développe dans un œuf pondu, puis <b>éclosion</b> (poule : environ <b>21 jours</b> de couvaison).</li><li><b>Vivipares</b> : l'embryon se développe dans le ventre de la mère, puis <b>naissance</b> (veau : environ <b>9 mois</b> ; agneau : environ <b>5 mois</b>).</li><li>Fécondation externe → toujours des œufs ; fécondation interne → œufs (poule) ou naissance (vache).</li><li>Une <b>larve</b> est très différente de l'adulte : têtard, chenille.</li><li><b>Espèce</b> : êtres vivants qui peuvent se reproduire entre eux.</li></ul><div class='encadre'><b>À retenir :</b> les petits ressemblent à leurs parents sans être identiques : ces différences sont en partie héritées.</div>"
+   }
+  }
+ }
+}

@@ -33,6 +33,12 @@ Cette nuit, un orage a ouvert la serre du jardin des Coteaux (inventé, Bourgogn
 
 CM1 : 3 énigmes par salle (15) ; CM2 : 4 énigmes par salle (20). Repères en CM1 (pétale, étamine, pistil, fécondation dans le corps ou dans l'eau, œuf ou ventre de la mère) ; vocabulaire précis en CM2 (sépale, ovaire, stigmate, gamète, interne, externe, ovipare, vivipare, larve, espèce) et durées (21 jours, 9 mois, 5 mois).
 
+## Imprimer
+
+- **Leçons A4 illustrées** (CM1 / CM2, compétence du programme, schémas du jeu, tableaux, lexique) : `lecons-imprimables.html`.
+- **Évaluations** (fiches préparatoires, QCM, vrai/faux, études de documents, corrigés à la fin) : `evaluations-imprimables.html` (données : `outils/generer-evaluations.py`).
+- Ces deux pages s'ouvrent aussi depuis la variante immersive (page « Leçons A4 »).
+
 ## Solutions (générées depuis `assets/data/enigmes.json`)
 
 ### Salle 1 — La serre du botaniste — La fleur (mot : **FLEUR**)

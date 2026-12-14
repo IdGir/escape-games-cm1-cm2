@@ -113,6 +113,16 @@ var FAMILLES = {
     "empires": "expliquer comment des pays d'Europe se sont partagé l'Amérique et ont exploité leurs colonies"
    }
   },
+  "reproduction": {
+   "deroule": "Dans un jardin et une ferme imaginaires de Bourgogne, après un orage, les élèves ont aidé cinq guides (botaniste, apicultrice, jardinier, éleveuse, vétérinaire) à comprendre comment plantes et animaux se reproduisent.",
+   "lecons": {
+    "fleur": "nommer les pièces d'une fleur et savoir que les étamines (pollen) et le pistil (ovules) servent à la reproduction",
+    "pollen": "expliquer la pollinisation par les insectes ou le vent, et comment la fleur devient un fruit plein de graines",
+    "graines": "citer des façons dont les graines voyagent et ce dont une graine a besoin pour germer",
+    "fecondation": "expliquer la fécondation et dire si elle a lieu dans le corps de la femelle ou dans l'eau",
+    "naitre": "distinguer ovipares (œuf pondu) et vivipares (ventre de la mère), et savoir que chaque petit est unique"
+   }
+  },
   "terre-active": {
    "deroule": "Dans une station d'observation imaginaire de La Réunion, les élèves ont aidé cinq experts (scientifiques et une lieutenante de pompiers) à comprendre les volcans et les séismes et à préparer les bons réflexes.",
    "lecons": {

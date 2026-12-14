@@ -2,7 +2,7 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-13T11:38",
+"genere": "2026-12-13T11:53",
 "totaux": {
 "jeux": 25,
 "finis": 11,
@@ -678,8 +678,8 @@ var PRODUCTION = {
 ]
 },
 "voix": 54,
-"lecons": "immersifs/reproduction/lecons-imprimables.html",
-"evaluations": "",
+"lecons": "reproduction/lecons-imprimables.html",
+"evaluations": "reproduction/evaluations-imprimables.html",
 "affiche": "",
 "bande_annonce": "",
 "a_verifier": 0,
@@ -690,7 +690,6 @@ var PRODUCTION = {
 "manque": [
 "10 images",
 "5 vidéos",
-"évaluations",
 "affiche",
 "bande-annonce",
 "carte de l'accueil « médias en attente »"

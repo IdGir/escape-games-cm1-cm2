@@ -111,6 +111,9 @@ var LSU = {
   "grandes-explorations": {
    "epices": ["hg-rois", "~"], "techniques": ["hg-rois", "~"], "voyages": ["hg-localiser", "~"], "rencontres": ["hg-rois", "~"], "empires": ["hg-rois", "~"]
   },
+  "reproduction": {
+   "fleur": ["sc-vivant", "~"], "pollen": ["sc-vivant", "~"], "graines": ["sc-vivant", "="], "fecondation": ["sc-vivant", "="], "naitre": ["sc-vivant", "="]
+  },
   "terre-active": {
    "activite": ["sc-terre", "="], "plaques": ["sc-terre", "="], "volcans": ["sc-terre", "="], "seismes": ["sc-terre", "="], "prevention": ["sc-terre", "="]
   },
