@@ -1,0 +1,76 @@
+{
+  "rayons": [
+    {
+      "id": "lecons",
+      "titre": "Rayon des leçons",
+      "icone": "📖"
+    }
+  ],
+  "lecons": [
+    {
+      "id": "lire",
+      "rayon": "lecons",
+      "fiche": 1,
+      "icone": "📖",
+      "titre": "Lire et écrire un programme",
+      "escale": 1,
+      "competence": "Savoir qu'un programme est une suite d'instructions exécutées dans l'ordre ; Associer chaque instruction à son effet sur le robot ; Traduire un programme simple en langage naturel, et l'inverse ; CM2 : distinguer algorithme et programme",
+      "essentiel": "<h4>Des instructions dans l'ordre</h4><p>Un <b>programme</b> est une suite d'<b>instructions</b>. Le robot les exécute <b>une par une</b>, dans l'ordre. Chaque instruction commande une seule action : <b>avancer</b> d'une case, <b>tourner à droite</b> ou <b>tourner à gauche</b> (un quart de tour sur place), <b>ramasser</b> ou <b>déposer</b> un objet.</p><h4>Traduire</h4><p>Lire un programme avec des phrases de tous les jours, c'est le traduire en <b>langage naturel</b>. Par exemple, « avancer, avancer, tourner à droite » se lit : « fais deux pas, puis tourne vers ta droite ».</p><h4>Être précis</h4><p>Le robot ne devine rien : « va par là » ne veut rien dire pour lui. Il faut des instructions précises.</p>",
+      "approfondi": "<h4>Des instructions dans l'ordre</h4><p>Un programme est une suite d'instructions que l'objet technique exécute une par une, dans l'ordre. Chaque instruction commande une action précise : avancer d'une case, tourner d'un quart de tour à droite ou à gauche, ramasser ou déposer un objet. Chaque instruction a un effet que l'on peut observer sur le comportement de l'objet. Tourner à droite ou à gauche fait pivoter le robot sur place : il change de direction, mais il ne change pas de case.</p><h4>Traduire</h4><p>Traduire un programme en langage naturel, c'est l'expliquer avec des phrases de tous les jours. À l'inverse, pour programmer, on traduit une demande en instructions que l'objet sait exécuter. Le robot ne devine rien : une phrase vague comme « va par là » ne peut pas être exécutée, il faut des instructions précises.</p><h4>Algorithme et programme</h4><p>Dans un logiciel comme Scratch, les instructions sont des blocs que l'on emboîte les uns sous les autres. Un algorithme est la suite des étapes pour résoudre un problème ; le programme l'écrit dans un langage que la machine comprend.</p><table class='tab-lecon'><tr><th>Mot</th><th>Définition</th></tr><tr><td><b>programme</b></td><td>suite d'instructions qu'un objet technique exécute</td></tr><tr><td><b>instruction</b></td><td>ordre qui commande une seule action</td></tr><tr><td><b>exécuter</b></td><td>faire ce que dit une instruction</td></tr><tr><td><b>langage naturel</b></td><td>la langue que nous parlons tous les jours</td></tr><tr><td><b>quart de tour</b></td><td>rotation qui fait regarder le robot sur le côté</td></tr><tr><td><b>algorithme</b></td><td>suite des étapes pour résoudre un problème</td></tr></table>",
+      "expert": "",
+      "dans_le_roman": "Voir la salle 1."
+    },
+    {
+      "id": "sequences",
+      "rayon": "lecons",
+      "fiche": 2,
+      "icone": "📖",
+      "titre": "Exécuter une séquence sur un quadrillage",
+      "escale": 2,
+      "competence": "Repérer une case par une lettre et un nombre ; Connaître la case de départ et la direction du robot ; Exécuter un programme à la main et prévoir l'arrivée du robot ; CM2 : comparer plusieurs programmes qui mènent au même endroit",
+      "essentiel": "<h4>Se repérer</h4><p>Sur un quadrillage, une case se nomme avec une <b>lettre</b> (la colonne) et un <b>nombre</b> (la ligne) : par exemple <b>C4</b>.</p><h4>Exécuter à la main</h4><p>Pour savoir où va le robot, il faut connaître sa <b>case de départ</b> et la <b>direction</b> dans laquelle il regarde. Puis on suit les instructions <b>une par une</b> avec le doigt. L'<b>ordre</b> des instructions compte : tourner puis avancer ne mène pas au même endroit qu'avancer puis tourner.</p><h4>Attention aux obstacles</h4><p>Si le robot avance contre une caisse ou un mur, il est bloqué. Le programme doit les contourner.</p>",
+      "approfondi": "<h4>Se repérer</h4><p>Sur un quadrillage, on repère une case par une lettre, celle de la colonne, et un nombre, celui de la ligne, par exemple C4. Pour prévoir le trajet, il faut connaître la case de départ du robot et la direction dans laquelle il regarde.</p><h4>Exécuter à la main</h4><p>On exécute le programme à la main : on suit les instructions une par une, avec le doigt ou un pion, en notant chaque case. Une séquence est une suite d'instructions exécutées l'une après l'autre, sans répétition ni condition. L'ordre des instructions compte : « avancer puis tourner » ne mène pas au même endroit que « tourner puis avancer ». Après un quart de tour à droite, un robot qui regardait vers le haut regarde vers la droite.</p><h4>Choisir un trajet</h4><p>Si le programme fait avancer le robot contre un obstacle ou un mur, le robot est bloqué : le programme doit l'éviter. Plusieurs programmes différents peuvent mener à la même case ; le plus court utilise le moins d'instructions.</p><table class='tab-lecon'><tr><th>Mot</th><th>Définition</th></tr><tr><td><b>quadrillage</b></td><td>réseau de lignes qui forme des cases</td></tr><tr><td><b>case</b></td><td>un carré du quadrillage, repéré par une lettre et un nombre</td></tr><tr><td><b>séquence</b></td><td>suite d'instructions exécutées l'une après l'autre</td></tr><tr><td><b>direction</b></td><td>côté vers lequel le robot regarde</td></tr><tr><td><b>trajet</b></td><td>chemin suivi par le robot</td></tr><tr><td><b>obstacle</b></td><td>ce qui empêche le robot d'avancer</td></tr></table>",
+      "expert": "",
+      "dans_le_roman": "Voir la salle 2."
+    },
+    {
+      "id": "boucles",
+      "rayon": "lecons",
+      "fiche": 3,
+      "icone": "📖",
+      "titre": "Les boucles : répéter pour raccourcir",
+      "escale": 3,
+      "competence": "Repérer un motif qui se répète dans un programme ; Utiliser la boucle « répéter … fois » ; Savoir qu'une boucle rend un programme plus court ; CM2 : distinguer ce qui est dans la boucle et ce qui est après",
+      "essentiel": "<h4>Repérer ce qui se répète</h4><p>Dans « avancer, avancer, avancer, avancer », la même instruction revient <b>4 fois</b>.</p><h4>La boucle</h4><p>On peut l'écrire plus court avec une <b>boucle</b> : « <b>répéter 4 fois</b> [avancer] ». Les instructions placées dans la boucle sont exécutées 4 fois. Le programme est plus <b>court</b> et plus facile à lire.</p><h4>Le carré</h4><p>Pour faire le tour d'un carré, le robot répète 4 fois : avancer, puis tourner à droite.</p>",
+      "approfondi": "<h4>Repérer ce qui se répète</h4><p>Quand une même instruction, ou un même groupe d'instructions, revient plusieurs fois de suite, on peut utiliser une boucle. Pour trouver le nombre de répétitions, on compte combien de fois le même motif revient.</p><h4>La boucle « répéter »</h4><p>La boucle « répéter 4 fois » fait exécuter 4 fois de suite les instructions placées à l'intérieur. Seules les instructions placées à l'intérieur de la boucle sont répétées ; celles qui sont après la boucle sont exécutées une seule fois. Avec une boucle, le programme est plus court, plus facile à lire et à corriger.</p><h4>Des boucles partout</h4><p>Pour faire le tour d'un carré, le robot répète 4 fois : avancer, puis tourner à droite. Certains objets répètent le même cycle sans s'arrêter, comme un feu tricolore qui passe toujours du vert à l'orange puis au rouge.</p><table class='tab-lecon'><tr><th>Mot</th><th>Définition</th></tr><tr><td><b>boucle</b></td><td>partie d'un programme qui est répétée</td></tr><tr><td><b>répéter</b></td><td>refaire plusieurs fois la même chose</td></tr><tr><td><b>motif</b></td><td>groupe d'instructions qui revient à l'identique</td></tr><tr><td><b>répétition</b></td><td>chaque fois que la boucle est exécutée</td></tr><tr><td><b>cycle</b></td><td>suite d'étapes qui recommence toujours dans le même ordre</td></tr><tr><td><b>lutin</b></td><td>personnage que l'on programme dans un logiciel comme Scratch</td></tr></table>",
+      "expert": "",
+      "dans_le_roman": "Voir la salle 3."
+    },
+    {
+      "id": "conditions",
+      "rayon": "lecons",
+      "fiche": 4,
+      "icone": "📖",
+      "titre": "Conditions et capteurs",
+      "escale": 4,
+      "competence": "Savoir à quoi sert un capteur ; Lire et écrire une condition « si … alors … sinon … » ; Reconnaître des objets de la vie courante qui réagissent grâce à un capteur ; CM2 : savoir que c'est le programme qui décide de l'action",
+      "essentiel": "<h4>Les capteurs</h4><p>Un <b>capteur</b> donne une information à l'objet : il fait sombre, un obstacle est proche, quelqu'un approche…</p><h4>La condition</h4><p>Une <b>condition</b> s'écrit « <b>si</b> … <b>alors</b> … ». Par exemple : « si un obstacle est devant moi, alors je tourne à droite, <b>sinon</b> j'avance ». L'action est faite seulement si la condition est vraie.</p><h4>Autour de nous</h4><p>L'<b>aspirateur robot</b> change de direction quand il rencontre un mur ; l'<b>éclairage de rue</b> s'allume quand il fait sombre ; la <b>porte automatique</b> s'ouvre quand quelqu'un approche.</p>",
+      "approfondi": "<h4>Des capteurs pour s'informer</h4><p>Un capteur permet à un objet technique de recevoir une information sur ce qui l'entoure : lumière, distance, contact, température ou mouvement.</p><h4>La condition</h4><p>Une condition s'écrit « si … alors … » : l'action n'est faite que si la condition est vraie. Avec « si … alors … sinon … », l'objet choisit entre deux actions selon l'information donnée par le capteur. Le capteur donne l'information, mais c'est le programme qui décide de l'action.</p><h4>Dans la vie de tous les jours</h4><p>Un aspirateur robot détecte les obstacles grâce à ses capteurs : s'il rencontre un mur, il change de direction. Un éclairage de rue peut avoir un capteur de lumière : s'il fait sombre, alors la lampe s'allume. Une porte automatique a un détecteur de présence : si quelqu'un approche, alors elle s'ouvre. Un portail automatique a souvent une cellule : si quelque chose coupe son faisceau pendant la fermeture, alors le portail s'arrête.</p><table class='tab-lecon'><tr><th>Mot</th><th>Définition</th></tr><tr><td><b>capteur</b></td><td>organe qui donne une information sur ce qui entoure l'objet</td></tr><tr><td><b>condition</b></td><td>test qui peut être vrai ou faux</td></tr><tr><td><b>si … alors</b></td><td>l'action n'est faite que si la condition est vraie</td></tr><tr><td><b>sinon</b></td><td>l'autre action, quand la condition est fausse</td></tr><tr><td><b>automatique</b></td><td>qui fonctionne tout seul, sans qu'on le commande à chaque fois</td></tr><tr><td><b>détecter</b></td><td>remarquer la présence de quelque chose</td></tr></table>",
+      "expert": "",
+      "dans_le_roman": "Voir la salle 4."
+    },
+    {
+      "id": "deboguer",
+      "rayon": "lecons",
+      "fiche": 5,
+      "icone": "📖",
+      "titre": "Tester et déboguer un programme",
+      "escale": 5,
+      "competence": "Savoir ce qu'est un bug ; Tester un programme et observer le comportement de l'objet ; Trouver et corriger une erreur ; CM2 : améliorer un programme par essai et erreur et le valider",
+      "essentiel": "<h4>Le bug</h4><p>Un <b>bug</b> est une erreur dans un programme : le robot ne fait pas ce que l'on voulait.</p><h4>Trouver l'erreur</h4><p>On <b>teste</b> le programme et on <b>observe</b> le robot. Puis on suit les instructions une par une pour trouver la première qui est fausse : une instruction oubliée, une en trop, une mauvaise direction ou un mauvais nombre de répétitions.</p><h4>Corriger</h4><p>On <b>corrige</b>, puis on teste à nouveau. Corriger un programme, c'est le <b>déboguer</b>.</p>",
+      "approfondi": "<h4>Le bug</h4><p>Un bug est une erreur dans un programme : l'objet ne fait pas ce que l'on voulait. Pour vérifier un programme, on le teste et on observe le comportement de l'objet.</p><h4>Trouver et corriger</h4><p>Pour trouver l'erreur, on exécute le programme instruction par instruction et on repère la première qui ne donne pas le bon résultat. Les erreurs les plus fréquentes sont une instruction oubliée, une instruction en trop, une mauvaise direction ou un mauvais nombre de répétitions. Corriger les erreurs d'un programme s'appelle déboguer.</p><h4>Essai et erreur</h4><p>On améliore un programme par essai et erreur : tester, observer, trouver l'erreur, corriger, puis tester à nouveau. Un programme est validé quand l'objet fait exactement ce que l'on attendait, à chaque essai. Il peut exister plusieurs programmes justes ; on peut choisir le plus court.</p><table class='tab-lecon'><tr><th>Mot</th><th>Définition</th></tr><tr><td><b>bug</b></td><td>erreur dans un programme</td></tr><tr><td><b>tester</b></td><td>essayer le programme pour voir ce qu'il fait</td></tr><tr><td><b>observer</b></td><td>regarder attentivement ce que fait l'objet</td></tr><tr><td><b>déboguer</b></td><td>trouver et corriger les erreurs d'un programme</td></tr><tr><td><b>essai et erreur</b></td><td>démarche où l'on essaie, observe et corrige plusieurs fois</td></tr><tr><td><b>valider</b></td><td>constater que le programme fait bien ce qui était prévu</td></tr></table>",
+      "expert": "<div class='encadre'><b>Les erreurs les plus fréquentes</b> — Une instruction oubliée ; une instruction en trop ; une mauvaise direction (tourner à gauche au lieu de tourner à droite) ; un mauvais nombre de répétitions dans une boucle ; une condition mal écrite. <i>Fondation La main à la pâte, « 1, 2, 3… codez ! ».</i></div>",
+      "dans_le_roman": "Voir la salle 5."
+    }
+  ]
+}

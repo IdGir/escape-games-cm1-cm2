@@ -1,0 +1,11 @@
+# À vérifier — Le Robot de l'atelier (jeu n°18)
+
+Points à contrôler (session du 01/12/2026, tâche planifiée EG 1) :
+
+1. **Programme** : l'annexe 2 « Programme de sciences et technologie du cycle 3 » (education.gouv.fr, document 519023) a été lue ; la page du BO n° 24 du 11 juin 2026 n'a pas pu être ouverte (erreur). Date de l'arrêté et calendrier d'entrée en vigueur (CM1, CM2) à confirmer.
+2. **Répartition CM1 / CM2** : dans le programme, « traduire un programme simple en langage naturel » et « utiliser un programme pour agir sur le comportement d'un objet technique » sont au CM1 ; « repérer les boucles et les conditions », « modifier, tester et valider un programme » et l'essai-erreur sont au CM2. Le prompt du jeu plaçait les boucles au CM1 : le jeu les montre en CM1 sous une forme simple (lire, compléter une boucle) et les travaille vraiment en CM2. À valider.
+3. **Capteurs** : le programme ne cite pas les capteurs dans la partie « programmation » (ils apparaissent en météorologie au CM1 et en électricité en 6e). La salle 4 s'appuie sur les conditions (CM2) et sur des objets courants. Exemples à relire : « un portail automatique a souvent une cellule » (sécurité anti-écrasement), « un éclairage de rue peut avoir un capteur de lumière », porte automatique à détecteur de présence (formulations volontairement prudentes).
+4. **Mathématiques** : le lien « se repérer et se déplacer sur un quadrillage » avec le programme de mathématiques du cycle 3 n'a pas été relu dans le texte 2026.
+5. **Ressources citées** : La main à la pâte « 1, 2, 3… codez ! » (séquences « Jouons au robot », « Programmer avec Scratch ») vue dans les résultats de recherche ; ressource Eduscol et Class'Code citées de façon générale : liens précis à ajouter.
+6. **Langage du jeu** : « avancer de 3 cases » est présenté comme une écriture courte de « avancer, avancer, avancer » ; vérifier que cela ne gêne pas la passerelle vers Scratch (« avancer de 10 pas »).
+7. **Type « grille » interactif** : non créé (le prompt le suggérait « si besoin ») ; les trajets sont travaillés avec les types `plan`, `qcm`, `trous`, `code` et `tri` sur des quadrillages SVG calculés. Un type « grille » où l'élève fait rouler Boulon serait une amélioration.

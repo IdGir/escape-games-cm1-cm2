@@ -1,0 +1,255 @@
+{
+ "lecons": [
+  {
+   "id": "lire",
+   "salle": 1,
+   "icone": "1",
+   "titre": "Lire et écrire un programme",
+   "duree": "4 min",
+   "niveau": "CM1-CM2",
+   "objectifs": [
+    "Savoir qu'un programme est une suite d'instructions exécutées dans l'ordre",
+    "Associer chaque instruction à son effet sur le robot",
+    "Traduire un programme simple en langage naturel, et l'inverse",
+    "CM2 : distinguer algorithme et programme"
+   ],
+   "contenu": {
+    "cm1": "<h4>Des instructions dans l'ordre</h4><p>Un <b>programme</b> est une suite d'<b>instructions</b>. Le robot les exécute <b>une par une</b>, dans l'ordre. Chaque instruction commande une seule action : <b>avancer</b> d'une case, <b>tourner à droite</b> ou <b>tourner à gauche</b> (un quart de tour sur place), <b>ramasser</b> ou <b>déposer</b> un objet.</p><h4>Traduire</h4><p>Lire un programme avec des phrases de tous les jours, c'est le traduire en <b>langage naturel</b>. Par exemple, « avancer, avancer, tourner à droite » se lit : « fais deux pas, puis tourne vers ta droite ».</p><h4>Être précis</h4><p>Le robot ne devine rien : « va par là » ne veut rien dire pour lui. Il faut des instructions précises.</p>",
+    "cm2": "<h4>Des instructions dans l'ordre</h4><p>Un programme est une suite d'instructions que l'objet technique exécute une par une, dans l'ordre. Chaque instruction commande une action précise : avancer d'une case, tourner d'un quart de tour à droite ou à gauche, ramasser ou déposer un objet. Chaque instruction a un effet que l'on peut observer sur le comportement de l'objet. Tourner à droite ou à gauche fait pivoter le robot sur place : il change de direction, mais il ne change pas de case.</p><h4>Traduire</h4><p>Traduire un programme en langage naturel, c'est l'expliquer avec des phrases de tous les jours. À l'inverse, pour programmer, on traduit une demande en instructions que l'objet sait exécuter. Le robot ne devine rien : une phrase vague comme « va par là » ne peut pas être exécutée, il faut des instructions précises.</p><h4>Algorithme et programme</h4><p>Dans un logiciel comme Scratch, les instructions sont des blocs que l'on emboîte les uns sous les autres. Un algorithme est la suite des étapes pour résoudre un problème ; le programme l'écrit dans un langage que la machine comprend.</p>"
+   },
+   "lexique": [
+    {
+     "mot": "programme",
+     "def": "suite d'instructions qu'un objet technique exécute"
+    },
+    {
+     "mot": "instruction",
+     "def": "ordre qui commande une seule action"
+    },
+    {
+     "mot": "exécuter",
+     "def": "faire ce que dit une instruction"
+    },
+    {
+     "mot": "langage naturel",
+     "def": "la langue que nous parlons tous les jours"
+    },
+    {
+     "mot": "quart de tour",
+     "def": "rotation qui fait regarder le robot sur le côté"
+    },
+    {
+     "mot": "algorithme",
+     "def": "suite des étapes pour résoudre un problème"
+    }
+   ],
+   "schema": {
+    "titre": "Programme « avancer, avancer, tourner à droite, avancer, ramasser »",
+    "svg": "<svg viewBox='0 0 408 350' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Le trajet du programme\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='408' height='350' rx='12' fill='#eef2f4'/><text x='204.0' y='22' text-anchor='middle' font-size='14' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Le trajet du programme</text><text x='76.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>A</text><text x='132.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>B</text><text x='188.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>C</text><text x='244.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>D</text><text x='300.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>E</text><text x='356.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>F</text><text x='34' y='81.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><text x='34' y='137.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><text x='34' y='193.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><text x='34' y='249.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><text x='34' y='305.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><rect x='48' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><polygon points='188.0,117.0 193.0,127.0 203.0,128.0 195.0,136.0 197.0,147.0 188.0,141.0 179.0,147.0 181.0,136.0 173.0,128.0 183.0,127.0' fill='#f2c230' stroke='#8a6a10'/><polyline points='132,244 132,188 132,132 188,132' fill='none' stroke='#e07a2e' stroke-width='4' stroke-dasharray='8 5'/><g transform='translate(132.0,244.0) rotate(0)'><rect x='-17' y='-17' width='34' height='34' rx='7' fill='#2b6c8f' stroke='#fff' stroke-width='2'/><circle cx='-6' cy='-4' r='3' fill='#fff'/><circle cx='6' cy='-4' r='3' fill='#fff'/><polygon points='0,-29 -8,-19 8,-19' fill='#2b6c8f'/></g></svg>"
+   },
+   "sources": "Programme de sciences et technologie du cycle 3 (2026), « Programmation d'objets techniques — Algorithmes et programmation » ; progression de l'enseignant : année B, période 4 ; Fondation La main à la pâte, « 1, 2, 3… codez ! » ; Eduscol."
+  },
+  {
+   "id": "sequences",
+   "salle": 2,
+   "icone": "2",
+   "titre": "Exécuter une séquence sur un quadrillage",
+   "duree": "4 min",
+   "niveau": "CM1-CM2",
+   "objectifs": [
+    "Repérer une case par une lettre et un nombre",
+    "Connaître la case de départ et la direction du robot",
+    "Exécuter un programme à la main et prévoir l'arrivée du robot",
+    "CM2 : comparer plusieurs programmes qui mènent au même endroit"
+   ],
+   "contenu": {
+    "cm1": "<h4>Se repérer</h4><p>Sur un quadrillage, une case se nomme avec une <b>lettre</b> (la colonne) et un <b>nombre</b> (la ligne) : par exemple <b>C4</b>.</p><h4>Exécuter à la main</h4><p>Pour savoir où va le robot, il faut connaître sa <b>case de départ</b> et la <b>direction</b> dans laquelle il regarde. Puis on suit les instructions <b>une par une</b> avec le doigt. L'<b>ordre</b> des instructions compte : tourner puis avancer ne mène pas au même endroit qu'avancer puis tourner.</p><h4>Attention aux obstacles</h4><p>Si le robot avance contre une caisse ou un mur, il est bloqué. Le programme doit les contourner.</p>",
+    "cm2": "<h4>Se repérer</h4><p>Sur un quadrillage, on repère une case par une lettre, celle de la colonne, et un nombre, celui de la ligne, par exemple C4. Pour prévoir le trajet, il faut connaître la case de départ du robot et la direction dans laquelle il regarde.</p><h4>Exécuter à la main</h4><p>On exécute le programme à la main : on suit les instructions une par une, avec le doigt ou un pion, en notant chaque case. Une séquence est une suite d'instructions exécutées l'une après l'autre, sans répétition ni condition. L'ordre des instructions compte : « avancer puis tourner » ne mène pas au même endroit que « tourner puis avancer ». Après un quart de tour à droite, un robot qui regardait vers le haut regarde vers la droite.</p><h4>Choisir un trajet</h4><p>Si le programme fait avancer le robot contre un obstacle ou un mur, le robot est bloqué : le programme doit l'éviter. Plusieurs programmes différents peuvent mener à la même case ; le plus court utilise le moins d'instructions.</p>"
+   },
+   "lexique": [
+    {
+     "mot": "quadrillage",
+     "def": "réseau de lignes qui forme des cases"
+    },
+    {
+     "mot": "case",
+     "def": "un carré du quadrillage, repéré par une lettre et un nombre"
+    },
+    {
+     "mot": "séquence",
+     "def": "suite d'instructions exécutées l'une après l'autre"
+    },
+    {
+     "mot": "direction",
+     "def": "côté vers lequel le robot regarde"
+    },
+    {
+     "mot": "trajet",
+     "def": "chemin suivi par le robot"
+    },
+    {
+     "mot": "obstacle",
+     "def": "ce qui empêche le robot d'avancer"
+    }
+   ],
+   "schema": {
+    "titre": "Programme « avancer ×2, tourner à droite, avancer ×3 » au départ de A5",
+    "svg": "<svg viewBox='0 0 408 350' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Exécuter un programme à la main\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='408' height='350' rx='12' fill='#eef2f4'/><text x='204.0' y='22' text-anchor='middle' font-size='14' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Exécuter un programme à la main</text><text x='76.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>A</text><text x='132.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>B</text><text x='188.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>C</text><text x='244.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>D</text><text x='300.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>E</text><text x='356.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>F</text><text x='34' y='81.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><text x='34' y='137.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><text x='34' y='193.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><text x='34' y='249.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><text x='34' y='305.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><rect x='48' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><polygon points='244.0,173.0 249.0,183.0 259.0,184.0 251.0,192.0 253.0,203.0 244.0,197.0 235.0,203.0 237.0,192.0 229.0,184.0 239.0,183.0' fill='#f2c230' stroke='#8a6a10'/><polyline points='76,300 76,244 76,188 132,188 188,188 244,188' fill='none' stroke='#e07a2e' stroke-width='4' stroke-dasharray='8 5'/><g transform='translate(76.0,300.0) rotate(0)'><rect x='-17' y='-17' width='34' height='34' rx='7' fill='#2b6c8f' stroke='#fff' stroke-width='2'/><circle cx='-6' cy='-4' r='3' fill='#fff'/><circle cx='6' cy='-4' r='3' fill='#fff'/><polygon points='0,-29 -8,-19 8,-19' fill='#2b6c8f'/></g></svg>"
+   },
+   "sources": "Programme de sciences et technologie du cycle 3 (2026), « Programmation d'objets techniques — Algorithmes et programmation » ; progression de l'enseignant : année B, période 4 ; Fondation La main à la pâte, « 1, 2, 3… codez ! » ; programme de mathématiques du cycle 3 (repérage sur quadrillage)."
+  },
+  {
+   "id": "boucles",
+   "salle": 3,
+   "icone": "3",
+   "titre": "Les boucles : répéter pour raccourcir",
+   "duree": "4 min",
+   "niveau": "CM1-CM2",
+   "objectifs": [
+    "Repérer un motif qui se répète dans un programme",
+    "Utiliser la boucle « répéter … fois »",
+    "Savoir qu'une boucle rend un programme plus court",
+    "CM2 : distinguer ce qui est dans la boucle et ce qui est après"
+   ],
+   "contenu": {
+    "cm1": "<h4>Repérer ce qui se répète</h4><p>Dans « avancer, avancer, avancer, avancer », la même instruction revient <b>4 fois</b>.</p><h4>La boucle</h4><p>On peut l'écrire plus court avec une <b>boucle</b> : « <b>répéter 4 fois</b> [avancer] ». Les instructions placées dans la boucle sont exécutées 4 fois. Le programme est plus <b>court</b> et plus facile à lire.</p><h4>Le carré</h4><p>Pour faire le tour d'un carré, le robot répète 4 fois : avancer, puis tourner à droite.</p>",
+    "cm2": "<h4>Repérer ce qui se répète</h4><p>Quand une même instruction, ou un même groupe d'instructions, revient plusieurs fois de suite, on peut utiliser une boucle. Pour trouver le nombre de répétitions, on compte combien de fois le même motif revient.</p><h4>La boucle « répéter »</h4><p>La boucle « répéter 4 fois » fait exécuter 4 fois de suite les instructions placées à l'intérieur. Seules les instructions placées à l'intérieur de la boucle sont répétées ; celles qui sont après la boucle sont exécutées une seule fois. Avec une boucle, le programme est plus court, plus facile à lire et à corriger.</p><h4>Des boucles partout</h4><p>Pour faire le tour d'un carré, le robot répète 4 fois : avancer, puis tourner à droite. Certains objets répètent le même cycle sans s'arrêter, comme un feu tricolore qui passe toujours du vert à l'orange puis au rouge.</p>"
+   },
+   "lexique": [
+    {
+     "mot": "boucle",
+     "def": "partie d'un programme qui est répétée"
+    },
+    {
+     "mot": "répéter",
+     "def": "refaire plusieurs fois la même chose"
+    },
+    {
+     "mot": "motif",
+     "def": "groupe d'instructions qui revient à l'identique"
+    },
+    {
+     "mot": "répétition",
+     "def": "chaque fois que la boucle est exécutée"
+    },
+    {
+     "mot": "cycle",
+     "def": "suite d'étapes qui recommence toujours dans le même ordre"
+    },
+    {
+     "mot": "lutin",
+     "def": "personnage que l'on programme dans un logiciel comme Scratch"
+    }
+   ],
+   "schema": {
+    "titre": "Programme « répéter 4 fois [avancer, avancer, tourner à droite] »",
+    "svg": "<svg viewBox='0 0 408 350' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Une boucle qui fait un carré\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='408' height='350' rx='12' fill='#eef2f4'/><text x='204.0' y='22' text-anchor='middle' font-size='14' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Une boucle qui fait un carré</text><text x='76.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>A</text><text x='132.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>B</text><text x='188.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>C</text><text x='244.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>D</text><text x='300.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>E</text><text x='356.0' y='40' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>F</text><text x='34' y='81.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><text x='34' y='137.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><text x='34' y='193.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><text x='34' y='249.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><text x='34' y='305.0' text-anchor='middle' font-size='13' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><rect x='48' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='48' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='104' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='160' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='216' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='272' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='48' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='104' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='160' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='216' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><rect x='328' y='272' width='56' height='56' fill='#fff' stroke='#9aa7b0'/><polyline points='132,244 132,188 132,132 188,132 244,132 244,188 244,244 188,244 132,244' fill='none' stroke='#e07a2e' stroke-width='4' stroke-dasharray='8 5'/><g transform='translate(132.0,244.0) rotate(0)'><rect x='-17' y='-17' width='34' height='34' rx='7' fill='#2b6c8f' stroke='#fff' stroke-width='2'/><circle cx='-6' cy='-4' r='3' fill='#fff'/><circle cx='6' cy='-4' r='3' fill='#fff'/><polygon points='0,-29 -8,-19 8,-19' fill='#2b6c8f'/></g></svg>"
+   },
+   "sources": "Programme de sciences et technologie du cycle 3 (2026), « Programmation d'objets techniques — Algorithmes et programmation » ; progression de l'enseignant : année B, période 4 ; Fondation La main à la pâte, « 1, 2, 3… codez ! » ; Class'Code (Inria)."
+  },
+  {
+   "id": "conditions",
+   "salle": 4,
+   "icone": "4",
+   "titre": "Conditions et capteurs",
+   "duree": "4 min",
+   "niveau": "CM1-CM2",
+   "objectifs": [
+    "Savoir à quoi sert un capteur",
+    "Lire et écrire une condition « si … alors … sinon … »",
+    "Reconnaître des objets de la vie courante qui réagissent grâce à un capteur",
+    "CM2 : savoir que c'est le programme qui décide de l'action"
+   ],
+   "contenu": {
+    "cm1": "<h4>Les capteurs</h4><p>Un <b>capteur</b> donne une information à l'objet : il fait sombre, un obstacle est proche, quelqu'un approche…</p><h4>La condition</h4><p>Une <b>condition</b> s'écrit « <b>si</b> … <b>alors</b> … ». Par exemple : « si un obstacle est devant moi, alors je tourne à droite, <b>sinon</b> j'avance ». L'action est faite seulement si la condition est vraie.</p><h4>Autour de nous</h4><p>L'<b>aspirateur robot</b> change de direction quand il rencontre un mur ; l'<b>éclairage de rue</b> s'allume quand il fait sombre ; la <b>porte automatique</b> s'ouvre quand quelqu'un approche.</p>",
+    "cm2": "<h4>Des capteurs pour s'informer</h4><p>Un capteur permet à un objet technique de recevoir une information sur ce qui l'entoure : lumière, distance, contact, température ou mouvement.</p><h4>La condition</h4><p>Une condition s'écrit « si … alors … » : l'action n'est faite que si la condition est vraie. Avec « si … alors … sinon … », l'objet choisit entre deux actions selon l'information donnée par le capteur. Le capteur donne l'information, mais c'est le programme qui décide de l'action.</p><h4>Dans la vie de tous les jours</h4><p>Un aspirateur robot détecte les obstacles grâce à ses capteurs : s'il rencontre un mur, il change de direction. Un éclairage de rue peut avoir un capteur de lumière : s'il fait sombre, alors la lampe s'allume. Une porte automatique a un détecteur de présence : si quelqu'un approche, alors elle s'ouvre. Un portail automatique a souvent une cellule : si quelque chose coupe son faisceau pendant la fermeture, alors le portail s'arrête.</p>"
+   },
+   "lexique": [
+    {
+     "mot": "capteur",
+     "def": "organe qui donne une information sur ce qui entoure l'objet"
+    },
+    {
+     "mot": "condition",
+     "def": "test qui peut être vrai ou faux"
+    },
+    {
+     "mot": "si … alors",
+     "def": "l'action n'est faite que si la condition est vraie"
+    },
+    {
+     "mot": "sinon",
+     "def": "l'autre action, quand la condition est fausse"
+    },
+    {
+     "mot": "automatique",
+     "def": "qui fonctionne tout seul, sans qu'on le commande à chaque fois"
+    },
+    {
+     "mot": "détecter",
+     "def": "remarquer la présence de quelque chose"
+    }
+   ],
+   "schema": {
+    "titre": "Des objets qui réagissent grâce à un capteur",
+    "svg": "<svg viewBox='0 0 640 250' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Des objets qui réagissent grâce à un capteur\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='250' rx='12' fill='#eef2f4'/><text x='320.0' y='24' text-anchor='middle' font-size='14' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Des objets qui réagissent grâce à un capteur</text><rect x='10' y='205' width='620' height='35' fill='#d5dbe0'/><ellipse cx='70' cy='192' rx='42' ry='13' fill='#5a6670'/><ellipse cx='70' cy='185' rx='42' ry='13' fill='#8a98a3'/><circle cx='70' cy='182' r='6' fill='#e07a2e'/><rect x='150' y='120' width='8' height='85' fill='#555'/><rect x='250' y='120' width='8' height='85' fill='#555'/><line x1='165' y1='135' x2='165' y2='200' stroke='#555' stroke-width='3'/><line x1='177' y1='135' x2='177' y2='200' stroke='#555' stroke-width='3'/><line x1='189' y1='135' x2='189' y2='200' stroke='#555' stroke-width='3'/><line x1='201' y1='135' x2='201' y2='200' stroke='#555' stroke-width='3'/><line x1='213' y1='135' x2='213' y2='200' stroke='#555' stroke-width='3'/><line x1='225' y1='135' x2='225' y2='200' stroke='#555' stroke-width='3'/><line x1='237' y1='135' x2='237' y2='200' stroke='#555' stroke-width='3'/><line x1='249' y1='135' x2='249' y2='200' stroke='#555' stroke-width='3'/><line x1='158' y1='135' x2='250' y2='135' stroke='#555' stroke-width='4'/><circle cx='154' cy='112' r='5' fill='#e33'/><rect x='338' y='70' width='6' height='135' fill='#4a5560'/><path d='M341 72 q30 -12 45 8' fill='none' stroke='#4a5560' stroke-width='5'/><polygon points='378,78 396,78 392,92 382,92' fill='#f2c230'/><circle cx='341' cy='100' r='5' fill='#3f7d4e'/><rect x='430' y='95' width='90' height='110' fill='#c9d6df' stroke='#555'/><line x1='475' y1='95' x2='475' y2='205' stroke='#555' stroke-width='3'/><rect x='455' y='82' width='40' height='10' fill='#555'/><circle cx='475' cy='87' r='3' fill='#e33'/><rect x='575' y='80' width='26' height='62' rx='5' fill='#333'/><circle cx='588' cy='92' r='7' fill='#c33'/><circle cx='588' cy='111' r='7' fill='#a80'/><circle cx='588' cy='130' r='7' fill='#3a3'/><rect x='585' y='142' width='6' height='63' fill='#555'/><rect x='592' y='160' width='12' height='16' rx='3' fill='#f2c230'/><circle cx='70' cy='150' r='12' fill='#e07a2e' stroke='#fff' stroke-width='2'/><text x='70' y='155' text-anchor='middle' font-size='13' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><text x='70' y='228' text-anchor='middle' font-size='10' font-weight='700' stroke='#fff' stroke-width='3' paint-order='stroke' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>aspirateur robot</text><circle cx='205' cy='100' r='12' fill='#e07a2e' stroke='#fff' stroke-width='2'/><text x='205' y='105' text-anchor='middle' font-size='13' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><text x='205' y='228' text-anchor='middle' font-size='10' font-weight='700' stroke='#fff' stroke-width='3' paint-order='stroke' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>portail automatique</text><circle cx='360' cy='55' r='12' fill='#e07a2e' stroke='#fff' stroke-width='2'/><text x='360' y='60' text-anchor='middle' font-size='13' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><text x='360' y='228' text-anchor='middle' font-size='10' font-weight='700' stroke='#fff' stroke-width='3' paint-order='stroke' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>éclairage de rue</text><circle cx='475' cy='65' r='12' fill='#e07a2e' stroke='#fff' stroke-width='2'/><text x='475' y='70' text-anchor='middle' font-size='13' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><text x='475' y='228' text-anchor='middle' font-size='10' font-weight='700' stroke='#fff' stroke-width='3' paint-order='stroke' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>porte automatique</text><circle cx='600' cy='60' r='12' fill='#e07a2e' stroke='#fff' stroke-width='2'/><text x='600' y='65' text-anchor='middle' font-size='13' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><text x='600' y='228' text-anchor='middle' font-size='10' font-weight='700' stroke='#fff' stroke-width='3' paint-order='stroke' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>feu à bouton-poussoir</text></svg>"
+   },
+   "sources": "Programme de sciences et technologie du cycle 3 (2026), « Programmation d'objets techniques — Algorithmes et programmation » ; progression de l'enseignant : année B, période 4 ; Eduscol ; Fondation La main à la pâte, « 1, 2, 3… codez ! »."
+  },
+  {
+   "id": "deboguer",
+   "salle": 5,
+   "icone": "5",
+   "titre": "Tester et déboguer un programme",
+   "duree": "4 min",
+   "niveau": "CM1-CM2",
+   "objectifs": [
+    "Savoir ce qu'est un bug",
+    "Tester un programme et observer le comportement de l'objet",
+    "Trouver et corriger une erreur",
+    "CM2 : améliorer un programme par essai et erreur et le valider"
+   ],
+   "contenu": {
+    "cm1": "<h4>Le bug</h4><p>Un <b>bug</b> est une erreur dans un programme : le robot ne fait pas ce que l'on voulait.</p><h4>Trouver l'erreur</h4><p>On <b>teste</b> le programme et on <b>observe</b> le robot. Puis on suit les instructions une par une pour trouver la première qui est fausse : une instruction oubliée, une en trop, une mauvaise direction ou un mauvais nombre de répétitions.</p><h4>Corriger</h4><p>On <b>corrige</b>, puis on teste à nouveau. Corriger un programme, c'est le <b>déboguer</b>.</p>",
+    "cm2": "<h4>Le bug</h4><p>Un bug est une erreur dans un programme : l'objet ne fait pas ce que l'on voulait. Pour vérifier un programme, on le teste et on observe le comportement de l'objet.</p><h4>Trouver et corriger</h4><p>Pour trouver l'erreur, on exécute le programme instruction par instruction et on repère la première qui ne donne pas le bon résultat. Les erreurs les plus fréquentes sont une instruction oubliée, une instruction en trop, une mauvaise direction ou un mauvais nombre de répétitions. Corriger les erreurs d'un programme s'appelle déboguer.</p><h4>Essai et erreur</h4><p>On améliore un programme par essai et erreur : tester, observer, trouver l'erreur, corriger, puis tester à nouveau. Un programme est validé quand l'objet fait exactement ce que l'on attendait, à chaque essai. Il peut exister plusieurs programmes justes ; on peut choisir le plus court.</p>"
+   },
+   "lexique": [
+    {
+     "mot": "bug",
+     "def": "erreur dans un programme"
+    },
+    {
+     "mot": "tester",
+     "def": "essayer le programme pour voir ce qu'il fait"
+    },
+    {
+     "mot": "observer",
+     "def": "regarder attentivement ce que fait l'objet"
+    },
+    {
+     "mot": "déboguer",
+     "def": "trouver et corriger les erreurs d'un programme"
+    },
+    {
+     "mot": "essai et erreur",
+     "def": "démarche où l'on essaie, observe et corrige plusieurs fois"
+    },
+    {
+     "mot": "valider",
+     "def": "constater que le programme fait bien ce qui était prévu"
+    }
+   ],
+   "schema": {
+    "titre": "La démarche par essai et erreur",
+    "svg": "<svg viewBox='0 0 640 200' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Déboguer : la démarche par essai et erreur\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='200' rx='12' fill='#eef2f4'/><text x='320.0' y='24' text-anchor='middle' font-size='14' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Déboguer : la démarche par essai et erreur</text><rect x='15' y='70' width='110' height='50' rx='10' fill='#fff' stroke='#2b6c8f' stroke-width='2'/><text x='70' y='100' text-anchor='middle' font-size='11' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>écrire le programme</text><line x1='126' y1='95' x2='138' y2='95' stroke='#22303a' stroke-width='2'/><polygon points='140,95 133,90 133,100' fill='#22303a'/><rect x='140' y='70' width='110' height='50' rx='10' fill='#fff' stroke='#2b6c8f' stroke-width='2'/><text x='195' y='100' text-anchor='middle' font-size='11' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>le tester</text><line x1='251' y1='95' x2='263' y2='95' stroke='#22303a' stroke-width='2'/><polygon points='265,95 258,90 258,100' fill='#22303a'/><rect x='265' y='70' width='110' height='50' rx='10' fill='#fff' stroke='#2b6c8f' stroke-width='2'/><text x='320' y='100' text-anchor='middle' font-size='11' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>observer le robot</text><line x1='376' y1='95' x2='388' y2='95' stroke='#22303a' stroke-width='2'/><polygon points='390,95 383,90 383,100' fill='#22303a'/><rect x='390' y='70' width='110' height='50' rx='10' fill='#fff' stroke='#2b6c8f' stroke-width='2'/><text x='445' y='100' text-anchor='middle' font-size='11' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>trouver l'erreur</text><line x1='501' y1='95' x2='513' y2='95' stroke='#22303a' stroke-width='2'/><polygon points='515,95 508,90 508,100' fill='#22303a'/><rect x='515' y='70' width='110' height='50' rx='10' fill='#fff' stroke='#2b6c8f' stroke-width='2'/><text x='570' y='100' text-anchor='middle' font-size='11' font-weight='700' fill='#22303a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>corriger</text><path d='M570 122 C 560 175, 200 175, 195 124' fill='none' stroke='#e07a2e' stroke-width='3' stroke-dasharray='7 4'/><polygon points='195,121 189,132 201,132' fill='#e07a2e'/><text x='380' y='178' text-anchor='middle' font-size='11' font-weight='700' fill='#e07a2e' font-family='Atkinson Hyperlegible,Arial,sans-serif'>on recommence jusqu'à ce que le robot réussisse</text></svg>"
+   },
+   "document": {
+    "type": "texte",
+    "titre": "Les erreurs les plus fréquentes",
+    "contenu": "Une instruction oubliée ; une instruction en trop ; une mauvaise direction (tourner à gauche au lieu de tourner à droite) ; un mauvais nombre de répétitions dans une boucle ; une condition mal écrite.",
+    "source": "Fondation La main à la pâte, « 1, 2, 3… codez ! »."
+   },
+   "sources": "Programme de sciences et technologie du cycle 3 (2026), « Programmation d'objets techniques — Algorithmes et programmation » ; progression de l'enseignant : année B, période 4 ; Fondation La main à la pâte, « 1, 2, 3… codez ! » ; Eduscol."
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "decors": {
+  "tableau": {
+   "titre": "L'atelier de robotique, devant le grand tableau des consignes",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le tableau des consignes",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un grand tableau blanc où les étiquettes d'instructions ont glissé."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Le message du jour",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Une feuille punaisée près du tableau, avec une demande écrite à la main."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Le cahier de l'apprenti",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un cahier ouvert sur l'établi, couvert d'idées sur les robots."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "La boîte à quiz",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Une petite boîte de cartes-questions posée sur le bureau de Maëlle."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "entrepot": {
+   "titre": "L'entrepôt de l'atelier, au sol peint en quadrillage",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "La tablette de maintenance",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une tablette sur un pupitre, qui affiche les programmes testés par Karim."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "La pièce de rechange",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Une pièce brillante coincée entre deux piles de caisses."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Le programme effacé",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une fiche de programme dont plusieurs mots ont été effacés par l'eau."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le chariot cadenassé",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Un chariot de livraison fermé par un cadenas à lettres et à chiffres."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "club": {
+   "titre": "Le coin du club de code, au fond de l'atelier",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "L'écran du jeu",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un écran où le lutin du jeu de Lou attend sur un quadrillage."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Le carnet de Lou",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Un carnet à spirale où Lou note ses astuces de programmeuse."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Les cartes-instructions",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Des cartes en carton étalées sur la table, en paires à reconstituer."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le tapis quadrillé",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Un tapis au sol où le lutin du jeu doit faire le tour d'un carré."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "hall": {
+   "titre": "Le hall d'entrée de l'atelier, plein d'objets automatiques",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "L'établi des capteurs",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un établi d'électronique où des capteurs sont alignés à côté d'objets automatiques."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Le capteur de Boulon",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Le petit capteur de distance fixé à l'avant de Boulon."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "La vitrine du hall",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une vitrine où Samuel expose des objets de tous les jours."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le portail automatique",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Le portail de l'atelier, avec sa cellule et son petit faisceau invisible."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "porte": {
+   "titre": "Le labyrinthe de caisses devant la grande porte de l'atelier",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le journal de bord de Boulon",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "L'écran du dos de Boulon, qui affiche son dernier programme."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Le carnet de débogage",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Un petit carnet aimanté sur le flanc de Boulon."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Le labyrinthe de caisses",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Des caisses qui forment un petit labyrinthe devant la grande porte."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le clavier de la porte",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Un clavier fixé au mur, à côté de la grande porte métallique."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  }
+ }
+}

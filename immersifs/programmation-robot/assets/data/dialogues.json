@@ -1,0 +1,178 @@
+{
+ "_commentaire": "Brouillon généré par le migrateur : reformuler dans le ton de chaque personnage.",
+ "accueil": {
+  "personnage": "maelle",
+  "texte": "Bonjour, je suis Maëlle, roboticienne. Cette nuit, une coupure de courant a mélangé la mémoire de Boulon, notre robot d'atelier. Il ne sait plus sortir pour aller livrer ses pièces : la porte ne s'ouvre qu'avec son programme de sortie. J'ai besoin de jeunes programmeurs. Dans chaque salle, vous apprendrez une action du programmeur et vous gagnerez un mot. Avec les cinq mots, Boulon retrouvera son programme."
+ },
+ "coffre": {
+  "personnage": "maelle",
+  "texte": "Le coffre ne s'ouvre qu'avec les mots de chaque salle, dans l'ordre. Vous les avez notés, j'espère."
+ },
+ "cinematiques": {
+  "transition-e1": {
+   "titre": "Salle 1 — Le tableau des consignes",
+   "plans": [
+    {
+     "decor": "tableau",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "maelle",
+     "texte": "Bienvenue dans l'atelier. Boulon n'invente rien : il exécute des instructions, une par une, dans l'ordre. Avant de le programmer, il faut savoir lire ses programmes et les traduire avec nos mots. Commençons par le tableau.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e1": {
+   "titre": "Fin de la salle 1",
+   "plans": [
+    {
+     "decor": "tableau",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "maelle",
+     "texte": "Bravo. Le premier mot est AVANCER : c'est la première instruction de Boulon. Karim vous attend dans l'entrepôt pour le faire rouler sur le quadrillage.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e2": {
+   "titre": "Salle 2 — L'entrepôt quadrillé",
+   "plans": [
+    {
+     "decor": "entrepot",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "karim",
+     "texte": "Salut, je suis Karim, technicien de maintenance. Ici, chaque case a un nom : une lettre et un nombre. Avant de lancer Boulon, je vérifie toujours à la main où il va arriver. Sinon, crac, il fonce dans une caisse !",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e2": {
+   "titre": "Fin de la salle 2",
+   "plans": [
+    {
+     "decor": "entrepot",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "karim",
+     "texte": "Parfait. Le deuxième mot est TOURNER : avec avancer et tourner, Boulon peut aller partout. Mais ses programmes sont longs ! Lou va vous montrer une astuce.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e3": {
+   "titre": "Salle 3 — Le coin des jeux",
+   "plans": [
+    {
+     "decor": "club",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "lou",
+     "texte": "Coucou, moi c'est Lou ! Au club de code, je fabrique un jeu. Au début, j'écrivais « avancer, avancer, avancer… » : c'était interminable. Puis j'ai découvert la boucle. Je vous montre ?",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e3": {
+   "titre": "Fin de la salle 3",
+   "plans": [
+    {
+     "decor": "club",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "lou",
+     "texte": "Génial ! Le troisième mot est RÉPÉTER . Une boucle, et le programme devient tout court. Mais dehors, Boulon devra réagir tout seul aux obstacles : Samuel s'occupe de ses capteurs.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e4": {
+   "titre": "Salle 4 — Le hall des capteurs",
+   "plans": [
+    {
+     "decor": "hall",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "samuel",
+     "texte": "Bonjour, je suis Samuel, ingénieur en automatismes. Regardez cette porte : elle s'ouvre toute seule. Ce n'est pas magique : un capteur l'informe, et un programme décide. Si quelqu'un approche, alors elle s'ouvre. Apprenons à écrire ces conditions.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e4": {
+   "titre": "Fin de la salle 4",
+   "plans": [
+    {
+     "decor": "hall",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "samuel",
+     "texte": "Très bien. Le quatrième mot est DÉTECTER . Boulon sait maintenant réagir aux obstacles. Il ne reste qu'une chose : réparer son programme de sortie. Il vous attend devant la porte.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e5": {
+   "titre": "Salle 5 — La porte de l'atelier",
+   "plans": [
+    {
+     "decor": "porte",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "boulon",
+     "texte": "Bip. Bonjour. Je suis Boulon. J'ai essayé de sortir, mais mon programme contient des erreurs. Je ne peux pas les voir tout seul. Vous, vous pouvez : testez, observez, corrigez. Bip.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e5": {
+   "titre": "Fin de la salle 5",
+   "plans": [
+    {
+     "decor": "porte",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "boulon",
+     "texte": "Bip bip ! Le dernier mot est CORRIGER . Mon programme de sortie est réparé : la porte s'ouvre. Merci, programmeurs. Je pars livrer mes pièces, et je n'oublierai pas mes cinq mots.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "fin": {
+   "titre": "Fin de « Le Robot de l'atelier »",
+   "plans": [
+    {
+     "decor": "porte",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "boulon",
+     "texte": "Le coffre est ouvert : toutes les pages sont rassemblées. Bravo, équipe !",
+     "mouvement": "zoom"
+    }
+   ]
+  }
+ },
+ "fin_escale": {
+  "1": {
+   "personnage": "maelle",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "2": {
+   "personnage": "karim",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "3": {
+   "personnage": "lou",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "4": {
+   "personnage": "samuel",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "5": {
+   "personnage": "boulon",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  }
+ }
+}
