@@ -1,22 +1,18 @@
 {
-  "date": "2026-12-14",
-  "debut": "2026-12-14T23:00:02",
+  "date": "2026-12-15",
+  "debut": "2026-12-15T23:00:02",
   "jeux": {
     "melanges": {
       "images": [],
-      "videos": [
-        "video-transition-e4"
-      ],
+      "videos": [],
       "voix": "ok",
       "erreurs": [
-        "video-transition-e5 : 23:44:06 agnes : HTTP 503, nouvel essai dans 60 s\n✖ HTTP 503 : {\"code\":\"video_queue_full\",\"message\":\"video queue is full, please retry later (request id: 20261214224508116802204BUrwOYaY)\",\"data\":null}"
+        "video-transition-e5 : délai dépassé"
       ]
     },
     "chateau-fort": {
       "images": [],
-      "videos": [
-        "video-transition-e1"
-      ],
+      "videos": [],
       "voix": "ok",
       "erreurs": [
         "video-transition-e2 : délai dépassé"
@@ -75,10 +71,16 @@
       "videos": [],
       "voix": "ok",
       "erreurs": []
+    },
+    "age-industriel": {
+      "images": [],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": []
     }
   },
   "images": 0,
-  "videos": 2,
+  "videos": 0,
   "refus": 2,
   "arret": "arrêt de la partie Agnes après 2 refus (clé, quota ou panne : voir les erreurs)",
   "reste": {
@@ -136,8 +138,13 @@
       "images": 10,
       "videos": 5,
       "voix": false
+    },
+    "age-industriel": {
+      "images": 10,
+      "videos": 5,
+      "voix": false
     }
   },
-  "fin": "2026-12-15T00:44:19",
-  "duree_min": 104.3
+  "fin": "2026-12-16T00:02:31",
+  "duree_min": 62.5
 }
