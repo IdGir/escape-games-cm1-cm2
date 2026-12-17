@@ -2,17 +2,17 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-13T11:53",
+"genere": "2026-12-17T21:20",
 "totaux": {
-"jeux": 25,
+"jeux": 27,
 "finis": 11,
 "sensibles": 4,
-"images": 23,
-"videos": 47,
+"images": 43,
+"videos": 55,
 "sans_voix": 0,
-"a_verifier": 0,
+"a_verifier": 7,
 "sans_credit": 27,
-"en_cours": 14
+"en_cours": 16
 },
 "jeux": [
 {
@@ -56,9 +56,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 5,
+"videos": 4,
 "exemples": [
-"assets/videos/transition-e1.mp4",
 "assets/videos/transition-e2.mp4",
 "assets/videos/transition-e3.mp4",
 "assets/videos/transition-e4.mp4",
@@ -76,7 +75,7 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"5 vidéos"
+"4 vidéos"
 ]
 },
 {
@@ -148,9 +147,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 2,
+"videos": 1,
 "exemples": [
-"assets/videos/transition-e4.mp4",
 "assets/videos/transition-e5.mp4"
 ]
 },
@@ -165,7 +163,7 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"2 vidéos"
+"1 vidéo"
 ]
 },
 {
@@ -536,6 +534,52 @@ var PRODUCTION = {
 ]
 },
 {
+"id": "programmation-robot",
+"num": "18",
+"titre": "Le Robot de l'atelier",
+"icone": "🤖",
+"matiere": "Sciences",
+"annee": "B",
+"dossier": "programmation-robot",
+"immersif": "immersifs/programmation-robot",
+"grades": 5,
+"medias": {
+"attendus": 15,
+"images": 10,
+"videos": 5,
+"exemples": [
+"assets/images/decors/tableau.webp",
+"assets/videos/transition-e1.mp4",
+"assets/images/decors/entrepot.webp",
+"assets/videos/transition-e2.mp4",
+"assets/images/decors/club.webp"
+]
+},
+"voix": 48,
+"lecons": "immersifs/programmation-robot/lecons-imprimables.html",
+"evaluations": "",
+"affiche": "",
+"bande_annonce": "",
+"a_verifier": 7,
+"points": [
+"Programme",
+"Répartition CM1 / CM2",
+"Capteurs",
+"Mathématiques"
+],
+"sans_credit": 0,
+"sensible": "",
+"etat": "en-cours",
+"manque": [
+"10 images",
+"5 vidéos",
+"évaluations",
+"affiche",
+"bande-annonce",
+"carte de l'accueil « médias en attente »"
+]
+},
+{
 "id": "grande-guerre",
 "num": "19",
 "titre": "Les Lettres du poilu",
@@ -610,6 +654,47 @@ var PRODUCTION = {
 "manque": [
 "1 image",
 "5 vidéos",
+"affiche",
+"bande-annonce",
+"carte de l'accueil « médias en attente »"
+]
+},
+{
+"id": "age-industriel",
+"num": "21",
+"titre": "L'Exposition universelle",
+"icone": "🏭",
+"matiere": "Histoire",
+"annee": "B",
+"dossier": "age-industriel",
+"immersif": "immersifs/age-industriel",
+"grades": 5,
+"medias": {
+"attendus": 15,
+"images": 10,
+"videos": 5,
+"exemples": [
+"assets/images/decors/forge.webp",
+"assets/videos/transition-e1.mp4",
+"assets/images/decors/mine.webp",
+"assets/videos/transition-e2.mp4",
+"assets/images/decors/filature.webp"
+]
+},
+"voix": 48,
+"lecons": "immersifs/age-industriel/lecons-imprimables.html",
+"evaluations": "",
+"affiche": "",
+"bande_annonce": "",
+"a_verifier": 0,
+"points": [],
+"sans_credit": 0,
+"sensible": "",
+"etat": "en-cours",
+"manque": [
+"10 images",
+"5 vidéos",
+"évaluations",
 "affiche",
 "bande-annonce",
 "carte de l'accueil « médias en attente »"
@@ -836,6 +921,18 @@ var PRODUCTION = {
 "titre": "Radio Londres",
 "point": "RELECTURE OBLIGATOIRE avant la classe (Seconde Guerre mondiale, persécutions)",
 "priorite": 1
+},
+{
+"jeu": "programmation-robot",
+"titre": "Le Robot de l'atelier",
+"point": "Programme",
+"priorite": 2
+},
+{
+"jeu": "programmation-robot",
+"titre": "Le Robot de l'atelier",
+"point": "Répartition CM1 / CM2",
+"priorite": 2
 }
 ]
 };

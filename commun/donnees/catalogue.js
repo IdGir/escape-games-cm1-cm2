@@ -508,13 +508,16 @@ var CATALOGUE = {
     "P5"
    ],
    "competences": "Énergies et machines ; la ville industrielle, révolution industrielle et progrès technique.",
-   "dossier": null,
+   "dossier": "age-industriel",
+   "immersif": "immersifs/age-industriel",
+   "classique": false,
    "icone": "🏭",
    "couleurs": [
-    "#6b4a2b",
-    "#c9a227"
+    "#7a3a2a",
+    "#c08a3e"
    ],
-   "resume": "",
+   "resume": "Paris, 1900 : pour remplir le pavillon du Travail de l'Exposition universelle, les apprentis reporters recueillent cinq témoignages de l'âge industriel, de la forge du Creusot à la mine de Montceau, de la filature au grand magasin, jusqu'à la tour Eiffel.",
+   "medias_en_attente": true,
    "prompt": "21-age-industriel.md",
    "programme": [
     "hg2026"

@@ -1,0 +1,364 @@
+{
+ "decors": {
+  "forge": {
+   "titre": "La grande halle des forges du Creusot, en Saône-et-Loire, en 1900",
+   "reference": null,
+   "ambiance": [
+    "atelier"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Les cartons de dessins",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Des cartons de dessins de machines posés en désordre sur le pupitre d'Émile."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Les plaques des machines",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Des plaques de laiton détachées, posées au pied des machines exposées."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "La petite machine à vapeur",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une petite machine à vapeur de démonstration en laiton, sur une table, avec sa notice tachée d'huile."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le grand marteau-pilon",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "L'énorme marteau-pilon à vapeur, au centre de la halle."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "mine": {
+   "titre": "Le carreau d'une mine de charbon à Montceau-les-Mines, en Saône-et-Loire, en 1900",
+   "reference": null,
+   "ambiance": [
+    "atelier"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le chevalement",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Le haut chevalement de fer, avec ses grandes roues, au-dessus du puits."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "La lampisterie",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Les rangées de lampes de mineurs suspendues dans la lampisterie."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Les berlines de charbon",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Des berlines de bois chargées de charbon, alignées sur les rails."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le tableau des équipes",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Un grand tableau noir près de l'entrée de l'écurie, où l'on affiche les équipes et les consignes."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "filature": {
+   "titre": "La salle des machines d'une filature de laine, en 1900",
+   "reference": null,
+   "ambiance": [
+    "atelier"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Les machines à filer",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Les longues rangées de machines à filer reliées par des courroies."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Les affiches des lois",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Des affiches de lois punaisées près de la porte de la filature."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "L'horloge et le règlement",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "La grande horloge murale et le règlement affiché à côté."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le bureau du contremaître",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Le bureau vitré du contremaître, où l'inspecteur a laissé une affiche."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "magasin": {
+   "titre": "Le grand hall d'un grand magasin parisien, en 1900",
+   "reference": null,
+   "ambiance": [
+    "atelier"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le comptoir des tissus",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un comptoir couvert de rouleaux de tissus et de petites étiquettes de prix."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Le plan encadré",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Un plan de ville encadré au mur, près du grand escalier."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "La pile de catalogues",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une pile de catalogues prêts à partir par la poste."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le grand escalier",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Le grand escalier d'honneur qui monte vers les balcons dorés."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "exposition": {
+   "titre": "Le pavillon du Travail de l'Exposition universelle, au pied de la tour Eiffel, en 1900",
+   "reference": null,
+   "ambiance": [
+    "atelier"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "La grande frise",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une longue frise vierge posée sur des tréteaux."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Les panneaux de l'Exposition",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Des panneaux imprimés posés contre une vitrine."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Les deux grands panneaux",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Deux grands panneaux vides de chaque côté des vitrines."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le coffret du pavillon",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Un coffret de fer à trois molettes, posé sur la table."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  }
+ }
+}

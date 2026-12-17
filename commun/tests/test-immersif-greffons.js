@@ -9,7 +9,7 @@ const fs = require("fs"), path = require("path");
 const { charger, compteur, dodo, attendreQue, clic, RACINE } = require("../../outils-tests/charge");
 const T = compteur("Outils communs dans les variantes immersives"); const ok = T.ok;
 const J = j => path.join(RACINE, "immersifs", j);
-const IMM = ["alimentation", "chateau-fort", "constitution", "electricite", "etats-matiere", "grandes-explorations", "lumiere", "melanges", "mouvement", "moyen-age-abbaye", "naissances-animaux", "objets-techniques", "renaissance", "station-meteo", "traite-colonies", "versailles", "vivant-ecosystemes", "grande-guerre", "seconde-guerre", "terre-active", "reproduction", "napoleon-republique", "programmation-robot"];
+const IMM = ["alimentation", "chateau-fort", "constitution", "electricite", "etats-matiere", "grandes-explorations", "lumiere", "melanges", "mouvement", "moyen-age-abbaye", "naissances-animaux", "objets-techniques", "renaissance", "station-meteo", "traite-colonies", "versailles", "vivant-ecosystemes", "grande-guerre", "seconde-guerre", "terre-active", "reproduction", "napoleon-republique", "programmation-robot", "age-industriel"];
 const avant = w => { w.VML_RAPIDE = true; };
 const SECTIONS = {};
 const donnees = j => JSON.parse(fs.readFileSync(path.join(J(j), "assets/data/enigmes.json"), "utf8"));
@@ -325,11 +325,13 @@ SECTIONS.defaut = async () => {
   console.log("\n== Immersif par défaut, classique en option ==");
   const C = new Function(fs.readFileSync(path.join(RACINE, "commun/donnees/catalogue.js"), "utf8") + "; return { CATALOGUE, CATALOGUE_JEU };")();
   const avecImm = C.CATALOGUE.jeux.filter(j => j.immersif);
-  ok(avecImm.length === IMM.length && IMM.every(j => avecImm.some(x => x.dossier === j && x.immersif === "immersifs/" + j)), `catalogue : champ « immersif » pour les ${IMM.length} jeux qui ont une variante`);
+  // mission-geo (structure en 16 séances) a sa variante immersive mais ne passe pas les sections « salles » ci-dessus
+  const AVEC_IMM = IMM.concat("mission-geo");
+  ok(avecImm.length === AVEC_IMM.length && AVEC_IMM.every(j => avecImm.some(x => x.dossier === j && x.immersif === "immersifs/" + j)), `catalogue : champ « immersif » pour les ${AVEC_IMM.length} jeux qui ont une variante`);
   ok(avecImm.every(j => fs.existsSync(path.join(RACINE, j.immersif, "index.html"))), "catalogue : chaque variante existe");
   ok(C.CATALOGUE_JEU.adresse(avecImm[0]) === avecImm[0].immersif && C.CATALOGUE_JEU.classique(avecImm[0]) === avecImm[0].dossier, "CATALOGUE_JEU.adresse = immersif, classique = dossier");
   const sans = C.CATALOGUE.jeux.filter(j => j.dossier && !j.immersif).map(j => j.dossier).sort().join();
-  ok(sans === "declaration,mission-geo,tour-du-monde", `sans variante immersive : ${sans} (restent à l'adresse classique)`);
+  ok(sans === "declaration,tour-du-monde", `sans variante immersive : ${sans} (restent à l'adresse classique)`);
   // accueil de la collection : « Jouer » mène à l'immersif, la version classique est proposée
   const A = await charger(RACINE, "", { page: "index.html", attente: 500 });
   const d = A.w.document;
@@ -339,7 +341,7 @@ SECTIONS.defaut = async () => {
     const carte = [...d.querySelectorAll("article")].find(a => a.querySelector(`a.jouer[href="immersifs/${j}/"]`));
     ok(!!carte && (SANS_CL.includes(j) ? !carte.querySelector("a.classique") : !!carte.querySelector(`a.classique[href="${j}/"]`)) && !!carte.querySelector(`a.prof[href="immersifs/${j}/prof.html"]`), `accueil : ${j} → immersif par défaut, ${SANS_CL.includes(j) ? "sans" : "avec"} lien « version classique », tableau de bord`);
   }
-  ok(!!d.querySelector('a.jouer[href="declaration/"]') && !!d.querySelector('a.jouer[href="mission-geo/"]'), "accueil : les jeux sans variante gardent leur adresse");
+  ok(!!d.querySelector('a.jouer[href="declaration/"]') && !!d.querySelector('a.jouer[href="immersifs/mission-geo/"]'), "accueil : les jeux sans variante gardent leur adresse");
   ok(/version immersive/.test(d.body.textContent), "accueil : la version immersive est annoncée");
   const frise = [...d.querySelectorAll("#frise a.frise-jeu")].map(a => a.getAttribute("href"));
   ok(IMM.every(j => frise.includes(`immersifs/${j}/`)) && frise.includes("declaration/"), "frise de l'année : variantes immersives par défaut");

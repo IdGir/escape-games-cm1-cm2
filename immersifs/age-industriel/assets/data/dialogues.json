@@ -1,0 +1,178 @@
+{
+ "_commentaire": "Brouillon généré par le migrateur : reformuler dans le ton de chaque personnage.",
+ "accueil": {
+  "personnage": "emile",
+  "texte": "Bonjour, je suis Augustin Delorme, inspecteur du travail. Nous sommes à Paris, en 1900, pendant l'Exposition universelle. On m'a confié le pavillon du Travail, mais il est encore vide : je n'ai que cinq vitrines et un coffret fermé. J'ai besoin d'apprentis reporters. Allez recueillir cinq témoignages : à la forge, à la mine, à l'usine, au grand magasin et ici, à l'Exposition. Chaque témoin vous donnera un mot. Avec les cinq mots, nous ouvrirons le coffret, et nous montrerons aux visiteurs le vrai visage de l'industrie : ses réussites et ses peines."
+ },
+ "coffre": {
+  "personnage": "emile",
+  "texte": "Le coffre ne s'ouvre qu'avec les mots de chaque salle, dans l'ordre. Vous les avez notés, j'espère."
+ },
+ "cinematiques": {
+  "transition-e1": {
+   "titre": "Salle 1 — Les forges du Creusot",
+   "plans": [
+    {
+     "decor": "forge",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "emile",
+     "texte": "Bienvenue au Creusot, reporters ! Je suis Émile, ingénieur. Ici, tout marche à la vapeur, et la vapeur marche au charbon. Pour comprendre l'industrie, il faut d'abord comprendre ses machines et ses énergies. Suivez-moi, mais restez loin du marteau-pilon !",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e1": {
+   "titre": "Fin de la salle 1",
+   "plans": [
+    {
+     "decor": "forge",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "emile",
+     "texte": "Bravo ! Votre premier mot est VAPEUR . Mais sans charbon, pas de vapeur. Prenez le train pour Montceau-les-Mines, tout près d'ici : Joseph vous montrera d'où vient le charbon.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e2": {
+   "titre": "Salle 2 — La mine de Montceau",
+   "plans": [
+    {
+     "decor": "mine",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "joseph",
+     "texte": "Bonjour, je suis Joseph, mineur, et voici mon fils Louis. Chaque matin, nous descendons très profond sous la terre. Le charbon fait tourner toute la France, mais notre métier est dur et dangereux. Je veux que vos lecteurs le sachent.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e2": {
+   "titre": "Fin de la salle 2",
+   "plans": [
+    {
+     "decor": "mine",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "joseph",
+     "texte": "Merci, reporters. Votre deuxième mot est CHARBON . Notre charbon part en train vers les usines. Allez voir Marie, à la filature : elle vous dira ce que l'on vit derrière les murs d'une usine.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e3": {
+   "titre": "Salle 3 — La filature",
+   "plans": [
+    {
+     "decor": "filature",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "marie",
+     "texte": "Bonjour, je m'appelle Marie. Je travaille ici depuis l'âge de treize ans. Avant, ma mère y travaillait déjà, et elle avait commencé bien plus jeune. Les machines vont vite, il faut suivre. Regardez bien, et notez tout : les lois ont changé, mais la journée reste longue.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e3": {
+   "titre": "Fin de la salle 3",
+   "plans": [
+    {
+     "decor": "filature",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "marie",
+     "texte": "C'est bien noté. Votre troisième mot est USINE . Le fil que nous faisons devient du tissu, puis des robes vendues à Paris. Céleste, une amie vendeuse, vous attend dans un grand magasin.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e4": {
+   "titre": "Salle 4 — Le grand magasin",
+   "plans": [
+    {
+     "decor": "magasin",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "celeste",
+     "texte": "Bonjour et bienvenue ! Je suis Céleste, vendeuse au rayon des tissus. Ici, tout le monde peut entrer, regarder, toucher. C'est nouveau, vous savez ! Mais derrière les vitrines, il y a toute une ville qui change. Je vous la montre.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e4": {
+   "titre": "Fin de la salle 4",
+   "plans": [
+    {
+     "decor": "magasin",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "celeste",
+     "texte": "Parfait ! Votre quatrième mot est MAGASIN . Vite, prenez le métro tout neuf jusqu'à l'Exposition : l'inspecteur Augustin vous attend au pied de la tour Eiffel.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e5": {
+   "titre": "Salle 5 — L'Exposition universelle",
+   "plans": [
+    {
+     "decor": "exposition",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "augustin",
+     "texte": "Vous voilà, reporters ! Vos carnets sont pleins. Il reste à tout mettre en ordre : la frise des inventions, les panneaux, et le coffret. Les visiteurs vont admirer la tour et le métro. Nous allons aussi leur montrer ceux qui ont fait ce progrès.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e5": {
+   "titre": "Fin de la salle 5",
+   "plans": [
+    {
+     "decor": "exposition",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "augustin",
+     "texte": "Le dernier mot est PROGRÈS . Le coffret s'ouvre : vos cinq témoignages rempliront les vitrines. Grâce à vous, les visiteurs verront les machines, mais aussi les mineurs, les ouvrières et les vendeuses. Merci, reporters !",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "fin": {
+   "titre": "Fin de « L'Exposition universelle »",
+   "plans": [
+    {
+     "decor": "exposition",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "augustin",
+     "texte": "Le coffre est ouvert : toutes les pages sont rassemblées. Bravo, équipe !",
+     "mouvement": "zoom"
+    }
+   ]
+  }
+ },
+ "fin_escale": {
+  "1": {
+   "personnage": "emile",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "2": {
+   "personnage": "joseph",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "3": {
+   "personnage": "marie",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "4": {
+   "personnage": "celeste",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "5": {
+   "personnage": "augustin",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  }
+ }
+}

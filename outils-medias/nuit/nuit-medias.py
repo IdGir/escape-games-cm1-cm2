@@ -24,7 +24,7 @@ IMM = os.path.join(RACINE, "immersifs")
 JOURNAL = os.path.join(ICI, "journal.txt")
 BILAN = os.path.join(ICI, "derniere-nuit.json")
 # Ordre des besoins de la classe (Année A en 2026-2027) : période en cours d'abord, puis P1 reportés, puis P3.
-FILE = ["lumiere", "versailles", "alimentation", "moyen-age-abbaye", "station-meteo", "objets-techniques",
+FILE = ["age-industriel", "lumiere","versailles", "alimentation", "moyen-age-abbaye", "station-meteo", "objets-techniques",
         "traite-colonies", "electricite", "etats-matiere", "mouvement", "naissances-animaux", "grandes-explorations",
         "melanges", "chateau-fort", "renaissance", "constitution", "vivant-ecosystemes", "grande-guerre", "seconde-guerre", "terre-active", "reproduction", "napoleon-republique", "programmation-robot"]
 SOURCE_CREDIT, LICENCE = "Agnes AI (génération de nuit)", "Image générée par IA"
