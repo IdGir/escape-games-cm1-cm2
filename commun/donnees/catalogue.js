@@ -533,13 +533,16 @@ var CATALOGUE = {
     "P5"
    ],
    "competences": "La construction européenne : CECA, CEE, UE (monnaie unique, institutions).",
-   "dossier": null,
+   "dossier": "europe",
+   "immersif": "immersifs/europe",
+   "classique": false,
    "icone": "🇪🇺",
    "couleurs": [
-    "#6b4a2b",
+    "#1f4e79",
     "#c9a227"
    ],
-   "resume": "",
+   "resume": "Bruxelles, de nos jours : le Traité de Rome de 1957 a disparu des archives. Jeunes stagiaires de l'Union européenne, les élèves reconstituent l'histoire de l'Europe depuis 1945 — paix, CECA, marché commun, euro, institutions — pour retrouver le texte et le signer avec la devise « Unie dans la diversité ».",
+   "medias_en_attente": true,
    "prompt": "22-europe.md",
    "programme": [
     "hg2026"

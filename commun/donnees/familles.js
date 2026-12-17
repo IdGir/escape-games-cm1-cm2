@@ -264,6 +264,16 @@ var FAMILLES = {
     "journee-du-roi": "raconter une journée de Louis XIV et les règles de la cour",
     "monarchie-absolue": "comprendre ce qu'est un roi qui décide de tout, en comparant Henri IV et Louis XIV"
    }
+  },
+  "europe": {
+   "deroule": "À Bruxelles, le Traité de Rome de 1957 avait disparu : en équipe, les élèves, jeunes stagiaires de l'Union européenne, ont refait l'histoire de l'Europe depuis 1945 pour retrouver et signer le traité.",
+   "lecons": {
+    "reconstruction": "expliquer pourquoi, après la guerre de 1945, les pays d'Europe ont voulu se réconcilier et reconstruire ensemble",
+    "ceca": "expliquer pourquoi six pays ont mis en commun le charbon et l'acier, et citer ces six pays",
+    "cee": "situer la création du marché commun (traités de Rome, 1957) et raconter les élargissements de l'Europe jusqu'au Brexit",
+    "institutions": "nommer l'euro et les institutions de l'Union, et dire que les citoyens élisent leurs députés européens",
+    "citoyen": "reconnaître les symboles de l'Europe et dire ce qu'elle permet : voyager, étudier, échanger"
+   }
   }
  }
 };

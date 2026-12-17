@@ -1,0 +1,1482 @@
+{
+ "metadata": {
+  "jeu": "Le Traité perdu de Rome",
+  "version": 1,
+  "differenciation": "CM1 : 3 énigmes par salle (15 au total). CM2 : 4 énigmes par salle (20 au total). Le champ \"niveaux\" limite une énigme à un niveau ; les blocs \"cm1\" / \"cm2\" / \"commun\" portent les données. Repères en CM1, dates exactes en CM2.",
+  "types": [
+   "association",
+   "code",
+   "intrus",
+   "ordre",
+   "plan",
+   "qcm",
+   "tri",
+   "trous",
+   "vraifaux"
+  ],
+  "sources": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Conseil de l'UE, « La déclaration Schuman » (consilium.europa.eu) ; Commission européenne ; France Diplomatie, « La Communauté européenne du charbon et de l'acier » ; BnF, « Passerelles » ; Commission européenne, « Ensemble dans l'Union » ; Eurostat (élargissements) ; Commission européenne, « Questions et réponses sur le retrait du Royaume-Uni » (24 janvier 2020) ; Banque centrale européenne (BCE) ; Banque de France ; Parlement européen ; vie-publique.fr (institutions européennes) ; Europa.eu, « L'UE pour les enfants » ; Union européenne (symboles). Détail : README.md, section Sources.",
+  "vigilance": "Faits à jour au 17/12/2026 : 27 États membres, zone euro à 21 pays (Bulgarie depuis le 1er janvier 2026), Royaume-Uni sorti le 31 janvier 2020. Différencier Europe (continent) et Union européenne (organisation). Rester factuel et pluraliste sur les débats contemporains (Brexit). Personnages inventés ; les personnes réelles (Schuman, Monnet) ne parlent jamais.",
+  "media": "Chaque énigme accepte un bloc \"media\" : {\"base\":\"e2-1\",\"legende\":\"…\",\"source\":\"…\"}. La carte des six pays fondateurs et les frises sont dessinées en SVG par script : ne jamais les remplacer par des images générées par IA."
+ },
+ "salles": [
+  {
+   "num": 1,
+   "titre": "Salle n°1, 1945 — L'Europe en ruines et la réconciliation",
+   "enigmes": [
+    {
+     "id": "1-1",
+     "titre": "La frise de la reconstruction",
+     "type": "ordre",
+     "consigne": {
+      "cm1": "Paul, le grand-père de Léna, a dessiné sur des cartons les grandes étapes de la reconstruction de l'Europe, mais un courant d'air les a mélangés. Remets-les dans l'ordre, du plus ancien au plus récent.",
+      "cm2": "Paul prépare une frise pour les jeunes stagiaires. Remets les événements de la construction européenne dans l'ordre chronologique."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Conseil de l'UE, « La déclaration Schuman » (consilium.europa.eu) ; Commission européenne",
+     "correction": "La guerre se termine en 1945 ; le plan Marshall aide l'Europe à se reconstruire à partir de 1948 ; Robert Schuman prononce sa déclaration le 9 mai 1950 ; le traité de Paris crée la CECA en 1951. En CM2 : la déclaration Schuman précède la CECA, et les traités de Rome (CEE) viennent en 1957.",
+     "indices": {
+      "cm1": [
+       "La guerre se termine d'abord.",
+       "La déclaration Schuman vient après la guerre.",
+       "La CECA est la plus récente."
+      ],
+      "cm2": [
+       "Le plan Marshall aide à reconstruire.",
+       "Schuman en 1950, la CECA en 1951.",
+       "Rome est le plus récent."
+      ]
+     },
+     "cm1": {
+      "items": [
+       {
+        "txt": "la fin de la Seconde Guerre mondiale",
+        "rang": 1,
+        "sous": "1945"
+       },
+       {
+        "txt": "la déclaration de Robert Schuman",
+        "rang": 2,
+        "sous": "9 mai 1950"
+       },
+       {
+        "txt": "la création de la CECA",
+        "rang": 3,
+        "sous": "1951"
+       }
+      ]
+     },
+     "cm2": {
+      "items": [
+       {
+        "txt": "la fin de la Seconde Guerre mondiale",
+        "rang": 1,
+        "sous": "1945"
+       },
+       {
+        "txt": "le plan Marshall aide l'Europe",
+        "rang": 2,
+        "sous": "1948"
+       },
+       {
+        "txt": "la déclaration de Robert Schuman",
+        "rang": 3,
+        "sous": "9 mai 1950"
+       },
+       {
+        "txt": "le traité de Paris crée la CECA",
+        "rang": 4,
+        "sous": "18 avril 1951"
+       },
+       {
+        "txt": "les traités de Rome créent la CEE",
+        "rang": 5,
+        "sous": "25 mars 1957"
+       }
+      ]
+     },
+     "lecon": "reconstruction"
+    },
+    {
+     "id": "1-2",
+     "titre": "Chaque événement son explication",
+     "type": "association",
+     "consigne": {
+      "cm1": "Paul montre de vieilles photos. Relie chaque événement à ce qu'il signifie.",
+      "cm2": "Paul vérifie vos fiches. Relie chaque événement ou personne à son explication."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Conseil de l'UE, « La déclaration Schuman » (consilium.europa.eu) ; Commission européenne",
+     "correction": "En 1945, la guerre se termine et l'Europe est en ruines. Le 9 mai 1950, Robert Schuman propose de mettre en commun le charbon et l'acier. La réconciliation rapproche la France et l'Allemagne. En CM2 : le plan Marshall vient des États-Unis ; Jean Monnet a préparé le projet ; le 9 mai est devenu la Journée de l'Europe.",
+     "indices": {
+      "cm1": [
+       "1945 : la guerre est finie.",
+       "Le 9 mai 1950 : c'est la déclaration Schuman.",
+       "Se réconcilier : redevenir amis."
+      ],
+      "cm2": [
+       "Le plan Marshall vient des États-Unis.",
+       "Jean Monnet prépare le projet en secret.",
+       "Le 9 mai est la Journée de l'Europe."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "1945",
+        "d": "la guerre se termine, l'Europe est en ruines"
+       },
+       {
+        "g": "le 9 mai 1950",
+        "d": "la déclaration de Robert Schuman"
+       },
+       {
+        "g": "la réconciliation",
+        "d": "la France et l'Allemagne redeviennent amies"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "le plan Marshall",
+        "d": "les États-Unis aident l'Europe à se reconstruire, à partir de 1948"
+       },
+       {
+        "g": "la déclaration Schuman",
+        "d": "mettre en commun le charbon et l'acier, le 9 mai 1950"
+       },
+       {
+        "g": "Jean Monnet",
+        "d": "prépare en secret le projet de Robert Schuman"
+       },
+       {
+        "g": "la Journée de l'Europe",
+        "d": "le 9 mai"
+       }
+      ]
+     },
+     "lecon": "reconstruction"
+    },
+    {
+     "id": "1-3",
+     "titre": "La lettre du grand-père",
+     "type": "trous",
+     "consigne": {
+      "cm1": "Paul a écrit une lettre à Léna, mais la pluie a effacé des mots. Complète-la avec les bonnes étiquettes.",
+      "cm2": "Paul a rédigé une page pour votre dossier, mais des mots ont disparu. Complète-la."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Conseil de l'UE, « La déclaration Schuman » (consilium.europa.eu) ; Commission européenne",
+     "correction": "Après la guerre, l'Europe est en ruines : il faut reconstruire et se réconcilier. Le 9 mai 1950, Robert Schuman propose de mettre en commun le charbon et l'acier. En CM2 : le projet est préparé par Jean Monnet ; mettre en commun ces matériaux rend la guerre impossible entre la France et l'Allemagne.",
+     "indices": {
+      "cm1": [
+       "La guerre est terminée.",
+       "Il faut se réconcilier.",
+       "Schuman parle du charbon et de l'acier."
+      ],
+      "cm2": [
+       "Jean Monnet prépare le projet.",
+       "1950 est l'année de la déclaration.",
+       "Le but : rendre la guerre impossible."
+      ]
+     },
+     "cm1": {
+      "texte": "<p>Après la [[guerre]], l'Europe est en [[ruines]]. Il faut reconstruire et surtout se [[réconcilier]]. Le 9 mai [[1950]], Robert [[Schuman]] propose de mettre en commun le charbon et l'[[acier]].</p>",
+      "etiquettes": [
+       "guerre",
+       "ruines",
+       "réconcilier",
+       "1950",
+       "Schuman",
+       "acier",
+       "1960",
+       "Monnet",
+       "pétrole"
+      ]
+     },
+     "cm2": {
+      "texte": "<p>Le 9 mai [[1950]], le Français Robert [[Schuman]] propose de mettre en commun le [[charbon]] et l'[[acier]]. Son projet a été préparé par [[Jean Monnet]]. Mettre en commun ces matériaux rend la [[guerre]] entre la France et l'Allemagne impossible.</p>",
+      "etiquettes": [
+       "1950",
+       "Schuman",
+       "charbon",
+       "acier",
+       "Jean Monnet",
+       "guerre",
+       "1914",
+       "De Gaulle",
+       "blé"
+      ]
+     },
+     "lecon": "reconstruction"
+    },
+    {
+     "id": "1-4",
+     "titre": "L'examen des jeunes stagiaires",
+     "type": "qcm",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Avant de vous laisser partir, Paul vous pose les questions de l'examen des jeunes stagiaires de l'Union. Réponds.",
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Conseil de l'UE, « La déclaration Schuman » (consilium.europa.eu) ; Commission européenne",
+     "correction": "La Seconde Guerre mondiale se termine en 1945. Le 9 mai 1950, Robert Schuman propose de mettre en commun le charbon et l'acier ; Jean Monnet a préparé le projet en secret. Le 9 mai est devenu la Journée de l'Europe.",
+     "indices": {
+      "cm2": [
+       "La guerre se termine en 1945.",
+       "Schuman est ministre français.",
+       "Monnet prépare le projet en secret."
+      ]
+     },
+     "commun": {
+      "questions": [
+       {
+        "q": "En quelle année la Seconde Guerre mondiale se termine-t-elle ?",
+        "options": [
+         "1918",
+         "1945",
+         "1950",
+         "1962"
+        ],
+        "bonne": 1,
+        "explication": "L'Europe sort détruite de cette guerre."
+       },
+       {
+        "q": "Qui propose, le 9 mai 1950, de mettre en commun le charbon et l'acier ?",
+        "options": [
+         "Jean Monnet",
+         "Charles de Gaulle",
+         "Robert Schuman",
+         "Konrad Adenauer"
+        ],
+        "bonne": 2,
+        "explication": "Il est alors ministre français des Affaires étrangères."
+       },
+       {
+        "q": "Qui a préparé ce projet en secret ?",
+        "options": [
+         "Jean Monnet",
+         "Robert Schuman",
+         "Gustave Eiffel",
+         "Jules Ferry"
+        ],
+        "bonne": 0,
+        "explication": "Il dirigeait le plan de modernisation de la France."
+       },
+       {
+        "q": "Quel jour est devenu la Journée de l'Europe ?",
+        "options": [
+         "le 1er mai",
+         "le 14 juillet",
+         "le 9 mai",
+         "le 25 mars"
+        ],
+        "bonne": 2,
+        "explication": "En souvenir de la déclaration Schuman."
+       }
+      ]
+     },
+     "lecon": "reconstruction"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "titre": "Salle n°2, la CECA — Mettre en commun le charbon et l'acier",
+   "enigmes": [
+    {
+     "id": "2-1",
+     "titre": "La carte des six pays fondateurs",
+     "type": "plan",
+     "consigne": {
+      "cm1": "Théo, l'ancien mineur, vous montre la carte des pays fondateurs, mais les noms se sont effacés. Place chaque nom sur son repère : clique sur une étiquette, puis sur la case du repère.<svg viewBox='0 0 640 380' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Les six pays fondateurs de la CECA (carte simplifiée)\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='380' rx='12' fill='#eef3f7'/><text x='320.0' y='24' text-anchor='middle' font-size='15' font-weight='700' fill='#22303f' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Les six pays fondateurs de la CECA (carte simplifiée)</text><rect x='8' y='30' width='624' height='320' fill='#cfe0ec'/><path d='M40,290 C140,150 300,60 470,70 C580,78 620,120 610,180 C600,260 520,330 420,340 C320,348 220,340 120,340 C60,340 30,330 40,290 z' fill='#e8e2d2' stroke='#b7ac92'/><path d='M150,110 C110,150 95,200 120,270 C150,300 210,300 260,270 C300,240 290,170 250,130 C225,110 180,100 150,110 z' fill='#c8d4b4' stroke='#8fa06e'/><path d='M380,95 C420,85 500,90 540,130 C560,155 550,190 510,205 C470,215 410,200 385,165 C370,140 365,110 380,95 z' fill='#d6c39a' stroke='#a08c60'/><path d='M360,235 C400,230 425,260 430,300 C432,335 415,352 400,352 C388,352 378,330 375,300 C370,270 350,250 360,235 z' fill='#dcc9a8' stroke='#a08c60'/><path d='M300,80 C320,70 340,78 348,92 C352,102 340,110 322,108 C306,106 296,94 300,80 z' fill='#c9b48a' stroke='#a08c60'/><path d='M320,48 C340,42 358,50 360,62 C358,70 342,72 328,68 C316,64 314,54 320,48 z' fill='#cdb8a0' stroke='#a08c60'/><path d='M362,110 C372,104 380,110 380,118 C378,126 368,128 362,124 C356,120 356,114 362,110 z' fill='#c9b48a' stroke='#a08c60'/><circle cx='185' cy='195' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='185' y='200' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='445' cy='140' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='445' y='145' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='395' cy='300' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='395' y='305' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='318' cy='92' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='318' y='97' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><text x='320' y='366' text-anchor='middle' font-size='10' fill='#555' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Carte simplifiée, sans échelle.</text></svg>",
+      "cm2": "Théo vous montre la carte des six pays fondateurs de la CECA. Place chaque nom sur son repère. Attention : il y a des étiquettes en trop.<svg viewBox='0 0 640 380' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Les six pays fondateurs de la CECA (carte simplifiée)\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='380' rx='12' fill='#eef3f7'/><text x='320.0' y='24' text-anchor='middle' font-size='15' font-weight='700' fill='#22303f' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Les six pays fondateurs de la CECA (carte simplifiée)</text><rect x='8' y='30' width='624' height='320' fill='#cfe0ec'/><path d='M40,290 C140,150 300,60 470,70 C580,78 620,120 610,180 C600,260 520,330 420,340 C320,348 220,340 120,340 C60,340 30,330 40,290 z' fill='#e8e2d2' stroke='#b7ac92'/><path d='M150,110 C110,150 95,200 120,270 C150,300 210,300 260,270 C300,240 290,170 250,130 C225,110 180,100 150,110 z' fill='#c8d4b4' stroke='#8fa06e'/><path d='M380,95 C420,85 500,90 540,130 C560,155 550,190 510,205 C470,215 410,200 385,165 C370,140 365,110 380,95 z' fill='#d6c39a' stroke='#a08c60'/><path d='M360,235 C400,230 425,260 430,300 C432,335 415,352 400,352 C388,352 378,330 375,300 C370,270 350,250 360,235 z' fill='#dcc9a8' stroke='#a08c60'/><path d='M300,80 C320,70 340,78 348,92 C352,102 340,110 322,108 C306,106 296,94 300,80 z' fill='#c9b48a' stroke='#a08c60'/><path d='M320,48 C340,42 358,50 360,62 C358,70 342,72 328,68 C316,64 314,54 320,48 z' fill='#cdb8a0' stroke='#a08c60'/><path d='M362,110 C372,104 380,110 380,118 C378,126 368,128 362,124 C356,120 356,114 362,110 z' fill='#c9b48a' stroke='#a08c60'/><circle cx='185' cy='195' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='185' y='200' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='445' cy='140' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='445' y='145' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='395' cy='300' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='395' y='305' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='318' cy='92' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='318' y='97' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><circle cx='333' cy='58' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='333' y='63' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><circle cx='368' cy='118' r='14' fill='#2a4a7a' stroke='#fff' stroke-width='2'/><text x='368' y='123' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6</text><text x='320' y='366' text-anchor='middle' font-size='10' fill='#555' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Carte simplifiée, sans échelle.</text></svg>"
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; France Diplomatie, « La Communauté européenne du charbon et de l'acier » ; BnF, « Passerelles »",
+     "correction": "Les six pays fondateurs de la CECA sont la France, l'Allemagne de l'Ouest, l'Italie, la Belgique, les Pays-Bas et le Luxembourg. En CM2 : l'Espagne et le Royaume-Uni ne sont pas des fondateurs (ils rejoindront l'Europe bien plus tard).",
+     "indices": {
+      "cm1": [
+       "La France est le grand pays à l'ouest.",
+       "L'Italie a la forme d'une botte.",
+       "La Belgique est un petit pays au nord."
+      ],
+      "cm2": [
+       "Les Pays-Bas sont tout au nord.",
+       "Le Luxembourg est un tout petit pays.",
+       "Deux étiquettes viennent de pays entrés plus tard."
+      ]
+     },
+     "cm1": {
+      "titre": "La carte des pays fondateurs",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "la France"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "l'Allemagne de l'Ouest"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "l'Italie"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "la Belgique"
+       }
+      ],
+      "etiquettes": [
+       "la France",
+       "l'Allemagne de l'Ouest",
+       "l'Italie",
+       "la Belgique"
+      ]
+     },
+     "cm2": {
+      "titre": "La carte des six pays fondateurs",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "la France"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "l'Allemagne de l'Ouest"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "l'Italie"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "la Belgique"
+       },
+       {
+        "libelle": "Repère 5",
+        "reponse": "les Pays-Bas"
+       },
+       {
+        "libelle": "Repère 6",
+        "reponse": "le Luxembourg"
+       }
+      ],
+      "etiquettes": [
+       "la France",
+       "l'Allemagne de l'Ouest",
+       "l'Italie",
+       "la Belgique",
+       "les Pays-Bas",
+       "le Luxembourg",
+       "l'Espagne",
+       "le Royaume-Uni"
+      ]
+     },
+     "lecon": "ceca"
+    },
+    {
+     "id": "2-2",
+     "titre": "Les questions de Théo",
+     "type": "vraifaux",
+     "consigne": {
+      "cm1": "Théo, qui a travaillé toute sa vie dans une mine de charbon, vous raconte la CECA. Pour chaque phrase, choisis vrai ou faux.",
+      "cm2": "Théo a recopié ce que disent les anciens de la mine sur la CECA. Pour chaque phrase, choisis vrai ou faux."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; France Diplomatie, « La Communauté européenne du charbon et de l'acier » ; BnF, « Passerelles »",
+     "correction": "La CECA met en commun le charbon et l'acier ; elle est fondée par six pays. Le charbon et l'acier servaient à fabriquer les armes. En CM2 : le traité de Paris la crée le 18 avril 1951 ; elle entre en vigueur le 23 juillet 1952 ; c'est la première organisation supranationale, dirigée par une Haute Autorité.",
+     "indices": {
+      "cm1": [
+       "Le charbon est une source d'énergie.",
+       "Six pays fondent la CECA.",
+       "La CECA naît après la guerre, pas avant."
+      ],
+      "cm2": [
+       "Le traité de Paris date de 1951.",
+       "Une organisation supranationale décide pour les pays membres.",
+       "La CECA dure cinquante ans."
+      ]
+     },
+     "cm1": {
+      "affirmations": [
+       {
+        "txt": "La CECA met en commun le charbon et l'acier.",
+        "vrai": true,
+        "explication": "C'est le cœur du projet de Schuman."
+       },
+       {
+        "txt": "Six pays fondent la CECA.",
+        "vrai": true,
+        "explication": "La France, l'Allemagne de l'Ouest, l'Italie et les trois du Benelux."
+       },
+       {
+        "txt": "La CECA a été créée avant la guerre.",
+        "vrai": false,
+        "explication": "Elle est créée en 1951, après la guerre."
+       }
+      ]
+     },
+     "cm2": {
+      "affirmations": [
+       {
+        "txt": "Le traité de Paris crée la CECA le 18 avril 1951.",
+        "vrai": true,
+        "explication": "Par la France, la RFA, l'Italie et le Benelux."
+       },
+       {
+        "txt": "La CECA entre en vigueur le 23 juillet 1952.",
+        "vrai": true,
+        "explication": "Après la ratification des six pays."
+       },
+       {
+        "txt": "La CECA est la première organisation européenne supranationale.",
+        "vrai": true,
+        "explication": "Ses décisions s'imposent aux États."
+       },
+       {
+        "txt": "La CECA est dirigée par un roi.",
+        "vrai": false,
+        "explication": "Par une Haute Autorité, présidée d'abord par Jean Monnet."
+       },
+       {
+        "txt": "La CECA est prévue pour durer toujours.",
+        "vrai": false,
+        "explication": "Pour cinquante ans : elle disparaît en 2002."
+       }
+      ]
+     },
+     "lecon": "ceca"
+    },
+    {
+     "id": "2-3",
+     "titre": "Ce qu'on met en commun",
+     "type": "tri",
+     "consigne": {
+      "cm1": "Théo prépare un panneau : « Ce que les six pays mettent en commun » et « Ce qui reste à chaque pays ». Range chaque carte.",
+      "cm2": "Théo prépare deux colonnes pour votre dossier : « Mis en commun » et « Reste national ». Range chaque carte."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; France Diplomatie, « La Communauté européenne du charbon et de l'acier » ; BnF, « Passerelles »",
+     "correction": "Les six pays mettent en commun le charbon et l'acier, et les décisions qui les concernent. Chaque pays garde son armée, ses impôts, ses écoles et ses routes. En CM2 : en partageant le charbon et l'acier, les pays ne peuvent plus préparer la guerre en secret.",
+     "indices": {
+      "cm1": [
+       "Le charbon se met en commun.",
+       "L'acier se met en commun.",
+       "Chaque pays garde son armée."
+      ],
+      "cm2": [
+       "Les décisions sur l'acier sont communes.",
+       "Les impôts restent nationaux.",
+       "Mettre en commun empêche la guerre secrète."
+      ]
+     },
+     "cm1": {
+      "colonnes": [
+       {
+        "id": "commun",
+        "titre": "Mis en commun"
+       },
+       {
+        "id": "national",
+        "titre": "Reste à chaque pays"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "le charbon",
+        "col": "commun"
+       },
+       {
+        "txt": "l'acier",
+        "col": "commun"
+       },
+       {
+        "txt": "l'armée de chaque pays",
+        "col": "national"
+       },
+       {
+        "txt": "les écoles de chaque pays",
+        "col": "national"
+       }
+      ]
+     },
+     "cm2": {
+      "colonnes": [
+       {
+        "id": "commun",
+        "titre": "Mis en commun"
+       },
+       {
+        "id": "national",
+        "titre": "Reste à chaque pays"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "le charbon",
+        "col": "commun"
+       },
+       {
+        "txt": "le fer et l'acier",
+        "col": "commun"
+       },
+       {
+        "txt": "les décisions sur le charbon et l'acier",
+        "col": "commun"
+       },
+       {
+        "txt": "l'armée de chaque pays",
+        "col": "national"
+       },
+       {
+        "txt": "les impôts de chaque pays",
+        "col": "national"
+       },
+       {
+        "txt": "les routes et les écoles de chaque pays",
+        "col": "national"
+       }
+      ]
+     },
+     "lecon": "ceca"
+    },
+    {
+     "id": "2-4",
+     "titre": "L'intrus de la liste",
+     "type": "intrus",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Théo a affiché la liste des six pays fondateurs de la CECA. Une carte a été glissée par erreur : elle nomme un pays entré bien plus tard. Trouve l'intruse.",
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; France Diplomatie, « La Communauté européenne du charbon et de l'acier » ; BnF, « Passerelles » ; Commission européenne, « Ensemble dans l'Union » ; Eurostat (élargissements)",
+     "correction": "Les six pays fondateurs de la CECA sont la France, l'Allemagne de l'Ouest, l'Italie, la Belgique, les Pays-Bas et le Luxembourg. L'Espagne n'est pas un pays fondateur : elle rejoint la CEE en 1986, bien plus tard.",
+     "indices": {
+      "cm2": [
+       "Relis la carte de la salle.",
+       "L'Espagne n'entre qu'en 1986.",
+       "Les six fondateurs sont tous en Europe de l'Ouest."
+      ]
+     },
+     "commun": {
+      "cartes": [
+       {
+        "txt": "la France",
+        "intrus": false
+       },
+       {
+        "txt": "l'Allemagne de l'Ouest",
+        "intrus": false
+       },
+       {
+        "txt": "l'Italie",
+        "intrus": false
+       },
+       {
+        "txt": "la Belgique",
+        "intrus": false
+       },
+       {
+        "txt": "les Pays-Bas",
+        "intrus": false
+       },
+       {
+        "txt": "le Luxembourg",
+        "intrus": false
+       },
+       {
+        "txt": "l'Espagne",
+        "intrus": true
+       }
+      ]
+     },
+     "lecon": "ceca"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "titre": "Salle n°3, la CEE — Le marché commun et les élargissements",
+   "enigmes": [
+    {
+     "id": "3-1",
+     "titre": "La frise des élargissements",
+     "type": "ordre",
+     "consigne": {
+      "cm1": "Camille, l'archiviste de Bruxelles, installe la frise des élargissements de l'Europe. Remets les étapes dans l'ordre, de la plus ancienne à la plus récente.",
+      "cm2": "Camille vous confie la grande frise des élargissements. Remets les événements dans l'ordre chronologique."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Commission européenne, « Ensemble dans l'Union » ; Eurostat (élargissements)",
+     "correction": "Les traités de Rome créent la CEE en 1957 ; l'Espagne et le Portugal entrent en 1986 ; dix nouveaux pays entrent en 2004 ; le Royaume-Uni sort en 2020. En CM2 : le Royaume-Uni entre en 1973, la Grèce en 1981, l'Union européenne remplace la CEE en 1993, la Croatie entre en 2013.",
+     "indices": {
+      "cm1": [
+       "Rome est le plus ancien.",
+       "2004 est un grand élargissement.",
+       "Le Brexit est le plus récent."
+      ],
+      "cm2": [
+       "Le Royaume-Uni entre en 1973, puis sort en 2020.",
+       "L'Union européenne naît en 1993.",
+       "La Croatie entre en 2013."
+      ]
+     },
+     "cm1": {
+      "items": [
+       {
+        "txt": "les six pays fondateurs signent les traités de Rome",
+        "rang": 1,
+        "sous": "1957"
+       },
+       {
+        "txt": "l'Espagne et le Portugal rejoignent la CEE",
+        "rang": 2,
+        "sous": "1986"
+       },
+       {
+        "txt": "dix nouveaux pays rejoignent l'Union",
+        "rang": 3,
+        "sous": "2004"
+       },
+       {
+        "txt": "le Royaume-Uni quitte l'Union",
+        "rang": 4,
+        "sous": "2020"
+       }
+      ]
+     },
+     "cm2": {
+      "items": [
+       {
+        "txt": "les traités de Rome créent la CEE",
+        "rang": 1,
+        "sous": "25 mars 1957"
+       },
+       {
+        "txt": "le Royaume-Uni rejoint la CEE",
+        "rang": 2,
+        "sous": "1973"
+       },
+       {
+        "txt": "la Grèce entre",
+        "rang": 3,
+        "sous": "1981"
+       },
+       {
+        "txt": "l'Espagne et le Portugal entrent",
+        "rang": 4,
+        "sous": "1986"
+       },
+       {
+        "txt": "l'Union européenne remplace la CEE",
+        "rang": 5,
+        "sous": "1993"
+       },
+       {
+        "txt": "dix nouveaux pays rejoignent l'Union",
+        "rang": 6,
+        "sous": "2004"
+       },
+       {
+        "txt": "la Croatie entre",
+        "rang": 7,
+        "sous": "2013"
+       },
+       {
+        "txt": "le Royaume-Uni sort : le Brexit",
+        "rang": 8,
+        "sous": "2020"
+       }
+      ]
+     },
+     "lecon": "cee"
+    },
+    {
+     "id": "3-2",
+     "titre": "Les pays et leur année",
+     "type": "association",
+     "consigne": {
+      "cm1": "Camille a mélangé ses fiches. Relie chaque pays à l'année où il est entré dans l'Europe.",
+      "cm2": "Camille vérifie le catalogue des adhésions. Relie chaque pays à son année d'entrée."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Commission européenne, « Ensemble dans l'Union » ; Eurostat (élargissements)",
+     "correction": "La Grèce entre en 1981 ; l'Espagne et le Portugal en 1986 ; dix nouveaux pays entrent en 2004. En CM2 : le Royaume-Uni entre en 1973 ; l'Autriche, la Finlande et la Suède entrent en 1995 ; la Croatie entre en 2013.",
+     "indices": {
+      "cm1": [
+       "La Grèce entre avant l'Espagne.",
+       "1986 : deux pays de la péninsule ibérique.",
+       "2004 : le grand élargissement."
+      ],
+      "cm2": [
+       "Le Royaume-Uni entre en 1973.",
+       "1995 : trois pays du nord.",
+       "La Croatie est la plus récente."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "la Grèce",
+        "d": "1981"
+       },
+       {
+        "g": "l'Espagne et le Portugal",
+        "d": "1986"
+       },
+       {
+        "g": "dix nouveaux pays",
+        "d": "2004"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "le Royaume-Uni",
+        "d": "1973"
+       },
+       {
+        "g": "la Grèce",
+        "d": "1981"
+       },
+       {
+        "g": "l'Espagne et le Portugal",
+        "d": "1986"
+       },
+       {
+        "g": "l'Autriche, la Finlande et la Suède",
+        "d": "1995"
+       },
+       {
+        "g": "la Croatie",
+        "d": "2013"
+       }
+      ]
+     },
+     "lecon": "cee"
+    },
+    {
+     "id": "3-3",
+     "titre": "Les questions de l'archiviste",
+     "type": "qcm",
+     "consigne": {
+      "cm1": "Des visiteurs posent des questions à Camille sur le marché commun. Aide-la à répondre.",
+      "cm2": "Camille répond aux questions d'un journaliste sur la CEE et le Brexit. Aide-la."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Commission européenne, « Ensemble dans l'Union » ; Eurostat (élargissements) ; Commission européenne, « Questions et réponses sur le retrait du Royaume-Uni » (24 janvier 2020)",
+     "correction": "Le marché commun permet aux marchandises et aux personnes de circuler librement. Les traités de Rome créent la CEE en 1957. Depuis 2020, l'Union compte 27 États membres. En CM2 : le Royaume-Uni quitte l'UE le 31 janvier 2020 ; le traité de Maastricht transforme la CEE en Union européenne en 1993 ; en 2004, dix pays entrent d'un coup.",
+     "indices": {
+      "cm1": [
+       "Un marché commun : échanger librement.",
+       "Les traités de Rome : 1957.",
+       "27 pays depuis 2020."
+      ],
+      "cm2": [
+       "Le Brexit : 31 janvier 2020.",
+       "Maastricht : 1993.",
+       "2004 : dix pays."
+      ]
+     },
+     "cm1": {
+      "questions": [
+       {
+        "q": "Qu'est-ce qu'un marché commun ?",
+        "options": [
+         "des pays qui échangent librement entre eux",
+         "un marché qui ne vend qu'un produit",
+         "une armée commune",
+         "une monnaie unique"
+        ],
+        "bonne": 0,
+        "explication": "Marchandises, services, personnes et capitaux y circulent librement."
+       },
+       {
+        "q": "Quels traités créent la CEE ?",
+        "options": [
+         "les traités de Rome",
+         "le traité de Paris",
+         "le traité de Maastricht",
+         "le traité de Versailles"
+        ],
+        "bonne": 0,
+        "explication": "Signés le 25 mars 1957."
+       },
+       {
+        "q": "Combien d'États l'Union compte-t-elle depuis 2020 ?",
+        "options": [
+         "15",
+         "21",
+         "27",
+         "28"
+        ],
+        "bonne": 2,
+        "explication": "Depuis le départ du Royaume-Uni."
+       }
+      ]
+     },
+     "cm2": {
+      "questions": [
+       {
+        "q": "À quelle date les traités de Rome sont-ils signés ?",
+        "options": [
+         "le 9 mai 1950",
+         "le 18 avril 1951",
+         "le 25 mars 1957",
+         "le 1er janvier 1999"
+        ],
+        "bonne": 2,
+        "explication": "Ils créent la CEE et Euratom."
+       },
+       {
+        "q": "Quand le Royaume-Uni quitte-t-il l'Union européenne ?",
+        "options": [
+         "le 31 janvier 2020",
+         "le 23 juin 2016",
+         "le 1er janvier 2021",
+         "le 1er janvier 1993"
+        ],
+        "bonne": 0,
+        "explication": "C'est le Brexit ; une période de transition suit jusqu'au 31 décembre 2020."
+       },
+       {
+        "q": "Quel traité transforme la CEE en Union européenne ?",
+        "options": [
+         "le traité de Rome",
+         "le traité de Paris",
+         "le traité de Maastricht",
+         "le traité de Lisbonne"
+        ],
+        "bonne": 2,
+        "explication": "En 1993."
+       },
+       {
+        "q": "Combien de pays entrent dans l'Union en 2004 ?",
+        "options": [
+         "deux",
+         "cinq",
+         "dix",
+         "vingt"
+        ],
+        "bonne": 2,
+        "explication": "Le plus grand élargissement de son histoire."
+       }
+      ]
+     },
+     "lecon": "cee"
+    },
+    {
+     "id": "3-4",
+     "titre": "Entrer ou sortir",
+     "type": "tri",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Camille prépare deux panneaux pour les archives : « Un pays qui entre » et « Un pays qui sort ». Range chaque carte.",
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Commission européenne, « Ensemble dans l'Union » ; Eurostat (élargissements) ; Commission européenne, « Questions et réponses sur le retrait du Royaume-Uni » (24 janvier 2020)",
+     "correction": "La Grèce (1981), l'Espagne et le Portugal (1986), dix pays en 2004 et la Croatie (2013) sont des adhésions. Le Royaume-Uni, lui, sort de l'Union en 2020 : c'est le seul retrait de l'histoire de l'Union.",
+     "indices": {
+      "cm2": [
+       "Une adhésion : le pays rejoint l'Union.",
+       "Un retrait : le pays quitte l'Union.",
+       "Le Brexit est un retrait."
+      ]
+     },
+     "commun": {
+      "colonnes": [
+       {
+        "id": "adhesion",
+        "titre": "Un pays qui entre"
+       },
+       {
+        "id": "retrait",
+        "titre": "Un pays qui sort"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "la Grèce en 1981",
+        "col": "adhesion"
+       },
+       {
+        "txt": "l'Espagne et le Portugal en 1986",
+        "col": "adhesion"
+       },
+       {
+        "txt": "dix pays en 2004",
+        "col": "adhesion"
+       },
+       {
+        "txt": "la Croatie en 2013",
+        "col": "adhesion"
+       },
+       {
+        "txt": "le Royaume-Uni en 2020",
+        "col": "retrait"
+       }
+      ]
+     },
+     "lecon": "cee"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "titre": "Salle n°4, l'euro et les institutions — Élire ses députés",
+   "enigmes": [
+    {
+     "id": "4-1",
+     "titre": "Chaque institution son rôle",
+     "type": "association",
+     "consigne": {
+      "cm1": "Marc, guide au Parlement européen, explique les institutions. Relie chaque institution à son rôle.",
+      "cm2": "Marc prépare une affiche « Comment fonctionne l'Union ». Relie chaque institution à son rôle."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Parlement européen ; vie-publique.fr (institutions européennes)",
+     "correction": "Le Parlement européen réunit les députés élus par les citoyens ; la Commission européenne propose les lois ; la Cour de justice veille au respect du droit. En CM2 : le Conseil de l'Union européenne réunit les ministres des États ; le Parlement est élu au suffrage universel direct depuis 1979.",
+     "indices": {
+      "cm1": [
+       "Les députés sont élus.",
+       "La Commission propose.",
+       "La Cour juge."
+      ],
+      "cm2": [
+       "Le Parlement est élu depuis 1979.",
+       "Le Conseil réunit les ministres.",
+       "La Cour veille au droit."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "le Parlement européen",
+        "d": "les citoyens élisent leurs députés"
+       },
+       {
+        "g": "la Commission européenne",
+        "d": "propose les lois"
+       },
+       {
+        "g": "la Cour de justice",
+        "d": "veille au respect du droit"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "le Parlement européen",
+        "d": "élu au suffrage universel direct depuis 1979"
+       },
+       {
+        "g": "la Commission européenne",
+        "d": "propose les lois et veille au respect des traités"
+       },
+       {
+        "g": "le Conseil de l'Union européenne",
+        "d": "réunit les ministres des États membres"
+       },
+       {
+        "g": "la Cour de justice",
+        "d": "veille au respect du droit européen"
+       }
+      ]
+     },
+     "lecon": "institutions"
+    },
+    {
+     "id": "4-2",
+     "titre": "Europe ou France ?",
+     "type": "tri",
+     "consigne": {
+      "cm1": "Marc montre deux colonnes : « Les institutions de l'Union européenne » et « Les institutions de la France ». Range chaque carte.",
+      "cm2": "Marc prépare un jeu pour les visiteurs. Range chaque institution dans la bonne colonne."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Parlement européen ; vie-publique.fr (institutions européennes)",
+     "correction": "Le Parlement européen, la Commission européenne et la Cour de justice sont des institutions de l'Union. L'Assemblée nationale et le Sénat sont des institutions de la France. En CM2 : le Conseil de l'Union européenne appartient à l'Union.",
+     "indices": {
+      "cm1": [
+       "Le Parlement européen est européen.",
+       "L'Assemblée nationale est française.",
+       "La Commission est européenne."
+      ],
+      "cm2": [
+       "Le Sénat est français.",
+       "Le Conseil de l'UE est européen.",
+       "La Cour de justice de l'UE est européenne."
+      ]
+     },
+     "cm1": {
+      "colonnes": [
+       {
+        "id": "ue",
+        "titre": "Institutions de l'Union européenne"
+       },
+       {
+        "id": "fr",
+        "titre": "Institutions de la France"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "le Parlement européen",
+        "col": "ue"
+       },
+       {
+        "txt": "la Commission européenne",
+        "col": "ue"
+       },
+       {
+        "txt": "le Parlement français",
+        "col": "fr"
+       },
+       {
+        "txt": "le gouvernement français",
+        "col": "fr"
+       }
+      ]
+     },
+     "cm2": {
+      "colonnes": [
+       {
+        "id": "ue",
+        "titre": "Institutions de l'Union européenne"
+       },
+       {
+        "id": "fr",
+        "titre": "Institutions de la France"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "le Parlement européen",
+        "col": "ue"
+       },
+       {
+        "txt": "la Commission européenne",
+        "col": "ue"
+       },
+       {
+        "txt": "le Conseil de l'Union européenne",
+        "col": "ue"
+       },
+       {
+        "txt": "la Cour de justice de l'UE",
+        "col": "ue"
+       },
+       {
+        "txt": "l'Assemblée nationale",
+        "col": "fr"
+       },
+       {
+        "txt": "le Sénat",
+        "col": "fr"
+       }
+      ]
+     },
+     "lecon": "institutions"
+    },
+    {
+     "id": "4-3",
+     "titre": "Vrai ou faux sur l'euro",
+     "type": "vraifaux",
+     "consigne": {
+      "cm1": "Un visiteur raconte n'importe quoi sur l'euro. Pour chaque phrase, choisis vrai ou faux.",
+      "cm2": "Marc relit les panneaux de l'exposition sur l'euro. Pour chaque phrase, choisis vrai ou faux."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Banque centrale européenne (BCE) ; Banque de France",
+     "correction": "L'euro est la monnaie de plusieurs pays d'Europe, mais pas de tous. Les citoyens élisent leurs députés européens. En CM2 : l'euro devient la monnaie des banques le 1er janvier 1999 ; les pièces et billets circulent depuis le 1er janvier 2002 ; la zone euro compte vingt et un pays depuis 2026 ; le Parlement est élu au suffrage universel depuis 1979.",
+     "indices": {
+      "cm1": [
+       "L'euro n'est pas partout.",
+       "Tous les pays n'ont pas l'euro.",
+       "Les députés sont élus par les citoyens."
+      ],
+      "cm2": [
+       "1999 : monnaie des banques.",
+       "2002 : pièces et billets.",
+       "Vingt et un pays depuis 2026."
+      ]
+     },
+     "cm1": {
+      "affirmations": [
+       {
+        "txt": "L'euro est la monnaie de plusieurs pays d'Europe.",
+        "vrai": true,
+        "explication": "C'est la monnaie unique de la zone euro."
+       },
+       {
+        "txt": "Tous les pays de l'Union utilisent l'euro.",
+        "vrai": false,
+        "explication": "Certains gardent leur propre monnaie."
+       },
+       {
+        "txt": "Les citoyens européens élisent leurs députés.",
+        "vrai": true,
+        "explication": "Au Parlement européen."
+       }
+      ]
+     },
+     "cm2": {
+      "affirmations": [
+       {
+        "txt": "L'euro devient la monnaie des banques le 1er janvier 1999.",
+        "vrai": true,
+        "explication": "D'abord sans pièces ni billets."
+       },
+       {
+        "txt": "Les pièces et les billets en euros circulent depuis le 1er janvier 2002.",
+        "vrai": true,
+        "explication": "Dans douze pays au départ."
+       },
+       {
+        "txt": "Le Parlement européen est élu au suffrage universel depuis 1979.",
+        "vrai": true,
+        "explication": "Par les citoyens européens."
+       },
+       {
+        "txt": "Depuis 2026, la zone euro compte vingt et un pays.",
+        "vrai": true,
+        "explication": "Avec l'entrée de la Bulgarie le 1er janvier 2026."
+       },
+       {
+        "txt": "La Commission européenne réunit les ministres des États.",
+        "vrai": false,
+        "explication": "C'est le rôle du Conseil de l'Union européenne."
+       }
+      ]
+     },
+     "lecon": "institutions"
+    },
+    {
+     "id": "4-4",
+     "titre": "Le code des archives",
+     "type": "code",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Le tiroir des archives s'ouvre avec trois nombres. Marc a laissé un indice : « L'année du traité de Paris qui crée la CECA, l'année des traités de Rome, puis l'année où les billets en euros sont mis en circulation. » Trouve les trois nombres.",
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; France Diplomatie, « La Communauté européenne du charbon et de l'acier » ; BnF, « Passerelles » ; Banque centrale européenne (BCE) ; Banque de France",
+     "correction": "Le traité de Paris crée la CECA en 1951 ; les traités de Rome sont signés en 1957 ; les billets en euros sont mis en circulation le 1er janvier 2002. Le code est donc 1951, 1957, 2002.",
+     "indices": {
+      "cm2": [
+       "Le traité de Paris date de 1951.",
+       "Les traités de Rome datent de 1957.",
+       "Les billets en euros : 2002."
+      ]
+     },
+     "commun": {
+      "champs": [
+       {
+        "libelle": "Année du traité de Paris (CECA)",
+        "valeur": "1951",
+        "longueur": 4
+       },
+       {
+        "libelle": "Année des traités de Rome",
+        "valeur": "1957",
+        "longueur": 4
+       },
+       {
+        "libelle": "Année des billets en euros",
+        "valeur": "2002",
+        "longueur": 4
+       }
+      ]
+     },
+     "lecon": "institutions"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "titre": "Salle n°5, vivre en Europe — Les symboles et la devise",
+   "enigmes": [
+    {
+     "id": "5-1",
+     "titre": "Les symboles de l'Europe",
+     "type": "association",
+     "consigne": {
+      "cm1": "Sofia, étudiante Erasmus, présente les symboles de l'Europe. Relie chaque symbole à ce qu'il est.",
+      "cm2": "Sofia prépare une affiche des symboles de l'Union. Relie chaque symbole à sa signification."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Europa.eu, « L'UE pour les enfants » ; Union européenne (symboles)",
+     "correction": "Le drapeau porte douze étoiles d'or sur fond bleu ; l'hymne est l'« Ode à la joie » de Beethoven ; le 9 mai est la Journée de l'Europe ; la devise est « Unie dans la diversité ». En CM2 : ces symboles rappellent l'unité des Européens malgré leurs différences.",
+     "indices": {
+      "cm1": [
+       "Le drapeau a des étoiles.",
+       "L'hymne est une musique.",
+       "Le 9 mai : la journée de l'Europe."
+      ],
+      "cm2": [
+       "Douze étoiles sur fond bleu.",
+       "L'« Ode à la joie » est de Beethoven.",
+       "La devise : « Unie dans la diversité »."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "le drapeau",
+        "d": "douze étoiles d'or sur fond bleu"
+       },
+       {
+        "g": "l'hymne",
+        "d": "l'« Ode à la joie » de Beethoven"
+       },
+       {
+        "g": "le 9 mai",
+        "d": "la Journée de l'Europe"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "le drapeau",
+        "d": "douze étoiles d'or sur fond bleu"
+       },
+       {
+        "g": "l'hymne",
+        "d": "l'« Ode à la joie » de Beethoven"
+       },
+       {
+        "g": "le 9 mai",
+        "d": "la Journée de l'Europe, en souvenir de Schuman"
+       },
+       {
+        "g": "la devise",
+        "d": "« Unie dans la diversité »"
+       }
+      ]
+     },
+     "lecon": "citoyen"
+    },
+    {
+     "id": "5-2",
+     "titre": "Ce que change l'Europe pour les enfants",
+     "type": "tri",
+     "consigne": {
+      "cm1": "Sofia demande ce que l'Union européenne change pour vous. Range chaque carte : « Ce que l'Europe permet » ou « Ce qui ne dépend pas de l'Europe » ?",
+      "cm2": "Sofia prépare deux panneaux pour une journée des écoles. Range chaque carte."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Europa.eu, « L'UE pour les enfants » ; Union européenne (symboles)",
+     "correction": "L'Europe permet de voyager librement, d'étudier avec Erasmus+, de travailler avec eTwinning et de faire respecter des règles communes. La cantine de l'école et les horaires de classe dépendent de chaque pays. En CM2 : l'espace Schengen supprime les contrôles aux frontières intérieures.",
+     "indices": {
+      "cm1": [
+       "Voyager sans frontière : c'est l'Europe.",
+       "Erasmus+ : c'est l'Europe.",
+       "La cantine : c'est chaque pays."
+      ],
+      "cm2": [
+       "L'espace Schengen est européen.",
+       "eTwinning relie les classes européennes.",
+       "Les horaires de classe sont nationaux."
+      ]
+     },
+     "cm1": {
+      "colonnes": [
+       {
+        "id": "ue",
+        "titre": "Ce que l'Europe permet"
+       },
+       {
+        "id": "pays",
+        "titre": "Ce qui dépend de chaque pays"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "voyager librement entre les pays",
+        "col": "ue"
+       },
+       {
+        "txt": "partir étudier avec Erasmus+",
+        "col": "ue"
+       },
+       {
+        "txt": "le menu de la cantine",
+        "col": "pays"
+       },
+       {
+        "txt": "les horaires de la classe",
+        "col": "pays"
+       }
+      ]
+     },
+     "cm2": {
+      "colonnes": [
+       {
+        "id": "ue",
+        "titre": "Ce que l'Europe permet"
+       },
+       {
+        "id": "pays",
+        "titre": "Ce qui dépend de chaque pays"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "circuler sans contrôle dans l'espace Schengen",
+        "col": "ue"
+       },
+       {
+        "txt": "étudier dans un autre pays avec Erasmus+",
+        "col": "ue"
+       },
+       {
+        "txt": "travailler avec une classe européenne sur eTwinning",
+        "col": "ue"
+       },
+       {
+        "txt": "le menu de la cantine",
+        "col": "pays"
+       },
+       {
+        "txt": "les horaires de la classe",
+        "col": "pays"
+       },
+       {
+        "txt": "le choix des manuels scolaires",
+        "col": "pays"
+       }
+      ]
+     },
+     "lecon": "citoyen"
+    },
+    {
+     "id": "5-3",
+     "titre": "Voyager et étudier en Europe",
+     "type": "vraifaux",
+     "consigne": {
+      "cm1": "Sofia raconte son année d'études à l'étranger. Pour chaque phrase, choisis vrai ou faux.",
+      "cm2": "Sofia vérifie ce que l'on raconte sur la vie des Européens. Pour chaque phrase, choisis vrai ou faux."
+     },
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Europa.eu, « L'UE pour les enfants » ; Union européenne (symboles)",
+     "correction": "Dans l'espace Schengen, on circule sans contrôle aux frontières. Erasmus+ permet d'étudier dans un autre pays ; eTwinning relie les classes. En CM2 : l'Union européenne compte vingt-sept pays, unis dans leur diversité.",
+     "indices": {
+      "cm1": [
+       "Schengen : sans frontière.",
+       "Erasmus+ : étudier ailleurs.",
+       "eTwinning : relier les classes."
+      ],
+      "cm2": [
+       "Vingt-sept pays.",
+       "La devise : « Unie dans la diversité ».",
+       "eTwinning se fait par internet."
+      ]
+     },
+     "cm1": {
+      "affirmations": [
+       {
+        "txt": "Dans l'espace Schengen, on circule sans contrôle aux frontières.",
+        "vrai": true,
+        "explication": "Entre les pays membres."
+       },
+       {
+        "txt": "Le programme Erasmus+ permet d'étudier dans un autre pays.",
+        "vrai": true,
+        "explication": "Pour les étudiants et les jeunes."
+       },
+       {
+        "txt": "eTwinning relie les classes des différents pays.",
+        "vrai": true,
+        "explication": "Pour travailler ensemble par internet."
+       }
+      ]
+     },
+     "cm2": {
+      "affirmations": [
+       {
+        "txt": "L'Union européenne compte vingt-sept pays.",
+        "vrai": true,
+        "explication": "Depuis le Brexit, en 2020."
+       },
+       {
+        "txt": "La devise de l'Union est « Unie dans la diversité ».",
+        "vrai": true,
+        "explication": "Unis malgré nos différences."
+       },
+       {
+        "txt": "eTwinning permet de voyager sans passeport.",
+        "vrai": false,
+        "explication": "Il relie les classes par internet."
+       },
+       {
+        "txt": "Erasmus+ s'adresse seulement aux adultes.",
+        "vrai": false,
+        "explication": "Aux étudiants et aux jeunes, y compris en formation."
+       },
+       {
+        "txt": "L'hymne européen est l'« Ode à la joie » de Beethoven.",
+        "vrai": true,
+        "explication": "Sans paroles officielles."
+       }
+      ]
+     },
+     "lecon": "citoyen"
+    },
+    {
+     "id": "5-4",
+     "titre": "La devise retrouvée",
+     "type": "qcm",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Le traité peut enfin être signé. Sofia pose les dernières questions, et il faut retrouver la devise de l'Europe, le sixième nom à écrire au bas du texte. Réponds.",
+     "source": "Programme d'histoire du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), la construction européenne ; progression de l'enseignant : thème 7, année B, période 5 ; Europa.eu, « L'UE pour les enfants » ; Union européenne (symboles)",
+     "correction": "La devise de l'Union européenne est « Unie dans la diversité ». Le drapeau porte douze étoiles d'or ; l'hymne est l'« Ode à la joie » ; la Journée de l'Europe est le 9 mai. L'Union compte vingt-sept États membres, unis dans leur diversité.",
+     "indices": {
+      "cm2": [
+       "Douze étoiles sur le drapeau.",
+       "La devise : « Unie dans la diversité ».",
+       "Vingt-sept pays unis."
+      ]
+     },
+     "commun": {
+      "questions": [
+       {
+        "q": "Quelle est la devise de l'Union européenne ?",
+        "options": [
+         "« Unie dans la diversité »",
+         "« Liberté, égalité, fraternité »",
+         "« Plus vite, plus haut, plus fort »",
+         "« L'Europe d'abord »"
+        ],
+        "bonne": 0,
+        "explication": "Elle exprime l'unité des Européens malgré leurs différences."
+       },
+       {
+        "q": "Combien d'étoiles porte le drapeau européen ?",
+        "options": [
+         "six",
+         "dix",
+         "douze",
+         "vingt-sept"
+        ],
+        "bonne": 2,
+        "explication": "Un nombre qui symbolise la perfection et l'unité, pas le nombre de pays."
+       },
+       {
+        "q": "Quel est l'hymne de l'Europe ?",
+        "options": [
+         "la Marseillaise",
+         "l'« Ode à la joie » de Beethoven",
+         "un chant de Noël",
+         "une chanson moderne"
+        ],
+        "bonne": 1,
+        "explication": "Tirée de la Neuvième Symphonie."
+       },
+       {
+        "q": "Combien d'États l'Union compte-t-elle aujourd'hui ?",
+        "options": [
+         "vingt",
+         "vingt-sept",
+         "vingt-huit",
+         "trente"
+        ],
+        "bonne": 1,
+        "explication": "Depuis le départ du Royaume-Uni."
+       }
+      ]
+     },
+     "lecon": "citoyen"
+    }
+   ]
+  }
+ ]
+}

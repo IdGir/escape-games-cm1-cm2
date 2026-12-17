@@ -142,6 +142,10 @@ var LSU = {
   },
   "station-meteo": {
    "thermometre": ["sc-outils", "="], "vent": ["sc-outils", "="], "pluie": ["sc-outils", "="], "releves": ["sc-langages", "="], "bulletin": ["sc-terre", "~"]
+  },
+  "europe": {
+   "reconstruction": ["hg-guerres", "="], "ceca": ["hg-guerres", "="], "cee": ["hg-guerres", "="],
+   "institutions": ["hg-guerres", "="], "citoyen": ["hg-guerres", "="]
   }
  }
 };
