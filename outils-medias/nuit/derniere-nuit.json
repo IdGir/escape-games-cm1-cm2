@@ -1,22 +1,38 @@
 {
-  "date": "2026-12-15",
-  "debut": "2026-12-15T23:00:02",
+  "date": "2026-12-17",
+  "debut": "2026-12-17T23:00:02",
   "jeux": {
+    "age-industriel": {
+      "images": [
+        "decor-exposition",
+        "decor-filature",
+        "decor-forge",
+        "decor-magasin",
+        "decor-mine",
+        "portrait-augustin",
+        "portrait-celeste",
+        "portrait-emile",
+        "portrait-joseph",
+        "portrait-marie"
+      ],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": [
+        "video-transition-e1 : délai dépassé",
+        "video-transition-e2 : 00:02:11 agnes : HTTP 503, nouvel essai dans 60 s\n✖ HTTP 503 : {\"code\":\"video_queue_full\",\"message\":\"video queue is full, please retry later (request id: 20261217230313296482347iNy1AZ4I)\",\"data\":null}"
+      ]
+    },
     "melanges": {
       "images": [],
       "videos": [],
       "voix": "ok",
-      "erreurs": [
-        "video-transition-e5 : délai dépassé"
-      ]
+      "erreurs": []
     },
     "chateau-fort": {
       "images": [],
       "videos": [],
       "voix": "ok",
-      "erreurs": [
-        "video-transition-e2 : délai dépassé"
-      ]
+      "erreurs": []
     },
     "renaissance": {
       "images": [],
@@ -72,18 +88,23 @@
       "voix": "ok",
       "erreurs": []
     },
-    "age-industriel": {
+    "europe": {
       "images": [],
       "videos": [],
       "voix": "ok",
       "erreurs": []
     }
   },
-  "images": 0,
+  "images": 10,
   "videos": 0,
   "refus": 2,
   "arret": "arrêt de la partie Agnes après 2 refus (clé, quota ou panne : voir les erreurs)",
   "reste": {
+    "age-industriel": {
+      "images": 0,
+      "videos": 5,
+      "voix": false
+    },
     "melanges": {
       "images": 0,
       "videos": 1,
@@ -139,12 +160,12 @@
       "videos": 5,
       "voix": false
     },
-    "age-industriel": {
-      "images": 10,
+    "europe": {
+      "images": 11,
       "videos": 5,
       "voix": false
     }
   },
-  "fin": "2026-12-16T00:02:31",
-  "duree_min": 62.5
+  "fin": "2026-12-18T00:06:03",
+  "duree_min": 66.0
 }
