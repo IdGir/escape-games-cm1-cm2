@@ -2,17 +2,17 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-17T21:20",
+"genere": "2026-12-17T22:09",
 "totaux": {
-"jeux": 27,
+"jeux": 28,
 "finis": 11,
 "sensibles": 4,
-"images": 43,
-"videos": 55,
-"sans_voix": 0,
+"images": 54,
+"videos": 60,
+"sans_voix": 1,
 "a_verifier": 7,
 "sans_credit": 27,
-"en_cours": 16
+"en_cours": 17
 },
 "jeux": [
 {
@@ -694,6 +694,48 @@ var PRODUCTION = {
 "manque": [
 "10 images",
 "5 vidéos",
+"évaluations",
+"affiche",
+"bande-annonce",
+"carte de l'accueil « médias en attente »"
+]
+},
+{
+"id": "europe",
+"num": "22",
+"titre": "Le Traité perdu de Rome",
+"icone": "🇪🇺",
+"matiere": "Histoire",
+"annee": "B",
+"dossier": "europe",
+"immersif": "immersifs/europe",
+"grades": 5,
+"medias": {
+"attendus": 16,
+"images": 11,
+"videos": 5,
+"exemples": [
+"assets/images/decors/reconstruction.webp",
+"assets/videos/transition-e1.mp4",
+"assets/images/decors/ceca.webp",
+"assets/videos/transition-e2.mp4",
+"assets/images/decors/cee.webp"
+]
+},
+"voix": 0,
+"lecons": "europe/lecons-imprimables.html",
+"evaluations": "",
+"affiche": "",
+"bande_annonce": "",
+"a_verifier": 0,
+"points": [],
+"sans_credit": 0,
+"sensible": "",
+"etat": "en-cours",
+"manque": [
+"11 images",
+"5 vidéos",
+"voix",
 "évaluations",
 "affiche",
 "bande-annonce",
