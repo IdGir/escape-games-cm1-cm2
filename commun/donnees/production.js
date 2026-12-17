@@ -2,7 +2,7 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-17T22:09",
+"genere": "2026-12-17T22:44",
 "totaux": {
 "jeux": 28,
 "finis": 11,

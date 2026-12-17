@@ -1,5 +1,7 @@
 # À vérifier — Le Traité perdu de Rome (jeu n°22)
 
+> **Relecture sceptique (audit) du 17/12/2026** : les 11 points ci-dessous ont été revérifiés un à un — dates, chiffres, noms, définitions (CECA, CEE, UE, euro, institutions, traités). Aucune erreur factuelle trouvée. Faits sensibles reconfirmés en ligne : zone euro à 21 pays (Bulgarie, 1er janvier 2026 — BCE), 27 États membres, Brexit le 31 janvier 2020. Aucune personne réelle ne parle (6 personnages fictifs ; Schuman et Monnet cités mais jamais locuteurs) ; aucune donnée d'élève. Tests verts : `test-coherence.js`, `test-pages.js`, `test-immersif.js` (europe), `verifier-a-verifier.js` (0 point ouvert pour europe).
+
 Faits vérifiés en ligne le 17/12/2026, sources officielles datées :
 
 1. ✅ **Déclaration Schuman** (9 mai 1950) : Robert Schuman, ministre français des Affaires étrangères, propose le 9 mai 1950 de mettre en commun le charbon et l'acier ; projet préparé par Jean Monnet ; le 9 mai est devenu la Journée de l'Europe. Source : [Conseil de l'UE — « La déclaration Schuman »](https://www.consilium.europa.eu/fr/schuman-declaration/) ; [Commission européenne — Robert Schuman](https://europa.eu/european-union/sites/europaeu/files/robert_schuman_fr.pdf).
