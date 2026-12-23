@@ -2,17 +2,17 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-17T22:44",
+"genere": "2026-12-23T19:30",
 "totaux": {
-"jeux": 28,
+"jeux": 29,
 "finis": 11,
 "sensibles": 4,
-"images": 54,
-"videos": 60,
-"sans_voix": 1,
+"images": 55,
+"videos": 59,
+"sans_voix": 0,
 "a_verifier": 7,
 "sans_credit": 27,
-"en_cours": 17
+"en_cours": 18
 },
 "jeux": [
 {
@@ -56,9 +56,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 4,
+"videos": 3,
 "exemples": [
-"assets/videos/transition-e2.mp4",
 "assets/videos/transition-e3.mp4",
 "assets/videos/transition-e4.mp4",
 "assets/videos/transition-e5.mp4"
@@ -75,7 +74,7 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"4 vidéos"
+"3 vidéos"
 ]
 },
 {
@@ -671,15 +670,9 @@ var PRODUCTION = {
 "grades": 5,
 "medias": {
 "attendus": 15,
-"images": 10,
-"videos": 5,
-"exemples": [
-"assets/images/decors/forge.webp",
-"assets/videos/transition-e1.mp4",
-"assets/images/decors/mine.webp",
-"assets/videos/transition-e2.mp4",
-"assets/images/decors/filature.webp"
-]
+"images": 0,
+"videos": 0,
+"exemples": []
 },
 "voix": 48,
 "lecons": "immersifs/age-industriel/lecons-imprimables.html",
@@ -692,8 +685,6 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"10 images",
-"5 vidéos",
 "évaluations",
 "affiche",
 "bande-annonce",
@@ -722,7 +713,7 @@ var PRODUCTION = {
 "assets/images/decors/cee.webp"
 ]
 },
-"voix": 0,
+"voix": 48,
 "lecons": "europe/lecons-imprimables.html",
 "evaluations": "",
 "affiche": "",
@@ -735,7 +726,6 @@ var PRODUCTION = {
 "manque": [
 "11 images",
 "5 vidéos",
-"voix",
 "évaluations",
 "affiche",
 "bande-annonce",
@@ -817,6 +807,47 @@ var PRODUCTION = {
 "manque": [
 "10 images",
 "5 vidéos",
+"affiche",
+"bande-annonce",
+"carte de l'accueil « médias en attente »"
+]
+},
+{
+"id": "cerveau",
+"num": "25",
+"titre": "Le Labo des illusions",
+"icone": "🧠",
+"matiere": "Sciences",
+"annee": "B",
+"dossier": "cerveau",
+"immersif": "immersifs/cerveau",
+"grades": 5,
+"medias": {
+"attendus": 16,
+"images": 11,
+"videos": 5,
+"exemples": [
+"assets/images/decors/anatomie.webp",
+"assets/videos/transition-e1.mp4",
+"assets/images/decors/sens.webp",
+"assets/videos/transition-e2.mp4",
+"assets/images/decors/illusions.webp"
+]
+},
+"voix": 48,
+"lecons": "cerveau/lecons-imprimables.html",
+"evaluations": "",
+"affiche": "",
+"bande_annonce": "",
+"a_verifier": 0,
+"points": [],
+"sans_credit": 0,
+"sensible": "",
+"etat": "en-cours",
+"manque": [
+"11 images",
+"5 vidéos",
+"évaluations",
 "affiche",
 "bande-annonce",
 "carte de l'accueil « médias en attente »"
