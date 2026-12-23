@@ -18,3 +18,7 @@ Chaque média déposé avec importer-image.py ajoute une ligne : fichier · sour
 - `assets/images/personnages/joseph.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-17
 - `assets/images/personnages/marie.webp` · Agnes AI (génération de nuit) · Image générée par IA · 2026-12-17
 - `assets/videos/transition-e1.mp4` · Wan 2.2 TI2V-5B (Colab L4) · Vidéo générée par IA (Apache 2.0) · 2026-12-19
+- `assets/videos/transition-e2.mp4` · Wan 2.2 TI2V-5B (Colab L4, génération de nuit) · Vidéo générée par IA (Apache 2.0) · 2026-12-19
+- `assets/videos/transition-e3.mp4` · Wan 2.2 TI2V-5B (Colab L4, génération de nuit) · Vidéo générée par IA (Apache 2.0) · 2026-12-19
+- `assets/videos/transition-e4.mp4` · Wan 2.2 TI2V-5B (Colab L4, génération de nuit) · Vidéo générée par IA (Apache 2.0) · 2026-12-19
+- `assets/videos/transition-e5.mp4` · Wan 2.2 TI2V-5B (Colab L4, génération de nuit) · Vidéo générée par IA (Apache 2.0) · 2026-12-19

@@ -274,6 +274,16 @@ var FAMILLES = {
     "institutions": "nommer l'euro et les institutions de l'Union, et dire que les citoyens élisent leurs députés européens",
     "citoyen": "reconnaître les symboles de l'Europe et dire ce qu'elle permet : voyager, étudier, échanger"
    }
+  },
+  "cerveau": {
+   "deroule": "Dans un laboratoire de sciences du cerveau imaginaire, le Labo des illusions, les élèves, apprentis neuroscientifiques, ont mené en équipe cinq expériences sur leur propre cerveau pour en ouvrir le coffre.",
+   "lecons": {
+    "organe": "situer le cerveau dans le crâne et citer plusieurs de ses fonctions : percevoir, bouger, parler, se souvenir",
+    "sens": "relier chaque sens à son organe et expliquer que le message va au cerveau par les nerfs",
+    "illusions": "expliquer qu'une illusion trompe tout le monde et qu'on la vérifie par une mesure",
+    "attention": "citer des stratégies pour se concentrer : savoir quoi faire, éloigner les écrans, une seule tâche à la fois",
+    "memoire": "citer des astuces pour retenir : se tester sans regarder, réviser plusieurs jours, bien dormir"
+   }
   }
  }
 };

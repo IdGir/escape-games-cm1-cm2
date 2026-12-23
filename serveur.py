@@ -1381,6 +1381,7 @@ def main():
     print("     Immersif n°18        →  http://{}:{}/immersifs/programmation-robot/".format(ip, PORT))
     print("     Immersif n°21        →  http://{}:{}/immersifs/age-industriel/".format(ip, PORT))
     print("     Immersif n°22        →  http://{}:{}/immersifs/europe/".format(ip, PORT))
+    print("     Immersif n°25        →  http://{}:{}/immersifs/cerveau/".format(ip, PORT))
     print()
     print("  👨‍🏫 TABLEAUX DE BORD ENSEIGNANT :")
     print("     http://127.0.0.1:{}/declaration/prof.html".format(PORT))

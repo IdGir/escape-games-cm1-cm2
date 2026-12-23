@@ -1,0 +1,94 @@
+{
+ "_commentaire": "Généré par outils-lecons/construire.py — ne pas modifier à la main : éditer outils-lecons/jeux/cerveau.py puis relancer.",
+ "jeu": {
+  "titre": "Le Labo des illusions",
+  "matiere": "Sciences",
+  "theme": "Le cerveau : un organe et ses fonctions, quelques mécanismes perceptifs, des stratégies d'attention et de mémorisation",
+  "couleur": "#4b3478",
+  "accent": "#d9a441",
+  "couleur_pale": "#ece6f3",
+  "accent_pale": "#f8efdc"
+ },
+ "lecons": {
+  "organe": {
+   "competence": "Localiser le cerveau et l'identifier comme un organe impliqué dans différentes fonctions (perception sensorielle, commande motrice, langage, apprentissage et mémorisation, émotions, rêves).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "La tête vue de profil"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Le cerveau sert à presque tout",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 203\" role=\"img\" aria-label=\"Tableau : les fonctions du cerveau\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#4b3478\"/><text x=\"77.1\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Fonction du cerveau</text><text x=\"257.1\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Exemple</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >percevoir</text><text x=\"159.3\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >je vois un arc-en-ciel, j'entends la sonnerie</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >commander les mouvements</text><text x=\"159.3\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >je lance un ballon</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >parler</text><text x=\"159.3\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >je raconte une histoire</text><rect x=\"0.5\" y=\"114.2\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >apprendre et se souvenir</text><text x=\"159.3\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >je me rappelle mon anniversaire</text><text x=\"5.0\" y=\"159.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >ressentir des émotions</text><text x=\"159.3\" y=\"159.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >j'ai peur devant un film</text><rect x=\"0.5\" y=\"172.3\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"188.6\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >rêver</text><text x=\"159.3\" y=\"188.6\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >je vois des images en dormant</text><line x1=\"154.3\" y1=\"0\" x2=\"154.3\" y2=\"202.4\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"202.4\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Source : programme de sciences et technologie du cycle 3 (2026) ; Institut du Cerveau."
+    }
+   ]
+  },
+  "sens": {
+   "competence": "Comprendre quelques mécanismes perceptifs : les organes des sens captent, le message nerveux va au cerveau, le cerveau perçoit et commande une réponse.",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Du stimulus à la réponse"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Cinq sens, cinq organes",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 174\" role=\"img\" aria-label=\"Tableau : les cinq sens\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#4b3478\"/><text x=\"47.6\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Sens</text><text x=\"142.9\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Organe</text><text x=\"275.3\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Ce que captent ses récepteurs</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >la vue</text><text x=\"100.3\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >l'œil</text><text x=\"195.6\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >la lumière</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >l'ouïe</text><text x=\"100.3\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >l'oreille</text><text x=\"195.6\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >les sons</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >le toucher</text><text x=\"100.3\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >la peau</text><text x=\"195.6\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >le contact, le chaud, le froid</text><rect x=\"0.5\" y=\"114.2\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >le goût</text><text x=\"100.3\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >la langue</text><text x=\"195.6\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >les saveurs</text><text x=\"5.0\" y=\"159.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >l'odorat</text><text x=\"100.3\" y=\"159.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >le nez</text><text x=\"195.6\" y=\"159.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >les odeurs</text><line x1=\"95.3\" y1=\"0\" x2=\"95.3\" y2=\"173.3\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><line x1=\"190.6\" y1=\"0\" x2=\"190.6\" y2=\"173.3\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"173.3\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Source : Institut du Cerveau, « À la découverte du cerveau »."
+    }
+   ]
+  },
+  "illusions": {
+   "competence": "Comprendre quelques mécanismes perceptifs : la perception peut différer de la réalité physique ; vérifier par la mesure.",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Deux traits de même longueur"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Perception ou mesure ?",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 116\" role=\"img\" aria-label=\"Tableau : perception et mesure\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#4b3478\"/><text x=\"90.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Ce que je perçois</text><text x=\"270.0\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Ce que je mesure</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >le trait A paraît plus long que le trait B</text><text x=\"185.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >la règle indique la même longueur</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >l'eau tiède paraît chaude à une main, froide à l'autre</text><text x=\"185.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >le thermomètre indique une seule température</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >au cinéma, les personnages bougent</text><text x=\"185.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >le film est une suite d'images fixes</text><line x1=\"180.0\" y1=\"0\" x2=\"180.0\" y2=\"115.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"115.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Source : Fondation La main à la pâte, « Les écrans, le cerveau… et l'enfant »."
+    }
+   ]
+  },
+  "attention": {
+   "competence": "Déterminer des stratégies pour focaliser son attention sur une tâche identifiée.",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "L'attention, comme un projecteur"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Étapes",
+     "titre": "Bien se concentrer",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 251\" role=\"img\" aria-label=\"Étapes : mes stratégies pour me concentrer\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10z\" fill=\"#6b7580\"/></marker></defs><rect x=\"2\" y=\"2.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#4b3478\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"2.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#4b3478\"/><text x=\"17.6\" y=\"30.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >1</text><text x=\"41.1\" y=\"21.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#4b3478\" font-weight=\"700\" >Avant</text><text x=\"41.1\" y=\"38.2\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >je sais précisément ce que je dois faire</text><line x1=\"180.0\" y1=\"49.8\" x2=\"180.0\" y2=\"65.7\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"68.7\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#4b3478\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"68.7\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#4b3478\"/><text x=\"17.6\" y=\"97.4\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >2</text><text x=\"41.1\" y=\"87.8\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#4b3478\" font-weight=\"700\" >Avant</text><text x=\"41.1\" y=\"104.8\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >je range mon bureau, j'éteins l'écran</text><line x1=\"180.0\" y1=\"116.5\" x2=\"180.0\" y2=\"132.3\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"135.3\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#4b3478\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"135.3\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#4b3478\"/><text x=\"17.6\" y=\"164.1\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >3</text><text x=\"41.1\" y=\"154.5\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#4b3478\" font-weight=\"700\" >Pendant</text><text x=\"41.1\" y=\"171.5\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >je fais une seule tâche à la fois</text><line x1=\"180.0\" y1=\"183.1\" x2=\"180.0\" y2=\"199.0\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"202.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#4b3478\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"202.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#4b3478\"/><text x=\"17.6\" y=\"230.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >4</text><text x=\"41.1\" y=\"221.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#4b3478\" font-weight=\"700\" >Pendant</text><text x=\"41.1\" y=\"238.1\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >si je suis distrait, je reviens à ma tâche</text></svg>",
+     "legende": "Source : Fondation La main à la pâte, « L'attention et ses limites »."
+    }
+   ]
+  },
+  "memoire": {
+   "competence": "Déterminer des stratégies pour mémoriser une information (mémoire à court terme et à long terme).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Le chemin d'une information dans la mémoire"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Étapes",
+     "titre": "Ma méthode pour retenir",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 251\" role=\"img\" aria-label=\"Étapes : apprendre une leçon et la garder\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10z\" fill=\"#6b7580\"/></marker></defs><rect x=\"2\" y=\"2.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#4b3478\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"2.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#4b3478\"/><text x=\"17.6\" y=\"30.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >1</text><text x=\"41.1\" y=\"21.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#4b3478\" font-weight=\"700\" >En classe</text><text x=\"41.1\" y=\"38.2\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >je fais attention, je comprends</text><line x1=\"180.0\" y1=\"49.8\" x2=\"180.0\" y2=\"65.7\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"68.7\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#4b3478\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"68.7\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#4b3478\"/><text x=\"17.6\" y=\"97.4\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >2</text><text x=\"41.1\" y=\"87.8\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#4b3478\" font-weight=\"700\" >Le soir</text><text x=\"41.1\" y=\"104.8\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >je me teste sans regarder</text><line x1=\"180.0\" y1=\"116.5\" x2=\"180.0\" y2=\"132.3\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"135.3\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#4b3478\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"135.3\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#4b3478\"/><text x=\"17.6\" y=\"164.1\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >3</text><text x=\"41.1\" y=\"154.5\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#4b3478\" font-weight=\"700\" >La nuit</text><text x=\"41.1\" y=\"171.5\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >je dors : mon cerveau consolide</text><line x1=\"180.0\" y1=\"183.1\" x2=\"180.0\" y2=\"199.0\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"202.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#4b3478\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"202.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#4b3478\"/><text x=\"17.6\" y=\"230.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >4</text><text x=\"41.1\" y=\"221.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#4b3478\" font-weight=\"700\" >Plus tard</text><text x=\"41.1\" y=\"238.1\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >je me teste de nouveau, quelques jours après</text></svg>",
+     "legende": "Source : S. Dehaene, Collège de France (les quatre piliers de l'apprentissage)."
+    }
+   ]
+  }
+ }
+}

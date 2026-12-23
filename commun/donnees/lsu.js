@@ -146,6 +146,10 @@ var LSU = {
   "europe": {
    "reconstruction": ["hg-guerres", "="], "ceca": ["hg-guerres", "="], "cee": ["hg-guerres", "="],
    "institutions": ["hg-guerres", "="], "citoyen": ["hg-guerres", "="]
+  },
+  "cerveau": {
+   "organe": ["sc-vivant", "="], "sens": ["sc-vivant", "="], "illusions": ["sc-vivant", "~"],
+   "attention": ["sc-outils", "~"], "memoire": ["sc-outils", "~"]
   }
  }
 };

@@ -608,13 +608,16 @@ var CATALOGUE = {
     "P5"
    ],
    "competences": "Le cerveau ; mécanismes perceptifs ; stratégies d'attention et de mémorisation.",
-   "dossier": null,
+   "dossier": "cerveau",
+   "immersif": "immersifs/cerveau",
+   "classique": false,
    "icone": "🧠",
    "couleurs": [
-    "#2b5d6b",
-    "#7fb3c8"
+    "#4b3478",
+    "#d9a441"
    ],
-   "resume": "",
+   "resume": "Le Labo des illusions ferme ses portes ce soir : pour en sortir, les élèves, apprentis neuroscientifiques, mènent cinq expériences sur leur propre cerveau — l'organe, les sens, les illusions, l'attention et la mémoire — et repartent avec des stratégies pour se concentrer et retenir.",
+   "medias_en_attente": true,
    "prompt": "25-cerveau.md",
    "programme": [
     "st2026"

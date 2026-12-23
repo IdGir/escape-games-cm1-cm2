@@ -1,0 +1,1442 @@
+{
+ "metadata": {
+  "jeu": "Le Labo des illusions",
+  "version": 1,
+  "differenciation": "CM1 : 3 énigmes par salle (15 au total). CM2 : 4 énigmes par salle (20 au total). Le champ \"niveaux\" limite une énigme à un niveau ; les blocs \"cm1\" / \"cm2\" / \"commun\" portent les données. Repères simples en CM1 ; vocabulaire précis en CM2 (récepteurs, message nerveux, tache aveugle, mémoire à court et à long terme, consolidation).",
+  "types": [
+   "association",
+   "code",
+   "intrus",
+   "ordre",
+   "plan",
+   "qcm",
+   "tri",
+   "trous",
+   "vraifaux"
+  ],
+  "sources": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Institut du Cerveau, livrets « À la découverte du cerveau » (institutducerveau.org) ; Fondation La main à la pâte, « Les écrans, le cerveau… et l'enfant » (séquences « Une illusion de mouvement » et « Grand ou petit ? Une illusion de taille ») ; Fondation La main à la pâte, « Mon cerveau à l'écran, mon cerveau qui apprend » (« L'attention et ses limites ») et séquence « Attention, concentration et distraction » ; S. Dehaene, Collège de France, « Fondements cognitifs des apprentissages scolaires » (les quatre piliers de l'apprentissage : attention, engagement actif, retour d'information, consolidation) ; D. Simons et C. Chabris, « Gorillas in our midst » (1999), expérience du gorille invisible ; J. R. Stroop (1935), effet Stroop. Détail : README.md, section Sources.",
+  "vigilance": "Aucun contenu sur les troubles, les maladies ou les diagnostics ; on ne « teste » pas les élèves : on fait des expériences sur la perception, l'attention et la mémoire de chacun, sans comparer ni classer. Neuromythes présentés comme faux (10 % du cerveau) ; pas d'hémisphère « gauche » ou « droit », pas de « styles d'apprentissage ». Personnages inventés.",
+  "media": "Chaque énigme accepte un bloc \"media\" : {\"base\":\"e2-1\",\"legende\":\"…\",\"source\":\"…\"}. Le schéma de la tête, la chaîne de la perception, les traits à mesurer et les lignes à compter sont dessinés en SVG par script : ne jamais les remplacer par des images générées par IA."
+ },
+ "salles": [
+  {
+   "num": 1,
+   "titre": "Salle n°1, la salle d'anatomie — Le cerveau, un organe",
+   "enigmes": [
+    {
+     "id": "1-1",
+     "titre": "Le schéma de la tête",
+     "type": "plan",
+     "consigne": {
+      "cm1": "Le professeur Hugo a préparé un grand schéma de la tête vue de profil, mais les étiquettes sont tombées. Place chaque nom sur son repère : clique sur une étiquette, puis sur la case du repère.<svg viewBox='0 0 640 380' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"La tête vue de profil (schéma simplifié)\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='380' rx='12' fill='#f3f0f8'/><text x='320.0' y='24' text-anchor='middle' font-size='15' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>La tête vue de profil (schéma simplifié)</text><path d='M200,70 C150,90 140,150 150,190 L130,215 L150,225 L148,250 C150,270 175,280 205,282 L230,300 L232,360 L420,360 L410,300 C470,260 480,170 450,110 C420,60 300,40 200,70 z' fill='#f2d6c0' stroke='#b08a6e' stroke-width='2'/><path d='M190,150 C185,95 240,60 320,62 C400,64 455,110 450,180 C448,215 430,240 405,252 L380,252 C420,230 435,200 432,170 C430,110 380,82 320,82 C255,82 208,110 206,150 z' fill='#ece6d8' stroke='#8f8670' stroke-width='2'/><path d='M212,160 C205,110 255,88 318,88 C385,88 425,120 425,170 C425,195 410,212 388,215 C360,218 330,212 300,214 C265,216 220,205 212,160 z' fill='#e8b4c8' stroke='#9a5d78' stroke-width='2'/><path d='M250,120 C270,135 290,118 310,132' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M320,110 C340,128 360,112 380,130' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M240,170 C265,160 285,182 310,170' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M330,165 C350,180 375,160 400,175' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M280,195 C300,185 320,200 345,190' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M360,218 C385,214 412,218 418,236 C410,252 380,254 362,244 C352,236 352,224 360,218 z' fill='#d6a0b8' stroke='#9a5d78' stroke-width='2'/><line x1='366' y1='226' x2='410' y2='226' stroke='#9a5d78' stroke-width='1'/><line x1='366' y1='234' x2='410' y2='234' stroke='#9a5d78' stroke-width='1'/><line x1='366' y1='242' x2='410' y2='242' stroke='#9a5d78' stroke-width='1'/><path d='M345,226 C350,260 355,300 352,358 L368,358 C370,300 366,258 360,222 z' fill='#e0c46a' stroke='#8a7520' stroke-width='2'/><ellipse cx='176' cy='160' rx='14' ry='9' fill='#fff' stroke='#5a4a3a' stroke-width='2'/><circle cx='170' cy='160' r='5' fill='#3a6ea5'/><path d='M188,160 C205,158 220,152 232,150' fill='none' stroke='#8a7520' stroke-width='2' stroke-dasharray='4 3'/><circle cx='250' cy='62' r='14' fill='#5b3f8c' stroke='#fff' stroke-width='2'/><text x='250' y='67' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='300' cy='140' r='14' fill='#5b3f8c' stroke='#fff' stroke-width='2'/><text x='300' y='145' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='372' cy='318' r='14' fill='#5b3f8c' stroke='#fff' stroke-width='2'/><text x='372' y='323' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='188' cy='180' r='14' fill='#5b3f8c' stroke='#fff' stroke-width='2'/><text x='188' y='185' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><text x='320' y='374' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Les numéros repèrent les parties ; les couleurs ne sont pas nécessaires pour répondre.</text></svg>",
+      "cm2": "Le professeur Hugo vous confie le schéma de la tête vue de profil. Place chaque nom sur son repère. Attention : il y a des étiquettes en trop.<svg viewBox='0 0 640 380' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"La tête vue de profil (schéma simplifié)\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='380' rx='12' fill='#f3f0f8'/><text x='320.0' y='24' text-anchor='middle' font-size='15' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>La tête vue de profil (schéma simplifié)</text><path d='M200,70 C150,90 140,150 150,190 L130,215 L150,225 L148,250 C150,270 175,280 205,282 L230,300 L232,360 L420,360 L410,300 C470,260 480,170 450,110 C420,60 300,40 200,70 z' fill='#f2d6c0' stroke='#b08a6e' stroke-width='2'/><path d='M190,150 C185,95 240,60 320,62 C400,64 455,110 450,180 C448,215 430,240 405,252 L380,252 C420,230 435,200 432,170 C430,110 380,82 320,82 C255,82 208,110 206,150 z' fill='#ece6d8' stroke='#8f8670' stroke-width='2'/><path d='M212,160 C205,110 255,88 318,88 C385,88 425,120 425,170 C425,195 410,212 388,215 C360,218 330,212 300,214 C265,216 220,205 212,160 z' fill='#e8b4c8' stroke='#9a5d78' stroke-width='2'/><path d='M250,120 C270,135 290,118 310,132' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M320,110 C340,128 360,112 380,130' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M240,170 C265,160 285,182 310,170' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M330,165 C350,180 375,160 400,175' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M280,195 C300,185 320,200 345,190' fill='none' stroke='#9a5d78' stroke-width='2'/><path d='M360,218 C385,214 412,218 418,236 C410,252 380,254 362,244 C352,236 352,224 360,218 z' fill='#d6a0b8' stroke='#9a5d78' stroke-width='2'/><line x1='366' y1='226' x2='410' y2='226' stroke='#9a5d78' stroke-width='1'/><line x1='366' y1='234' x2='410' y2='234' stroke='#9a5d78' stroke-width='1'/><line x1='366' y1='242' x2='410' y2='242' stroke='#9a5d78' stroke-width='1'/><path d='M345,226 C350,260 355,300 352,358 L368,358 C370,300 366,258 360,222 z' fill='#e0c46a' stroke='#8a7520' stroke-width='2'/><ellipse cx='176' cy='160' rx='14' ry='9' fill='#fff' stroke='#5a4a3a' stroke-width='2'/><circle cx='170' cy='160' r='5' fill='#3a6ea5'/><path d='M188,160 C205,158 220,152 232,150' fill='none' stroke='#8a7520' stroke-width='2' stroke-dasharray='4 3'/><circle cx='250' cy='62' r='14' fill='#5b3f8c' stroke='#fff' stroke-width='2'/><text x='250' y='67' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><circle cx='300' cy='140' r='14' fill='#5b3f8c' stroke='#fff' stroke-width='2'/><text x='300' y='145' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><circle cx='372' cy='318' r='14' fill='#5b3f8c' stroke='#fff' stroke-width='2'/><text x='372' y='323' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><circle cx='188' cy='180' r='14' fill='#5b3f8c' stroke='#fff' stroke-width='2'/><text x='188' y='185' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><circle cx='392' cy='222' r='14' fill='#5b3f8c' stroke='#fff' stroke-width='2'/><text x='392' y='227' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><text x='320' y='374' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Les numéros repèrent les parties ; les couleurs ne sont pas nécessaires pour répondre.</text></svg>"
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Institut du Cerveau, livrets « À la découverte du cerveau » (institutducerveau.org)",
+     "correction": "Repère 1 : le crâne, l'os qui entoure et protège le cerveau. Repère 2 : le cerveau. Repère 3 : la moelle épinière, qui descend dans le dos et relie le cerveau au corps. Repère 4 : l'œil. En CM2, repère 5 : le cervelet, sous l'arrière du cerveau ; le cœur et l'estomac ne sont pas dans la tête.",
+     "indices": {
+      "cm1": [
+       "Le crâne est l'os tout autour.",
+       "La moelle épinière descend dans le cou.",
+       "L'œil est à l'avant du visage."
+      ],
+      "cm2": [
+       "Le cerveau est la grande masse plissée.",
+       "Le cervelet est petit, sous l'arrière du cerveau.",
+       "Deux étiquettes désignent des organes qui ne sont pas dans la tête."
+      ]
+     },
+     "cm1": {
+      "titre": "La tête vue de profil",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "le crâne"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "le cerveau"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "la moelle épinière"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "l'œil"
+       }
+      ],
+      "etiquettes": [
+       "le crâne",
+       "le cerveau",
+       "la moelle épinière",
+       "l'œil"
+      ]
+     },
+     "cm2": {
+      "titre": "La tête vue de profil",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "le crâne"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "le cerveau"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "la moelle épinière"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "l'œil"
+       },
+       {
+        "libelle": "Repère 5",
+        "reponse": "le cervelet"
+       }
+      ],
+      "etiquettes": [
+       "le crâne",
+       "le cerveau",
+       "la moelle épinière",
+       "l'œil",
+       "le cervelet",
+       "le cœur",
+       "l'estomac"
+      ]
+     },
+     "lecon": "organe"
+    },
+    {
+     "id": "1-2",
+     "titre": "Les fonctions du cerveau",
+     "type": "association",
+     "consigne": {
+      "cm1": "Sur le tableau du labo, Hugo a noté ce que fait le cerveau, avec des exemples. Relie chaque fonction à son exemple.",
+      "cm2": "Hugo complète son tableau des fonctions du cerveau. Relie chaque fonction à l'exemple qui lui correspond."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Institut du Cerveau, livrets « À la découverte du cerveau » (institutducerveau.org)",
+     "correction": "Le cerveau perçoit (je vois un arc-en-ciel), commande les mouvements (je lance un ballon) et garde des souvenirs (je me rappelle mon anniversaire). En CM2 : il permet aussi de parler (je raconte une histoire), de ressentir des émotions (j'ai peur devant un film) et de rêver (pendant le sommeil).",
+     "indices": {
+      "cm1": [
+       "Percevoir, c'est voir, entendre, sentir.",
+       "Bouger, c'est faire un mouvement.",
+       "Se souvenir, c'est la mémoire."
+      ],
+      "cm2": [
+       "Parler : utiliser des mots.",
+       "Une émotion : la peur, la joie.",
+       "Rêver se passe la nuit."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "percevoir",
+        "d": "je vois un arc-en-ciel"
+       },
+       {
+        "g": "bouger",
+        "d": "je lance un ballon"
+       },
+       {
+        "g": "se souvenir",
+        "d": "je me rappelle mon anniversaire"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "percevoir",
+        "d": "j'entends la sonnerie de l'école"
+       },
+       {
+        "g": "commander un mouvement",
+        "d": "je lance un ballon"
+       },
+       {
+        "g": "parler",
+        "d": "je raconte une histoire"
+       },
+       {
+        "g": "ressentir une émotion",
+        "d": "j'ai peur devant un film"
+       },
+       {
+        "g": "rêver",
+        "d": "je vois des images en dormant"
+       }
+      ]
+     },
+     "lecon": "organe"
+    },
+    {
+     "id": "1-3",
+     "titre": "Les idées reçues du labo",
+     "type": "vraifaux",
+     "consigne": {
+      "cm1": "Des visiteurs ont laissé des phrases sur le cerveau dans la boîte à idées. Pour chaque phrase, choisis vrai ou faux.",
+      "cm2": "Hugo veut chasser les idées fausses sur le cerveau. Pour chaque phrase, choisis vrai ou faux."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Institut du Cerveau, livrets « À la découverte du cerveau » (institutducerveau.org)",
+     "correction": "Le cerveau est dans la tête, protégé par le crâne ; il est formé de milliards de neurones. On utilise tout son cerveau : l'idée qu'on n'en utiliserait que 10 % est fausse. En CM2 : le cerveau pèse environ 1,3 kg chez l'adulte ; le cervelet aide à garder l'équilibre ; le casque protège la tête.",
+     "indices": {
+      "cm1": [
+       "Le crâne est un os.",
+       "Les neurones sont des cellules.",
+       "On utilise tout son cerveau."
+      ],
+      "cm2": [
+       "Environ 1,3 kg chez l'adulte.",
+       "Le cervelet : l'équilibre.",
+       "Plusieurs zones travaillent ensemble."
+      ]
+     },
+     "cm1": {
+      "affirmations": [
+       {
+        "txt": "Le cerveau est protégé par les os du crâne.",
+        "vrai": true,
+        "explication": "Il baigne aussi dans un liquide qui amortit les chocs."
+       },
+       {
+        "txt": "Le cerveau est formé de cellules appelées neurones.",
+        "vrai": true,
+        "explication": "Des milliards de neurones communiquent entre eux."
+       },
+       {
+        "txt": "On n'utilise que 10 % de son cerveau.",
+        "vrai": false,
+        "explication": "C'est une idée fausse : toutes les zones du cerveau servent."
+       }
+      ]
+     },
+     "cm2": {
+      "affirmations": [
+       {
+        "txt": "Chez l'adulte, le cerveau pèse environ 1,3 kilogramme.",
+        "vrai": true,
+        "explication": "Source : Institut du Cerveau."
+       },
+       {
+        "txt": "Le cervelet aide à garder l'équilibre.",
+        "vrai": true,
+        "explication": "Il coordonne aussi les mouvements."
+       },
+       {
+        "txt": "On n'utilise que 10 % de son cerveau.",
+        "vrai": false,
+        "explication": "Idée fausse : plusieurs zones travaillent ensemble pour presque chaque activité."
+       },
+       {
+        "txt": "Le cerveau est relié au corps par la moelle épinière et les nerfs.",
+        "vrai": true,
+        "explication": "Les messages circulent dans les deux sens."
+       },
+       {
+        "txt": "Porter un casque à vélo ne sert à rien pour le cerveau.",
+        "vrai": false,
+        "explication": "Le casque protège la tête en cas de chute."
+       }
+      ]
+     },
+     "lecon": "organe"
+    },
+    {
+     "id": "1-4",
+     "titre": "L'examen de l'apprenti",
+     "type": "qcm",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Avant d'ouvrir la porte de la salle suivante, Hugo vous fait passer l'examen des apprentis neuroscientifiques. Réponds.",
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Institut du Cerveau, livrets « À la découverte du cerveau » (institutducerveau.org)",
+     "correction": "Les neurones sont les cellules nerveuses du cerveau. La moelle épinière relie le cerveau au reste du corps. Le cerveau pèse environ 1,3 kg chez l'adulte. Le cervelet aide à garder l'équilibre.",
+     "indices": {
+      "cm2": [
+       "Les neurones sont des cellules.",
+       "La moelle épinière est dans le dos.",
+       "Le cervelet : l'équilibre."
+      ]
+     },
+     "commun": {
+      "questions": [
+       {
+        "q": "Comment s'appellent les cellules nerveuses du cerveau ?",
+        "options": [
+         "les globules",
+         "les neurones",
+         "les muscles",
+         "les os"
+        ],
+        "bonne": 1,
+        "explication": "Ils communiquent entre eux."
+       },
+       {
+        "q": "Qu'est-ce qui relie le cerveau au reste du corps ?",
+        "options": [
+         "l'estomac",
+         "le cœur",
+         "la moelle épinière et les nerfs",
+         "les poumons"
+        ],
+        "bonne": 2,
+        "explication": "Les messages y circulent."
+       },
+       {
+        "q": "Combien pèse environ le cerveau d'un adulte ?",
+        "options": [
+         "13 grammes",
+         "130 grammes",
+         "1,3 kilogramme",
+         "13 kilogrammes"
+        ],
+        "bonne": 2,
+        "explication": "À peu près le poids d'une grosse bouteille d'eau."
+       },
+       {
+        "q": "À quoi sert surtout le cervelet ?",
+        "options": [
+         "à garder l'équilibre",
+         "à digérer",
+         "à respirer",
+         "à voir les couleurs"
+        ],
+        "bonne": 0,
+        "explication": "Il coordonne aussi les mouvements."
+       }
+      ]
+     },
+     "lecon": "organe"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "titre": "Salle n°2, le labo des sens — Percevoir le monde",
+   "enigmes": [
+    {
+     "id": "2-1",
+     "titre": "Chaque sens son organe",
+     "type": "association",
+     "consigne": {
+      "cm1": "Nora, l'ingénieure du labo des sens, range ses boîtes d'expériences. Relie chaque sens à son organe.",
+      "cm2": "Nora prépare les stations d'expériences. Relie chaque organe des sens à ce que ses récepteurs captent."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Institut du Cerveau, livrets « À la découverte du cerveau » (institutducerveau.org)",
+     "correction": "La vue correspond à l'œil, l'ouïe à l'oreille, le toucher à la peau. En CM2 : les récepteurs de l'œil captent la lumière, ceux de l'oreille les sons, ceux de la peau le contact, ceux de la langue les saveurs et ceux du nez les odeurs.",
+     "indices": {
+      "cm1": [
+       "On voit avec les yeux.",
+       "L'ouïe sert à entendre.",
+       "On touche avec la peau."
+      ],
+      "cm2": [
+       "L'œil capte la lumière.",
+       "La langue capte les saveurs.",
+       "Le nez capte les odeurs."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "la vue",
+        "d": "l'œil"
+       },
+       {
+        "g": "l'ouïe",
+        "d": "l'oreille"
+       },
+       {
+        "g": "le toucher",
+        "d": "la peau"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "l'œil",
+        "d": "la lumière"
+       },
+       {
+        "g": "l'oreille",
+        "d": "les sons"
+       },
+       {
+        "g": "la peau",
+        "d": "le contact, le chaud, le froid"
+       },
+       {
+        "g": "la langue",
+        "d": "les saveurs"
+       },
+       {
+        "g": "le nez",
+        "d": "les odeurs"
+       }
+      ]
+     },
+     "lecon": "sens"
+    },
+    {
+     "id": "2-2",
+     "titre": "Le chemin du message",
+     "type": "ordre",
+     "consigne": {
+      "cm1": "Nora fait sonner une cloche, et vous levez la main. Remets dans l'ordre le chemin du message, du début à la fin.<svg viewBox='0 0 680 230' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Du stimulus à la réponse : le chemin d'un message\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='680' height='230' rx='12' fill='#f3f0f8'/><text x='340.0' y='24' text-anchor='middle' font-size='15' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Du stimulus à la réponse : le chemin d'un message</text><rect x='20' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='76' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1. Un stimulus</text><text x='76' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>la lumière, un son</text><line x1='134' y1='115' x2='150' y2='115' stroke='#5b3f8c' stroke-width='3'/><polygon points='150,115 140.8,118.9 140.8,111.1' fill='#5b3f8c'/><rect x='152' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='208' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2. Un organe des sens</text><text x='208' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>l'œil, l'oreille</text><line x1='266' y1='115' x2='282' y2='115' stroke='#5b3f8c' stroke-width='3'/><polygon points='282,115 272.8,118.9 272.8,111.1' fill='#5b3f8c'/><rect x='284' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='340' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3. Un nerf</text><text x='340' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>le message nerveux</text><line x1='398' y1='115' x2='414' y2='115' stroke='#5b3f8c' stroke-width='3'/><polygon points='414,115 404.8,118.9 404.8,111.1' fill='#5b3f8c'/><rect x='416' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='472' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4. Le cerveau</text><text x='472' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>il perçoit, il décide</text><line x1='530' y1='115' x2='546' y2='115' stroke='#5b3f8c' stroke-width='3'/><polygon points='546,115 536.8,118.9 536.8,111.1' fill='#5b3f8c'/><rect x='548' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='604' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5. Une réponse</text><text x='604' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>un mouvement</text><text x='340' y='200' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Le message va de l'organe des sens au cerveau par un nerf ; le cerveau commande la réponse.</text></svg>",
+      "cm2": "Nora allume une lampe dans le noir, et vous tournez la tête. Remets dans l'ordre le chemin du message nerveux.<svg viewBox='0 0 680 230' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Du stimulus à la réponse : le chemin d'un message\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='680' height='230' rx='12' fill='#f3f0f8'/><text x='340.0' y='24' text-anchor='middle' font-size='15' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Du stimulus à la réponse : le chemin d'un message</text><rect x='20' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='76' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1. Un stimulus</text><text x='76' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>la lumière, un son</text><line x1='134' y1='115' x2='150' y2='115' stroke='#5b3f8c' stroke-width='3'/><polygon points='150,115 140.8,118.9 140.8,111.1' fill='#5b3f8c'/><rect x='152' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='208' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2. Un organe des sens</text><text x='208' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>l'œil, l'oreille</text><line x1='266' y1='115' x2='282' y2='115' stroke='#5b3f8c' stroke-width='3'/><polygon points='282,115 272.8,118.9 272.8,111.1' fill='#5b3f8c'/><rect x='284' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='340' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3. Un nerf</text><text x='340' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>le message nerveux</text><line x1='398' y1='115' x2='414' y2='115' stroke='#5b3f8c' stroke-width='3'/><polygon points='414,115 404.8,118.9 404.8,111.1' fill='#5b3f8c'/><rect x='416' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='472' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4. Le cerveau</text><text x='472' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>il perçoit, il décide</text><line x1='530' y1='115' x2='546' y2='115' stroke='#5b3f8c' stroke-width='3'/><polygon points='546,115 536.8,118.9 536.8,111.1' fill='#5b3f8c'/><rect x='548' y='70' width='112' height='90' rx='12' fill='#fff' stroke='#5b3f8c' stroke-width='2'/><text x='604' y='105' text-anchor='middle' font-size='12' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5. Une réponse</text><text x='604' y='130' text-anchor='middle' font-size='11' fill='#8a8798' font-family='Atkinson Hyperlegible,Arial,sans-serif'>un mouvement</text><text x='340' y='200' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Le message va de l'organe des sens au cerveau par un nerf ; le cerveau commande la réponse.</text></svg>"
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Institut du Cerveau, livrets « À la découverte du cerveau » (institutducerveau.org)",
+     "correction": "Le son arrive à l'oreille ; le message nerveux part par un nerf ; le cerveau perçoit le son et commande le geste ; la main se lève. En CM2 : stimulus (la lumière), organe des sens (l'œil et ses récepteurs), message nerveux dans le nerf optique, cerveau, puis réponse (les muscles du cou tournent la tête).",
+     "indices": {
+      "cm1": [
+       "Tout commence par le son de la cloche.",
+       "Le nerf transporte le message.",
+       "La main se lève en dernier."
+      ],
+      "cm2": [
+       "Le stimulus vient d'abord.",
+       "Les récepteurs sont dans l'œil.",
+       "La réponse est un mouvement."
+      ]
+     },
+     "cm1": {
+      "items": [
+       {
+        "txt": "le son de la cloche arrive à l'oreille",
+        "rang": 1,
+        "sous": "stimulus"
+       },
+       {
+        "txt": "un message part le long d'un nerf",
+        "rang": 2,
+        "sous": "nerf"
+       },
+       {
+        "txt": "le cerveau perçoit le son et décide",
+        "rang": 3,
+        "sous": "cerveau"
+       },
+       {
+        "txt": "les muscles lèvent la main",
+        "rang": 4,
+        "sous": "réponse"
+       }
+      ]
+     },
+     "cm2": {
+      "items": [
+       {
+        "txt": "la lumière de la lampe",
+        "rang": 1,
+        "sous": "stimulus"
+       },
+       {
+        "txt": "les récepteurs de l'œil captent la lumière",
+        "rang": 2,
+        "sous": "organe des sens"
+       },
+       {
+        "txt": "un message nerveux voyage dans le nerf optique",
+        "rang": 3,
+        "sous": "nerf"
+       },
+       {
+        "txt": "le cerveau perçoit la lumière et commande un mouvement",
+        "rang": 4,
+        "sous": "cerveau"
+       },
+       {
+        "txt": "les muscles du cou tournent la tête",
+        "rang": 5,
+        "sous": "réponse"
+       }
+      ]
+     },
+     "lecon": "sens"
+    },
+    {
+     "id": "2-3",
+     "titre": "Le carnet de Nora",
+     "type": "trous",
+     "consigne": {
+      "cm1": "Nora a écrit le résultat de l'expérience, mais l'encre a coulé. Complète son carnet avec les bonnes étiquettes.",
+      "cm2": "Nora a rédigé la conclusion des expériences, mais des mots ont disparu. Complète-la."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Institut du Cerveau, livrets « À la découverte du cerveau » (institutducerveau.org)",
+     "correction": "Nous avons cinq sens. L'œil, l'oreille, la peau, la langue et le nez captent des informations ; les messages vont au cerveau par les nerfs ; c'est le cerveau qui perçoit. En CM2 : les récepteurs transforment ce qu'ils captent en messages nerveux ; le goût et l'odorat se mêlent pour reconnaître un aliment.",
+     "indices": {
+      "cm1": [
+       "Compte les sens : vue, ouïe, toucher, goût, odorat.",
+       "Les messages voyagent dans les nerfs.",
+       "C'est le cerveau qui perçoit."
+      ],
+      "cm2": [
+       "Les récepteurs sont dans les organes des sens.",
+       "Le message est nerveux.",
+       "Le goût travaille avec l'odorat."
+      ]
+     },
+     "cm1": {
+      "texte": "<p>Nous avons [[cinq]] sens. Les organes des sens captent des informations. Les messages voyagent le long des [[nerfs]] jusqu'au [[cerveau]]. C'est le cerveau qui [[perçoit]].</p>",
+      "etiquettes": [
+       "cinq",
+       "nerfs",
+       "cerveau",
+       "perçoit",
+       "trois",
+       "muscles",
+       "cœur"
+      ]
+     },
+     "cm2": {
+      "texte": "<p>Les [[récepteurs]] de nos organes des sens transforment ce qu'ils captent en messages [[nerveux]]. Ces messages voyagent le long des [[nerfs]] jusqu'au [[cerveau]], qui les transforme en perceptions. Quand on mange, le goût et l'[[odorat]] se mêlent pour reconnaître un aliment.</p>",
+      "etiquettes": [
+       "récepteurs",
+       "nerveux",
+       "nerfs",
+       "cerveau",
+       "odorat",
+       "muscles",
+       "os",
+       "ouïe"
+      ]
+     },
+     "lecon": "sens"
+    },
+    {
+     "id": "2-4",
+     "titre": "Le quiz des sens",
+     "type": "qcm",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Pour ouvrir le sas du labo des sens, Nora pose ses dernières questions. Réponds.",
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Institut du Cerveau, livrets « À la découverte du cerveau » (institutducerveau.org)",
+     "correction": "Les récepteurs captent la lumière, les sons, le contact, les saveurs ou les odeurs. Les messages nerveux voyagent dans les nerfs. C'est le cerveau qui perçoit. On protège ses sens : jamais le Soleil en face, pas de musique trop forte.",
+     "indices": {
+      "cm2": [
+       "Les récepteurs captent.",
+       "Le cerveau perçoit.",
+       "Protéger ses yeux et ses oreilles."
+      ]
+     },
+     "commun": {
+      "questions": [
+       {
+        "q": "Que font les récepteurs de l'œil ?",
+        "options": [
+         "ils captent la lumière",
+         "ils fabriquent des larmes",
+         "ils commandent les muscles",
+         "ils captent les sons"
+        ],
+        "bonne": 0,
+        "explication": "Puis ils envoient un message nerveux."
+       },
+       {
+        "q": "Par où le message va-t-il de l'oreille au cerveau ?",
+        "options": [
+         "par le sang",
+         "par un nerf",
+         "par la bouche",
+         "par l'air"
+        ],
+        "bonne": 1,
+        "explication": "C'est un message nerveux."
+       },
+       {
+        "q": "Quel organe transforme les messages en perceptions ?",
+        "options": [
+         "l'œil",
+         "la peau",
+         "le cœur",
+         "le cerveau"
+        ],
+        "bonne": 3,
+        "explication": "On voit avec les yeux, mais c'est le cerveau qui perçoit."
+       },
+       {
+        "q": "Comment protéger ses sens ?",
+        "options": [
+         "regarder le Soleil en face",
+         "écouter la musique très fort",
+         "ne jamais regarder le Soleil en face",
+         "se frotter les yeux"
+        ],
+        "bonne": 2,
+        "explication": "Et baisser le volume du casque."
+       }
+      ]
+     },
+     "lecon": "sens"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "titre": "Salle n°3, la galerie des illusions — Le cerveau interprète",
+   "enigmes": [
+    {
+     "id": "3-1",
+     "titre": "Les deux traits",
+     "type": "code",
+     "consigne": {
+      "cm1": "Malik, le médiateur de la galerie, vous montre deux traits. Le trait A paraît plus long que le trait B. Mesure-les avec la règle dessinée dessous, puis écris leurs longueurs en centimètres.<svg viewBox='0 0 640 300' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Deux traits à mesurer\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='300' rx='12' fill='#f3f0f8'/><text x='320.0' y='24' text-anchor='middle' font-size='15' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Deux traits à mesurer</text><text x='60' y='85' text-anchor='middle' font-size='13' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Trait A</text><line x1='120' y1='80' x2='360' y2='80' stroke='#24203a' stroke-width='4'/><line x1='120' y1='80' x2='98' y2='62' stroke='#24203a' stroke-width='3'/><line x1='120' y1='80' x2='98' y2='98' stroke='#24203a' stroke-width='3'/><line x1='360' y1='80' x2='382' y2='62' stroke='#24203a' stroke-width='3'/><line x1='360' y1='80' x2='382' y2='98' stroke='#24203a' stroke-width='3'/><text x='60' y='185' text-anchor='middle' font-size='13' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Trait B</text><line x1='120' y1='180' x2='360' y2='180' stroke='#24203a' stroke-width='4'/><line x1='120' y1='180' x2='142' y2='162' stroke='#24203a' stroke-width='3'/><line x1='120' y1='180' x2='142' y2='198' stroke='#24203a' stroke-width='3'/><line x1='360' y1='180' x2='338' y2='162' stroke='#24203a' stroke-width='3'/><line x1='360' y1='180' x2='338' y2='198' stroke='#24203a' stroke-width='3'/><rect x='110' y='240' width='340' height='36' fill='#f6e7b0' stroke='#8a7520'/><line x1='120' y1='240' x2='120' y2='254' stroke='#24203a' stroke-width='2'/><text x='120' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>0</text><line x1='160' y1='240' x2='160' y2='254' stroke='#24203a' stroke-width='2'/><text x='160' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><line x1='200' y1='240' x2='200' y2='254' stroke='#24203a' stroke-width='2'/><text x='200' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><line x1='240' y1='240' x2='240' y2='254' stroke='#24203a' stroke-width='2'/><text x='240' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><line x1='280' y1='240' x2='280' y2='254' stroke='#24203a' stroke-width='2'/><text x='280' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><line x1='320' y1='240' x2='320' y2='254' stroke='#24203a' stroke-width='2'/><text x='320' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><line x1='360' y1='240' x2='360' y2='254' stroke='#24203a' stroke-width='2'/><text x='360' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6</text><line x1='400' y1='240' x2='400' y2='254' stroke='#24203a' stroke-width='2'/><text x='400' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>7</text><line x1='440' y1='240' x2='440' y2='254' stroke='#24203a' stroke-width='2'/><text x='440' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>8</text><text x='480' y='264' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>cm</text><line x1='120' y1='60' x2='120' y2='240' stroke='#8a8798' stroke-dasharray='4 4'/></svg>",
+      "cm2": "Malik vous met au défi : lequel des deux traits est le plus long ? Mesure-les avec la règle, écris leurs longueurs en centimètres, puis la différence entre les deux.<svg viewBox='0 0 640 300' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"Deux traits à mesurer\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='300' rx='12' fill='#f3f0f8'/><text x='320.0' y='24' text-anchor='middle' font-size='15' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Deux traits à mesurer</text><text x='60' y='85' text-anchor='middle' font-size='13' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Trait A</text><line x1='120' y1='80' x2='320' y2='80' stroke='#24203a' stroke-width='4'/><line x1='120' y1='80' x2='98' y2='62' stroke='#24203a' stroke-width='3'/><line x1='120' y1='80' x2='98' y2='98' stroke='#24203a' stroke-width='3'/><line x1='320' y1='80' x2='342' y2='62' stroke='#24203a' stroke-width='3'/><line x1='320' y1='80' x2='342' y2='98' stroke='#24203a' stroke-width='3'/><text x='60' y='185' text-anchor='middle' font-size='13' font-weight='700' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>Trait B</text><line x1='120' y1='180' x2='320' y2='180' stroke='#24203a' stroke-width='4'/><line x1='120' y1='180' x2='142' y2='162' stroke='#24203a' stroke-width='3'/><line x1='120' y1='180' x2='142' y2='198' stroke='#24203a' stroke-width='3'/><line x1='320' y1='180' x2='298' y2='162' stroke='#24203a' stroke-width='3'/><line x1='320' y1='180' x2='298' y2='198' stroke='#24203a' stroke-width='3'/><rect x='110' y='240' width='340' height='36' fill='#f6e7b0' stroke='#8a7520'/><line x1='120' y1='240' x2='120' y2='254' stroke='#24203a' stroke-width='2'/><text x='120' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>0</text><line x1='160' y1='240' x2='160' y2='254' stroke='#24203a' stroke-width='2'/><text x='160' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><line x1='200' y1='240' x2='200' y2='254' stroke='#24203a' stroke-width='2'/><text x='200' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><line x1='240' y1='240' x2='240' y2='254' stroke='#24203a' stroke-width='2'/><text x='240' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><line x1='280' y1='240' x2='280' y2='254' stroke='#24203a' stroke-width='2'/><text x='280' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><line x1='320' y1='240' x2='320' y2='254' stroke='#24203a' stroke-width='2'/><text x='320' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>5</text><line x1='360' y1='240' x2='360' y2='254' stroke='#24203a' stroke-width='2'/><text x='360' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>6</text><line x1='400' y1='240' x2='400' y2='254' stroke='#24203a' stroke-width='2'/><text x='400' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>7</text><line x1='440' y1='240' x2='440' y2='254' stroke='#24203a' stroke-width='2'/><text x='440' y='270' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>8</text><text x='480' y='264' text-anchor='middle' font-size='12' fill='#24203a' font-family='Atkinson Hyperlegible,Arial,sans-serif'>cm</text><line x1='120' y1='60' x2='120' y2='240' stroke='#8a8798' stroke-dasharray='4 4'/></svg>"
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Fondation La main à la pâte, « Les écrans, le cerveau… et l'enfant » (séquences « Une illusion de mouvement » et « Grand ou petit ? Une illusion de taille »)",
+     "correction": "Les deux traits mesurent la même longueur (6 cm en CM1, 5 cm en CM2), la différence est de 0 cm. Les petites flèches tournées vers l'extérieur ou vers l'intérieur trompent le cerveau : c'est une illusion d'optique. Seule la mesure dit la réalité.",
+     "indices": {
+      "cm1": [
+       "Pose l'œil sur le zéro de la règle.",
+       "Les deux traits commencent au même endroit.",
+       "Ne regarde pas les petites flèches, seulement le trait."
+      ],
+      "cm2": [
+       "Mesure du début à la fin du trait, sans les flèches.",
+       "Les deux traits commencent au même endroit.",
+       "Si les longueurs sont égales, la différence vaut 0."
+      ]
+     },
+     "cm1": {
+      "champs": [
+       {
+        "libelle": "Trait A (en cm)",
+        "valeur": "6",
+        "longueur": 1
+       },
+       {
+        "libelle": "Trait B (en cm)",
+        "valeur": "6",
+        "longueur": 1
+       }
+      ]
+     },
+     "cm2": {
+      "champs": [
+       {
+        "libelle": "Trait A (en cm)",
+        "valeur": "5",
+        "longueur": 1
+       },
+       {
+        "libelle": "Trait B (en cm)",
+        "valeur": "5",
+        "longueur": 1
+       },
+       {
+        "libelle": "Différence (en cm)",
+        "valeur": "0",
+        "longueur": 1
+       }
+      ]
+     },
+     "lecon": "illusions"
+    },
+    {
+     "id": "3-2",
+     "titre": "Illusion ou réalité ?",
+     "type": "tri",
+     "consigne": {
+      "cm1": "Malik a écrit des situations sur des cartes. Range chaque carte : est-ce une illusion, ou la réalité mesurée ?",
+      "cm2": "Malik prépare deux panneaux pour la galerie. Range chaque carte : « Une illusion (le cerveau est trompé) » ou « Une mesure (la réalité) »."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Fondation La main à la pâte, « Les écrans, le cerveau… et l'enfant » (séquences « Une illusion de mouvement » et « Grand ou petit ? Une illusion de taille »)",
+     "correction": "Deux traits égaux qui paraissent inégaux, des images fixes qui semblent bouger au cinéma et l'eau tiède qui paraît chaude à une main et froide à l'autre sont des illusions. La règle, le thermomètre et la balance donnent des mesures. En CM2 : une figure ambiguë vue de deux façons est aussi une perception construite par le cerveau.",
+     "indices": {
+      "cm1": [
+       "Une règle mesure : ce n'est pas une illusion.",
+       "Au cinéma, les images sont fixes.",
+       "Le thermomètre mesure la température."
+      ],
+      "cm2": [
+       "Les instruments mesurent.",
+       "L'eau tiède paraît différente selon la main.",
+       "Une figure ambiguë change selon le regard."
+      ]
+     },
+     "cm1": {
+      "colonnes": [
+       {
+        "id": "illusion",
+        "titre": "Une illusion"
+       },
+       {
+        "id": "mesure",
+        "titre": "Une mesure"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "deux traits égaux paraissent inégaux",
+        "col": "illusion"
+       },
+       {
+        "txt": "au cinéma, des images fixes semblent bouger",
+        "col": "illusion"
+       },
+       {
+        "txt": "la règle indique 6 cm",
+        "col": "mesure"
+       },
+       {
+        "txt": "le thermomètre indique 20 degrés",
+        "col": "mesure"
+       }
+      ]
+     },
+     "cm2": {
+      "colonnes": [
+       {
+        "id": "illusion",
+        "titre": "Une illusion (le cerveau est trompé)"
+       },
+       {
+        "id": "mesure",
+        "titre": "Une mesure (la réalité)"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "deux traits égaux paraissent inégaux",
+        "col": "illusion"
+       },
+       {
+        "txt": "la même eau tiède paraît chaude à une main et froide à l'autre",
+        "col": "illusion"
+       },
+       {
+        "txt": "une figure ambiguë montre tantôt un vase, tantôt deux visages",
+        "col": "illusion"
+       },
+       {
+        "txt": "la règle indique que les deux traits mesurent 5 cm",
+        "col": "mesure"
+       },
+       {
+        "txt": "le thermomètre indique que l'eau est à 25 degrés",
+        "col": "mesure"
+       },
+       {
+        "txt": "la balance indique 300 grammes",
+        "col": "mesure"
+       }
+      ]
+     },
+     "lecon": "illusions"
+    },
+    {
+     "id": "3-3",
+     "titre": "La carte qui se trompe",
+     "type": "intrus",
+     "consigne": {
+      "cm1": "Malik a écrit quatre cartes sur les illusions, mais l'une d'elles est fausse. Trouve l'intrus.",
+      "cm2": "Malik a écrit des cartes sur la tache aveugle et les illusions. Une seule est fausse : trouve l'intrus."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Fondation La main à la pâte, « Les écrans, le cerveau… et l'enfant » (séquences « Une illusion de mouvement » et « Grand ou petit ? Une illusion de taille »)",
+     "correction": "Les illusions trompent tout le monde : ce n'est pas un défaut des yeux, c'est la façon dont le cerveau interprète. L'intrus est la carte qui dit que seules les personnes qui voient mal sont trompées. En CM2 : chaque œil a une tache aveugle, là où le nerf optique quitte l'œil, et le cerveau complète l'image ; l'intrus dit que le cerveau laisse un trou noir dans l'image.",
+     "indices": {
+      "cm1": [
+       "Les illusions trompent tout le monde.",
+       "Le cerveau interprète.",
+       "Cherche la carte qui parle d'un défaut des yeux."
+      ],
+      "cm2": [
+       "La tache aveugle n'a pas de récepteurs.",
+       "On ne la remarque pas.",
+       "Le cerveau complète l'image."
+      ]
+     },
+     "cm1": {
+      "cartes": [
+       {
+        "txt": "Le cerveau interprète les messages des sens.",
+        "intrus": false
+       },
+       {
+        "txt": "Une illusion trompe tout le monde.",
+        "intrus": false
+       },
+       {
+        "txt": "Pour vérifier, on peut mesurer.",
+        "intrus": false
+       },
+       {
+        "txt": "Seules les personnes qui voient mal sont trompées par les illusions.",
+        "intrus": true
+       }
+      ]
+     },
+     "cm2": {
+      "cartes": [
+       {
+        "txt": "Chaque œil a une tache aveugle, sans récepteurs.",
+        "intrus": false
+       },
+       {
+        "txt": "La tache aveugle se trouve là où le nerf optique quitte l'œil.",
+        "intrus": false
+       },
+       {
+        "txt": "Le cerveau complète l'image avec ce qui l'entoure.",
+        "intrus": false
+       },
+       {
+        "txt": "Au cinéma, des images fixes donnent l'illusion du mouvement.",
+        "intrus": false
+       },
+       {
+        "txt": "À cause de la tache aveugle, on voit toujours un trou noir dans l'image.",
+        "intrus": true
+       }
+      ]
+     },
+     "lecon": "illusions"
+    },
+    {
+     "id": "3-4",
+     "titre": "Le grand jeu de la galerie",
+     "type": "qcm",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Malik vous laisse sortir de la galerie si vous répondez à ses dernières questions. Réponds.",
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Fondation La main à la pâte, « Les écrans, le cerveau… et l'enfant » (séquences « Une illusion de mouvement » et « Grand ou petit ? Une illusion de taille »)",
+     "correction": "Une illusion, c'est une perception différente de la réalité que l'on mesure. Le cerveau interprète les messages des sens. La tache aveugle n'a pas de récepteurs, mais le cerveau complète l'image. L'eau tiède paraît chaude ou froide selon la main.",
+     "indices": {
+      "cm2": [
+       "L'illusion vient du cerveau.",
+       "La règle donne la réalité.",
+       "Le cerveau complète la tache aveugle."
+      ]
+     },
+     "commun": {
+      "questions": [
+       {
+        "q": "Qu'est-ce qu'une illusion ?",
+        "options": [
+         "une perception différente de la réalité mesurée",
+         "une maladie des yeux",
+         "un tour de magie truqué",
+         "un rêve"
+        ],
+        "bonne": 0,
+        "explication": "Elle trompe tout le monde."
+       },
+       {
+        "q": "Qui « fabrique » ce que l'on perçoit ?",
+        "options": [
+         "l'œil tout seul",
+         "le cerveau, qui interprète",
+         "la lumière",
+         "la règle"
+        ],
+        "bonne": 1,
+        "explication": "L'œil capte, le cerveau interprète."
+       },
+       {
+        "q": "Pourquoi ne voit-on pas sa tache aveugle ?",
+        "options": [
+         "parce qu'elle est minuscule",
+         "parce que le cerveau complète l'image",
+         "parce qu'on ferme les yeux",
+         "parce qu'elle n'existe pas"
+        ],
+        "bonne": 1,
+        "explication": "Avec ce qui l'entoure."
+       },
+       {
+        "q": "Une main sort de l'eau chaude, l'autre de l'eau froide ; les deux plongent dans l'eau tiède. Que ressent-on ?",
+        "options": [
+         "la même chose aux deux mains",
+         "l'eau paraît chaude à une main et froide à l'autre",
+         "rien du tout",
+         "une douleur"
+        ],
+        "bonne": 1,
+        "explication": "Le toucher aussi peut être trompé."
+       }
+      ]
+     },
+     "lecon": "illusions"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "titre": "Salle n°4, la salle du projecteur — Faire attention",
+   "enigmes": [
+    {
+     "id": "4-1",
+     "titre": "Les expériences de l'attention",
+     "type": "vraifaux",
+     "consigne": {
+      "cm1": "Jade, psychologue scolaire et amie du labo, raconte des expériences célèbres sur l'attention. Pour chaque phrase, choisis vrai ou faux.",
+      "cm2": "Jade vous présente des expériences sur l'attention. Pour chaque phrase, choisis vrai ou faux."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Fondation La main à la pâte, « Mon cerveau à l'écran, mon cerveau qui apprend » (« L'attention et ses limites ») et séquence « Attention, concentration et distraction » ; D. Simons et C. Chabris, « Gorillas in our midst » (1999), expérience du gorille invisible ; J. R. Stroop (1935), effet Stroop",
+     "correction": "L'attention choisit une information et laisse les autres de côté. On ne peut pas bien faire deux tâches difficiles en même temps. Quand on compte très fort les passes d'un ballon dans une vidéo, on peut ne pas voir un personnage déguisé en gorille qui traverse l'image. En CM2 : la lecture est automatique, elle gêne quand on doit compter des mots qui sont des noms de nombres ; les écrans et les notifications attirent l'attention.",
+     "indices": {
+      "cm1": [
+       "L'attention fait un choix.",
+       "Deux tâches difficiles à la fois : c'est dur.",
+       "Dans l'expérience du gorille, beaucoup ne le voient pas."
+      ],
+      "cm2": [
+       "Lire est automatique.",
+       "Les notifications distraient.",
+       "On peut entraîner son attention."
+      ]
+     },
+     "cm1": {
+      "affirmations": [
+       {
+        "txt": "L'attention permet de choisir une information et de laisser les autres de côté.",
+        "vrai": true,
+        "explication": "Comme un projecteur."
+       },
+       {
+        "txt": "On peut très bien faire deux tâches difficiles en même temps.",
+        "vrai": false,
+        "explication": "L'attention a des limites."
+       },
+       {
+        "txt": "Quand on compte des passes de ballon, on peut ne pas voir un gorille qui traverse l'image.",
+        "vrai": true,
+        "explication": "C'est l'expérience du « gorille invisible »."
+       }
+      ]
+     },
+     "cm2": {
+      "affirmations": [
+       {
+        "txt": "Quand on se concentre très fort, on peut ne pas voir quelque chose d'inattendu.",
+        "vrai": true,
+        "explication": "Expérience du gorille invisible (1999)."
+       },
+       {
+        "txt": "Lire est devenu automatique : cela peut gêner pour compter des mots.",
+        "vrai": true,
+        "explication": "C'est un effet de type Stroop."
+       },
+       {
+        "txt": "Les notifications d'un téléphone aident à se concentrer.",
+        "vrai": false,
+        "explication": "Elles attirent l'attention et distraient."
+       },
+       {
+        "txt": "On peut apprendre à remarquer quand on est distrait.",
+        "vrai": true,
+        "explication": "Faire attention à son attention."
+       },
+       {
+        "txt": "Écouter une histoire et résoudre un problème difficile en même temps, c'est facile.",
+        "vrai": false,
+        "explication": "Deux tâches difficiles se gênent."
+       }
+      ]
+     },
+     "lecon": "attention"
+    },
+    {
+     "id": "4-2",
+     "titre": "Le bureau de la concentration",
+     "type": "tri",
+     "consigne": {
+      "cm1": "Jade aménage un bureau pour bien se concentrer. Range chaque carte : est-ce que cela aide, ou est-ce que cela distrait ?",
+      "cm2": "Jade prépare l'affiche des stratégies d'attention. Range chaque carte dans la bonne colonne."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Fondation La main à la pâte, « Mon cerveau à l'écran, mon cerveau qui apprend » (« L'attention et ses limites ») et séquence « Attention, concentration et distraction » ; S. Dehaene, Collège de France, « Fondements cognitifs des apprentissages scolaires » (les quatre piliers de l'apprentissage : attention, engagement actif, retour d'information, consolidation)",
+     "correction": "Savoir ce que l'on doit faire, ranger son bureau et éteindre l'écran aident à se concentrer ; un téléphone qui sonne et la télévision allumée distraient. En CM2 : faire une seule tâche à la fois et revenir à sa tâche quand on remarque qu'on est distrait sont des stratégies ; passer d'une tâche à l'autre sans arrêt et garder les notifications distraient.",
+     "indices": {
+      "cm1": [
+       "Un bureau rangé aide.",
+       "Un écran allumé attire le regard.",
+       "Savoir quoi faire aide à commencer."
+      ],
+      "cm2": [
+       "Une seule tâche à la fois.",
+       "Les notifications distraient.",
+       "Revenir à sa tâche est une stratégie."
+      ]
+     },
+     "cm1": {
+      "colonnes": [
+       {
+        "id": "aide",
+        "titre": "Cela m'aide à me concentrer"
+       },
+       {
+        "id": "distrait",
+        "titre": "Cela me distrait"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "savoir exactement ce que je dois faire",
+        "col": "aide"
+       },
+       {
+        "txt": "ranger mon bureau",
+        "col": "aide"
+       },
+       {
+        "txt": "la télévision allumée à côté",
+        "col": "distrait"
+       },
+       {
+        "txt": "un téléphone qui sonne",
+        "col": "distrait"
+       }
+      ]
+     },
+     "cm2": {
+      "colonnes": [
+       {
+        "id": "aide",
+        "titre": "Stratégie pour se concentrer"
+       },
+       {
+        "id": "distrait",
+        "titre": "Source de distraction"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "se fixer un objectif précis",
+        "col": "aide"
+       },
+       {
+        "txt": "faire une seule tâche à la fois",
+        "col": "aide"
+       },
+       {
+        "txt": "éteindre l'écran et travailler au calme",
+        "col": "aide"
+       },
+       {
+        "txt": "remarquer qu'on est distrait et revenir à sa tâche",
+        "col": "aide"
+       },
+       {
+        "txt": "garder les notifications du téléphone",
+        "col": "distrait"
+       },
+       {
+        "txt": "passer sans arrêt d'une tâche à l'autre",
+        "col": "distrait"
+       }
+      ]
+     },
+     "lecon": "attention"
+    },
+    {
+     "id": "4-3",
+     "titre": "Le cadenas des mots qui comptent",
+     "type": "code",
+     "consigne": {
+      "cm1": "Le cadenas de Jade s'ouvre avec un code : pour chaque ligne, compte combien de mots sont écrits. Attention, les mots eux-mêmes sont des nombres et ils essaient de te tromper !<div class='doc-carnet' style='text-align:center'><b>Combien de mots sur chaque ligne ?</b><div style='font-size:1.5em;letter-spacing:2px;margin:4px 0'><b>Ligne 1 :</b> deux deux deux</div><div style='font-size:1.5em;letter-spacing:2px;margin:4px 0'><b>Ligne 2 :</b> quatre</div><div style='font-size:1.5em;letter-spacing:2px;margin:4px 0'><b>Ligne 3 :</b> un un</div></div>",
+      "cm2": "Le cadenas de Jade a cinq chiffres : pour chaque ligne, compte combien de mots sont écrits, sans te laisser tromper par ce que tu lis.<div class='doc-carnet' style='text-align:center'><b>Combien de mots sur chaque ligne ?</b><div style='font-size:1.5em;letter-spacing:2px;margin:4px 0'><b>Ligne 1 :</b> trois trois</div><div style='font-size:1.5em;letter-spacing:2px;margin:4px 0'><b>Ligne 2 :</b> cinq cinq cinq cinq</div><div style='font-size:1.5em;letter-spacing:2px;margin:4px 0'><b>Ligne 3 :</b> deux</div><div style='font-size:1.5em;letter-spacing:2px;margin:4px 0'><b>Ligne 4 :</b> un un un</div><div style='font-size:1.5em;letter-spacing:2px;margin:4px 0'><b>Ligne 5 :</b> quatre quatre quatre quatre quatre</div></div>"
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Fondation La main à la pâte, « Mon cerveau à l'écran, mon cerveau qui apprend » (« L'attention et ses limites ») et séquence « Attention, concentration et distraction » ; D. Simons et C. Chabris, « Gorillas in our midst » (1999), expérience du gorille invisible ; J. R. Stroop (1935), effet Stroop",
+     "correction": "En CM1, il faut compter les mots : 3, 1 et 2. En CM2 : 2, 4, 1, 3 et 5. Le cerveau lit automatiquement les mots et veut répondre « deux » ou « quatre » : il faut garder son attention sur la tâche demandée, compter, et ne pas se laisser entraîner par la lecture. C'est une version de l'effet Stroop.",
+     "indices": {
+      "cm1": [
+       "Ne lis pas les mots : compte-les.",
+       "Pose ton doigt sur chaque mot.",
+       "La ligne 1 contient le mot « deux » plusieurs fois."
+      ],
+      "cm2": [
+       "Compte avec ton doigt, mot par mot.",
+       "Le mot écrit ne dit pas la réponse.",
+       "Vérifie chaque ligne deux fois."
+      ]
+     },
+     "cm1": {
+      "champs": [
+       {
+        "libelle": "Ligne 1",
+        "valeur": "3",
+        "longueur": 1
+       },
+       {
+        "libelle": "Ligne 2",
+        "valeur": "1",
+        "longueur": 1
+       },
+       {
+        "libelle": "Ligne 3",
+        "valeur": "2",
+        "longueur": 1
+       }
+      ]
+     },
+     "cm2": {
+      "champs": [
+       {
+        "libelle": "Ligne 1",
+        "valeur": "2",
+        "longueur": 1
+       },
+       {
+        "libelle": "Ligne 2",
+        "valeur": "4",
+        "longueur": 1
+       },
+       {
+        "libelle": "Ligne 3",
+        "valeur": "1",
+        "longueur": 1
+       },
+       {
+        "libelle": "Ligne 4",
+        "valeur": "3",
+        "longueur": 1
+       },
+       {
+        "libelle": "Ligne 5",
+        "valeur": "5",
+        "longueur": 1
+       }
+      ]
+     },
+     "lecon": "attention"
+    },
+    {
+     "id": "4-4",
+     "titre": "Les conseils de Jade",
+     "type": "qcm",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Jade vous confie ses conseils, mais vérifie d'abord que vous les avez compris. Réponds.",
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; Fondation La main à la pâte, « Mon cerveau à l'écran, mon cerveau qui apprend » (« L'attention et ses limites ») et séquence « Attention, concentration et distraction » ; S. Dehaene, Collège de France, « Fondements cognitifs des apprentissages scolaires » (les quatre piliers de l'apprentissage : attention, engagement actif, retour d'information, consolidation)",
+     "correction": "L'attention choisit une information. Pour se concentrer, on se fixe un objectif précis, on éloigne ce qui distrait et on fait une seule tâche à la fois. Quand on remarque qu'on est distrait, on revient à sa tâche.",
+     "indices": {
+      "cm2": [
+       "L'attention choisit.",
+       "Une tâche à la fois.",
+       "Revenir à sa tâche."
+      ]
+     },
+     "commun": {
+      "questions": [
+       {
+        "q": "À quoi sert l'attention ?",
+        "options": [
+         "à choisir une information et laisser les autres de côté",
+         "à dormir",
+         "à digérer",
+         "à voir dans le noir"
+        ],
+        "bonne": 0,
+        "explication": "Comme un projecteur."
+       },
+       {
+        "q": "Que faire avant de commencer un exercice ?",
+        "options": [
+         "allumer la télévision",
+         "savoir précisément ce que l'on doit faire",
+         "regarder son téléphone",
+         "parler avec son voisin"
+        ],
+        "bonne": 1,
+        "explication": "Un objectif clair aide à se concentrer."
+       },
+       {
+        "q": "Que faire quand on remarque qu'on est distrait ?",
+        "options": [
+         "abandonner",
+         "faire autre chose",
+         "revenir à sa tâche",
+         "changer de place sans arrêt"
+        ],
+        "bonne": 2,
+        "explication": "Faire attention à son attention."
+       },
+       {
+        "q": "Pourquoi ne pas faire ses devoirs devant un écran allumé ?",
+        "options": [
+         "parce que l'écran attire l'attention",
+         "parce que l'écran rend malade",
+         "parce que c'est interdit",
+         "parce que l'écran est trop lourd"
+        ],
+        "bonne": 0,
+        "explication": "Les écrans sont faits pour capter l'attention."
+       }
+      ]
+     },
+     "lecon": "attention"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "titre": "Salle n°5, la salle des souvenirs — Mémoriser",
+   "enigmes": [
+    {
+     "id": "5-1",
+     "titre": "Comment apprendre une leçon",
+     "type": "ordre",
+     "consigne": {
+      "cm1": "Tom, un élève volontaire du labo, a noté comment il apprend sa leçon, mais ses cartes sont mélangées. Remets-les dans l'ordre.",
+      "cm2": "Tom prépare la méthode du labo pour apprendre une leçon et la garder longtemps. Remets les étapes dans l'ordre."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; S. Dehaene, Collège de France, « Fondements cognitifs des apprentissages scolaires » (les quatre piliers de l'apprentissage : attention, engagement actif, retour d'information, consolidation)",
+     "correction": "Pour apprendre une leçon, on fait d'abord attention, on comprend, puis on se teste sans regarder et on révise un autre jour. En CM2 : on regroupe et on associe pour comprendre, on se teste le soir, le sommeil consolide pendant la nuit, et on révise quelques jours plus tard.",
+     "indices": {
+      "cm1": [
+       "D'abord, faire attention.",
+       "Se tester vient après avoir compris.",
+       "Réviser un autre jour, c'est la fin."
+      ],
+      "cm2": [
+       "Faire attention d'abord.",
+       "La nuit, le cerveau consolide.",
+       "Réviser plus tard, en espaçant."
+      ]
+     },
+     "cm1": {
+      "items": [
+       {
+        "txt": "je fais attention à la leçon",
+        "rang": 1,
+        "sous": "1"
+       },
+       {
+        "txt": "je comprends ce qu'elle dit",
+        "rang": 2,
+        "sous": "2"
+       },
+       {
+        "txt": "je me teste sans regarder",
+        "rang": 3,
+        "sous": "3"
+       },
+       {
+        "txt": "je révise un autre jour",
+        "rang": 4,
+        "sous": "4"
+       }
+      ]
+     },
+     "cm2": {
+      "items": [
+       {
+        "txt": "je fais attention à la leçon, sans écran à côté",
+        "rang": 1,
+        "sous": "en classe"
+       },
+       {
+        "txt": "je regroupe et j'associe les idées à des images",
+        "rang": 2,
+        "sous": "en classe"
+       },
+       {
+        "txt": "je me teste en cachant la leçon",
+        "rang": 3,
+        "sous": "le soir"
+       },
+       {
+        "txt": "je dors : mon cerveau consolide",
+        "rang": 4,
+        "sous": "la nuit"
+       },
+       {
+        "txt": "je me teste de nouveau quelques jours plus tard",
+        "rang": 5,
+        "sous": "plus tard"
+       }
+      ]
+     },
+     "lecon": "memoire"
+    },
+    {
+     "id": "5-2",
+     "titre": "Les astuces de mémoire",
+     "type": "association",
+     "consigne": {
+      "cm1": "Tom a des astuces pour retenir. Relie chaque astuce à son exemple.",
+      "cm2": "Tom présente les stratégies de mémoire. Relie chaque stratégie à son exemple."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; S. Dehaene, Collège de France, « Fondements cognitifs des apprentissages scolaires » (les quatre piliers de l'apprentissage : attention, engagement actif, retour d'information, consolidation)",
+     "correction": "Regrouper : 06 12 34 au lieu de 0 6 1 2 3 4. Associer : relier un mot à une image. Se tester : réciter sans regarder. En CM2 : espacer les révisions (lundi, mercredi, la semaine suivante) et dormir pour consolider.",
+     "indices": {
+      "cm1": [
+       "Regrouper : faire des paquets.",
+       "Associer : relier à une image.",
+       "Se tester : sans regarder."
+      ],
+      "cm2": [
+       "Espacer : plusieurs jours différents.",
+       "Dormir : la nuit.",
+       "Regrouper : des paquets de deux."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "regrouper",
+        "d": "retenir 06 12 34 au lieu de 0 6 1 2 3 4"
+       },
+       {
+        "g": "associer",
+        "d": "relier le mot « crâne » à l'image d'un casque"
+       },
+       {
+        "g": "se tester",
+        "d": "réciter sa leçon sans regarder"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "regrouper",
+        "d": "retenir un numéro en paquets de deux chiffres"
+       },
+       {
+        "g": "associer",
+        "d": "inventer une petite histoire avec les mots à retenir"
+       },
+       {
+        "g": "se tester",
+        "d": "cacher la leçon et essayer de la retrouver"
+       },
+       {
+        "g": "espacer",
+        "d": "réviser lundi, mercredi, puis la semaine suivante"
+       },
+       {
+        "g": "dormir",
+        "d": "laisser le cerveau consolider pendant la nuit"
+       }
+      ]
+     },
+     "lecon": "memoire"
+    },
+    {
+     "id": "5-3",
+     "titre": "Le code des souvenirs",
+     "type": "code",
+     "consigne": {
+      "cm1": "Le coffre du labo demande un code fait de souvenirs : écris la première lettre de chacun des cinq mots-clés que vous avez gagnés, dans l'ordre des salles. Ouvre ton carnet si ta mémoire hésite !",
+      "cm2": "Le coffre du labo demande deux codes faits de souvenirs : la première lettre, puis la dernière lettre, de chacun des cinq mots-clés gagnés, dans l'ordre des salles. Essaie d'abord sans regarder ton carnet."
+     },
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; S. Dehaene, Collège de France, « Fondements cognitifs des apprentissages scolaires » (les quatre piliers de l'apprentissage : attention, engagement actif, retour d'information, consolidation)",
+     "correction": "Les cinq mots-clés sont ORGANE, SENS, ILLUSION, ATTENTION et MÉMOIRE. Premières lettres : OSIAM. En CM2, dernières lettres : ESNNE. Essayer de retrouver les mots sans regarder, c'est se tester : la meilleure façon de mémoriser.",
+     "indices": {
+      "cm1": [
+       "Salle 1 : le cerveau est un…",
+       "Salle 2 : on en a cinq.",
+       "Les mots sont dans ton carnet."
+      ],
+      "cm2": [
+       "Les mots : ORGANE, SENS, ILLUSION, ATTENTION, MÉMOIRE.",
+       "Écris sans accent.",
+       "Les dernières lettres : E, S, N…"
+      ]
+     },
+     "cm1": {
+      "champs": [
+       {
+        "libelle": "Premières lettres",
+        "valeur": "OSIAM",
+        "longueur": 5
+       }
+      ]
+     },
+     "cm2": {
+      "champs": [
+       {
+        "libelle": "Premières lettres",
+        "valeur": "OSIAM",
+        "longueur": 5
+       },
+       {
+        "libelle": "Dernières lettres",
+        "valeur": "ESNNE",
+        "longueur": 5
+       }
+      ]
+     },
+     "lecon": "memoire"
+    },
+    {
+     "id": "5-4",
+     "titre": "Le dernier souvenir",
+     "type": "qcm",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Le coffre va s'ouvrir. Tom pose les dernières questions du labo. Réponds.",
+     "source": "Programme de sciences et technologie du cycle 3 (arrêté du 5 juin 2026, BO n° 24 du 11 juin 2026, annexe 2), « Le cerveau : introduction à quelques grandes fonctions » ; progression de l'enseignant : année B, périodes 4 et 5 ; S. Dehaene, Collège de France, « Fondements cognitifs des apprentissages scolaires » (les quatre piliers de l'apprentissage : attention, engagement actif, retour d'information, consolidation)",
+     "correction": "La mémoire à court terme garde une information quelques instants ; la mémoire à long terme la garde des années. Se tester est plus efficace que relire. Pendant le sommeil, le cerveau consolide ce que l'on a appris. Oublier est normal : on garde une information en y revenant.",
+     "indices": {
+      "cm2": [
+       "Court terme : quelques instants.",
+       "Se tester bat relire.",
+       "La nuit consolide."
+      ]
+     },
+     "commun": {
+      "questions": [
+       {
+        "q": "Quelle mémoire garde un numéro le temps de le composer ?",
+        "options": [
+         "la mémoire à court terme",
+         "la mémoire à long terme",
+         "aucune",
+         "le cervelet"
+        ],
+        "bonne": 0,
+        "explication": "Elle garde l'information quelques instants."
+       },
+       {
+        "q": "Quelle méthode est la plus efficace pour retenir une leçon ?",
+        "options": [
+         "la relire dix fois de suite",
+         "se tester sans regarder, plusieurs jours",
+         "la lire une fois très vite",
+         "la recopier sans réfléchir"
+        ],
+        "bonne": 1,
+        "explication": "Se tester et espacer."
+       },
+       {
+        "q": "Que fait le cerveau pendant le sommeil ?",
+        "options": [
+         "il s'arrête complètement",
+         "il consolide ce que l'on a appris",
+         "il efface tout",
+         "il grandit de 10 %"
+        ],
+        "bonne": 1,
+        "explication": "Bien dormir aide à apprendre."
+       },
+       {
+        "q": "Que penser de l'oubli ?",
+        "options": [
+         "c'est grave",
+         "c'est normal : on revient sur l'information pour la garder",
+         "il faut tout réapprendre de zéro",
+         "c'est la faute des yeux"
+        ],
+        "bonne": 1,
+        "explication": "Revenir sur l'information la consolide."
+       }
+      ]
+     },
+     "lecon": "memoire"
+    }
+   ]
+  }
+ ]
+}
