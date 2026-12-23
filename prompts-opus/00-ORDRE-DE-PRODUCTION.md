@@ -18,11 +18,11 @@ Classés dans l'ordre du calendrier scolaire : la période 1 est en cours, on co
 
 | N° | Jeu | Matière | Année | Période | Compétence(s) du programme | Fichier prompt | Fait |
 |---|---|---|---|---|---|---|---|
-| 01 | Le Manuscrit de l'abbaye | Histoire | A | P1 | Décrire le rôle social de l'Église (pauvres et malades, enseignement) ; différencier art roman et art gothique. | `01-moyen-age-abbaye.md` | [ ] |
-| 02 | Le Secret du donjon | Histoire | B | P1 | Décrire les fonctions d'un château fort ; raconter la vie quotidienne des paysannes et des paysans. | `02-chateau-fort.md` | [ ] |
-| 03 | La Station météo disparue | Sciences | A | P1 | Réaliser et exploiter des mesures météorologiques avec des capteurs (thermomètre, anémomètre, pluviomètre). | `03-station-meteo.md` | [ ] |
-| 04 | L'Atelier de l'inventeur | Sciences | A | P1 | Décrire le fonctionnement et la constitution d'objets techniques. | `04-objets-techniques.md` | [ ] |
-| 05 | Le Laboratoire de Madame Mélange | Sciences | B | P1 | Comparer/mesurer des masses ; distinguer mélanges homogènes/hétérogènes ; séparer leurs constituants. | `05-melanges.md` | [ ] |
+| 01 | Le Manuscrit de l'abbaye | Histoire | A | P1 | Décrire le rôle social de l'Église (pauvres et malades, enseignement) ; différencier art roman et art gothique. | `01-moyen-age-abbaye.md` | [x] (dossier et immersif 5 grades présents, vérifié le 23/12/2026) |
+| 02 | Le Secret du donjon | Histoire | B | P1 | Décrire les fonctions d'un château fort ; raconter la vie quotidienne des paysannes et des paysans. | `02-chateau-fort.md` | [x] (dossier et immersif 5 grades présents, vérifié le 23/12/2026) |
+| 03 | La Station météo disparue | Sciences | A | P1 | Réaliser et exploiter des mesures météorologiques avec des capteurs (thermomètre, anémomètre, pluviomètre). | `03-station-meteo.md` | [x] (dossier et immersif 5 grades présents, vérifié le 23/12/2026) |
+| 04 | L'Atelier de l'inventeur | Sciences | A | P1 | Décrire le fonctionnement et la constitution d'objets techniques. | `04-objets-techniques.md` | [x] (dossier et immersif 5 grades présents, vérifié le 23/12/2026) |
+| 05 | Le Laboratoire de Madame Mélange | Sciences | B | P1 | Comparer/mesurer des masses ; distinguer mélanges homogènes/hétérogènes ; séparer leurs constituants. | `05-melanges.md` | [x] (dossier et immersif 5 grades présents, vérifié le 23/12/2026) |
 | 06 | De l'édit de Nantes à Versailles | Histoire | A | P2 | La naissance du protestantisme (édit de Nantes) ; la monarchie absolue à Versailles. | `06-versailles.md` | [x] |
 | 07 | L'Atelier de Léonard à Amboise | Histoire | B | P2 | François Ier, protecteur des arts et des lettres à la Renaissance (Léonard de Vinci). | `07-renaissance.md` | [x] |
 | 08 | Le Grand Repas du chef | Sciences | A | P2 | Besoins alimentaires et nutrition humaine (programme 2026 : besoin de matière pour grandir, variation des besoins, mastication et digestion, circulation sanguine et effort ; « production et conservation des aliments » ne figure plus au programme). | `08-alimentation.md` | [x] (commit 3f8fe6e, 03/10/2026, à pousser) |
@@ -39,10 +39,10 @@ Classés dans l'ordre du calendrier scolaire : la période 1 est en cours, on co
 | 19 | Les Lettres du poilu | Histoire | A | P5 | Première Guerre mondiale : causes, déroulement, conséquences. | `19-grande-guerre.md` | [x] (commits c81c9b5 et 2dd2f86, 19/11/2026, à pousser ; immersif 5 grades seulement, médias en attente, RELECTURE OBLIGATOIRE) |
 | 20 | Radio Londres | Histoire | A | P5 | Seconde Guerre mondiale : montée des extrêmes, collaboration et résistance, victoire des alliés. | `20-seconde-guerre.md` | [x] (commits 69e2fde et 534a971, 21/11/2026, à pousser ; immersif 5 grades seulement, médias en attente, RELECTURE OBLIGATOIRE) |
 | 21 | L'Exposition universelle | Histoire | B | P5 | Énergies et machines ; la ville industrielle, révolution industrielle et progrès technique. | `21-age-industriel.md` | [x] (commit 869d8b4, 17/12/2026 ; immersif 5 grades, images et vidéos en attente) |
-| 22 | Le Traité perdu de Rome | Histoire | B | P5 | La construction européenne : CECA, CEE, UE (monnaie unique, institutions). | `22-europe.md` | [ ] |
+| 22 | Le Traité perdu de Rome | Histoire | B | P5 | La construction européenne : CECA, CEE, UE (monnaie unique, institutions). | `22-europe.md` | [x] (dossier et immersif 5 grades présents, vérifié le 23/12/2026) |
 | 23 | L'Observatoire des volcans | Sciences | A | P5 | La Terre, une planète active (activité interne). | `23-terre-active.md` | [x] (commits 240abdd et 8f8948b, 24/11/2026, à pousser ; immersif 5 grades seulement, médias en attente) |
 | 24 | Le Jardin de la vie | Sciences | A | P5 | La reproduction sexuelle chez le vivant. | `24-reproduction.md` | [x] (jeu dans 685e411 et a3c4dee, sw-fichiers 8b26bc1, 26/11/2026 ; immersif 5 grades seulement, médias en attente) |
-| 25 | Le Labo des illusions | Sciences | B | P5 | Le cerveau ; mécanismes perceptifs ; stratégies d'attention et de mémorisation. | `25-cerveau.md` | [ ] |
+| 25 | Le Labo des illusions | Sciences | B | P5 | Le cerveau ; mécanismes perceptifs ; stratégies d'attention et de mémorisation. | `25-cerveau.md` | [x] (commit 4d484eb, 23/12/2026 ; immersif 5 grades, A-VERIFIER clos le 23/12/2026) |
 | 26 | Mission Climat | Sciences | B | P5 | Définir le climat local ; conséquences du changement climatique, atténuation/adaptation. | `26-climat.md` | [ ] |
 
 Regroupements possibles si vous voulez moins de jeux : 19 + 20 (les deux guerres mondiales), 15 + 24 (reproduction), 10 + 11 (matière et mouvement).
