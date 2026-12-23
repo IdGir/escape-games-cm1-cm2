@@ -10,11 +10,11 @@ Généré le 20/09/2026 à partir de `programmation histoire-géo sciences 2026.
 | `constitution/` Le Sceau de la République | EMC, Constitution de 1958 ; couvre en grande partie « lois protectrices des droits et des libertés » (Année B, P4) |
 | `mission-geo/` et `tour-du-monde/` | Géographie (hors périmètre de cette liste) |
 
-Non couvert et hors périmètre demandé : géographie Année A (se déplacer, internet, Union européenne). Le jeu `mission-geo/` couvre en réalité les thèmes de la ligne « Année B » de la progression (organisation du territoire, inégalités, se nourrir, eau douce).
+Le jeu `mission-geo/` couvre en réalité les thèmes de la ligne « Année B » de la progression (organisation du territoire, inégalités, se nourrir, eau douce). La géographie Année A (se déplacer, Internet, Union européenne), l'EMC (programme du BO n° 24 du 13 juin 2024) et deux thèmes d'histoire du CM2 nouveaux au BO 2026 (1848-1914 ; la France depuis 1945) n'étaient pas couverts : jeux n°27 à 35, ajoutés le 24/12/2026 d'après `claude/couverture-programme-2026.md` (tableau notion par notion, sources officielles datées).
 
-## Ordre de production (26 jeux)
+## Ordre de production (26 jeux, puis 9 jeux ajoutés le 24/12/2026)
 
-Classés dans l'ordre du calendrier scolaire : la période 1 est en cours, on commence donc par elle. Dans une même période, les jeux Année A et Année B alternent : si votre classe suit l'Année A cette année, faites d'abord les jeux marqués A (et inversement).
+Les n°01 à 26 sont classés dans l'ordre du calendrier scolaire : la période 1 est en cours, on commence donc par elle. Les n°27 à 35 sont classés par priorité (géographie, puis EMC, puis histoire et sciences), la période indiquée étant celle où les jouer. Dans une même période, les jeux Année A et Année B alternent : si votre classe suit l'Année A cette année, faites d'abord les jeux marqués A (et inversement).
 
 | N° | Jeu | Matière | Année | Période | Compétence(s) du programme | Fichier prompt | Fait |
 |---|---|---|---|---|---|---|---|
@@ -44,6 +44,15 @@ Classés dans l'ordre du calendrier scolaire : la période 1 est en cours, on co
 | 24 | Le Jardin de la vie | Sciences | A | P5 | La reproduction sexuelle chez le vivant. | `24-reproduction.md` | [x] (jeu dans 685e411 et a3c4dee, sw-fichiers 8b26bc1, 26/11/2026 ; immersif 5 grades seulement, médias en attente) |
 | 25 | Le Labo des illusions | Sciences | B | P5 | Le cerveau ; mécanismes perceptifs ; stratégies d'attention et de mémorisation. | `25-cerveau.md` | [x] (commit 4d484eb, 23/12/2026 ; immersif 5 grades, A-VERIFIER clos le 23/12/2026) |
 | 26 | Mission Climat | Sciences | B | P5 | Définir le climat local ; conséquences du changement climatique, atténuation/adaptation. | `26-climat.md` | [ ] |
+| 27 | Le Grand Rallye des transports | Géographie | A | P1-P2 | Se déplacer : déplacements quotidiens, distance en km et en temps, modes de transport et infrastructures ; agglomérations et grands axes ; les migrations. | `27-se-deplacer.md` | [ ] |
+| 28 | Le Câble perdu | Géographie | A | P3-P4 | Communiquer avec Internet : usages, câbles sous-marins et satellites, inégalités d'accès (monde, 5G en France) ; bien s'informer. | `28-internet.md` | [ ] |
+| 29 | Le Passeport européen | Géographie | A | P5 | L'Union européenne : Europe et UE, dix pays membres dont les six fondateurs, un aménagement soutenu par l'UE dans la région. | `29-union-europeenne.md` | [ ] |
+| 30 | Le Conseil des enfants | EMC | A | P1 | CM1 « Faire société » : civisme (aussi en ligne), incivilités, démocratie et suffrage direct, égalité dans la dignité, fraternité et empathie. | `30-faire-societe.md` | [ ] |
+| 31 | La Mairie des jeunes citoyens | EMC | B | P4 | CM2 : citoyenneté et nationalité, droits civils et politiques, devoirs, conseil municipal ; libertés et droits fondamentaux, information fiable. | `31-citoyennete.md` | [ ] |
+| 32 | L'École de tous | EMC | B | P2 | CM2 : préjugés, stéréotypes, discriminations, harcèlement et rôle du témoin ; l'école laïque et la Charte de la laïcité (RELECTURE OBLIGATOIRE). | `32-droits-laicite.md` | [ ] |
+| 33 | Le Registre de la République | Histoire | B | P4 | CM2 : naissance de la République (1792), 1848, lois fondatrices de la IIIe République, symboles, école et laïcité, empire colonial (RELECTURE OBLIGATOIRE). | `33-france-republicaine.md` | [ ] |
+| 34 | La Capsule temporelle | Histoire | A | P5 | CM2 : la France depuis 1945, République démocratique et sociale, droits des femmes, Ve République, société transformée, construction européenne. | `34-depuis-1945.md` | [ ] |
+| 35 | Le Bureau d'études | Sciences | B | P4 | Évolution des objets ; démarche de conception : croquis, contraintes et matériaux, maquette, analyse critique. | `35-conception-objet.md` | [ ] |
 
 Regroupements possibles si vous voulez moins de jeux : 19 + 20 (les deux guerres mondiales), 15 + 24 (reproduction), 10 + 11 (matière et mouvement).
 
@@ -72,7 +81,8 @@ Si une conversation approche de 80 % de contexte, elle écrit `RECAP-<jeu>.md` �
 ## Notes
 
 - Les scénarios, titres et découpages en salles sont des propositions : Opus 5 peut les améliorer, mais le contenu de la colonne « programme » doit être couvert.
-- Trois jeux touchent des sujets sensibles (n°12 traite et plantations, n°19 et n°20 guerres mondiales) : relire attentivement avant de les proposer aux élèves.
+- Cinq jeux touchent des sujets sensibles (n°12 traite et plantations, n°19 et n°20 guerres mondiales, n°32 discriminations et laïcité, n°33 empire colonial) : relire attentivement avant de les proposer aux élèves.
+- Volontairement sans escape game : la puberté et la reproduction humaine (sciences CM1 et CM2), qui relèvent d'une séquence d'éducation à la vie affective et relationnelle menée par l'enseignant.
 - Les faits (dates, chiffres) sont à vérifier par Opus 5 sur des sources officielles ; les points non vérifiés sont listés dans `A-VERIFIER.md` de chaque jeu.
 
 ## Règles du moteur v2 (octobre 2026) — obligatoires
