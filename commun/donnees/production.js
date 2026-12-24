@@ -2,14 +2,14 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-23T19:30",
+"genere": "2026-12-24T05:13",
 "totaux": {
 "jeux": 29,
 "finis": 11,
 "sensibles": 4,
-"images": 55,
-"videos": 59,
-"sans_voix": 0,
+"images": 66,
+"videos": 64,
+"sans_voix": 1,
 "a_verifier": 7,
 "sans_credit": 27,
 "en_cours": 18
@@ -861,9 +861,20 @@ var PRODUCTION = {
 "matiere": "Histoire",
 "annee": "A",
 "dossier": "declaration",
-"immersif": "",
-"grades": 0,
-"medias": null,
+"immersif": "immersifs/declaration",
+"grades": 5,
+"medias": {
+"attendus": 16,
+"images": 11,
+"videos": 5,
+"exemples": [
+"assets/images/decors/village.webp",
+"assets/videos/transition-e1.mp4",
+"assets/images/decors/jeu-de-paume.webp",
+"assets/videos/transition-e2.mp4",
+"assets/images/decors/faubourg.webp"
+]
+},
 "voix": 0,
 "lecons": "declaration/lecons-imprimables.html",
 "evaluations": "declaration/assets/data/evaluations.json",
@@ -875,7 +886,9 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"variante immersive"
+"11 images",
+"5 vidéos",
+"voix"
 ]
 },
 {
