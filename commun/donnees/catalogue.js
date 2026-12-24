@@ -755,13 +755,14 @@ var CATALOGUE = {
    "periodes": [],
    "competences": "Repères et méthodes : planisphère (continents, océans), itinéraire et canaux, climats et paysages, échelle et transports, méridiens et fuseaux horaires. Jeu de révision, à placer librement.",
    "dossier": "tour-du-monde",
+   "immersif": "immersifs/tour-du-monde",
    "icone": "🧭",
    "libre": true,
    "couleurs": [
     "#0f4c5c",
     "#c08a3e"
    ],
-   "resume": "Le carnet de route de Phileas Fogg a disparu. Cinq escales, cinq énigmes de géographie, et le mystère du 80ᵉ jour.",
+   "resume": "Le carnet de route de Phileas Fogg a disparu. Cinq escales autour du monde, des énigmes de géographie pour cinq grades, et le mystère du 80ᵉ jour.",
    "programme": [
     "hg2026"
    ]

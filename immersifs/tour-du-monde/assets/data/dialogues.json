@@ -1,0 +1,178 @@
+{
+ "_commentaire": "Brouillon généré par le migrateur : reformuler dans le ton de chaque personnage.",
+ "accueil": {
+  "personnage": "passepartout",
+  "texte": "Bonjour, je suis Jean Passepartout, le valet de monsieur Phileas Fogg. Ce soir, au Reform Club de Londres, mon maître a parié vingt mille livres qu'il ferait le tour du monde en quatre-vingts jours. Catastrophe : son carnet de route a disparu ! Pour repartir à chaque escale, il nous faudra savoir lire la carte du monde, choisir le bon passage, prévoir le climat, calculer les distances et comprendre l'heure. À chaque escale, notez le mot qu'on vous confie : avec les cinq mots, vous rouvrirez le coffre du carnet. En route, voyageurs !"
+ },
+ "coffre": {
+  "personnage": "passepartout",
+  "texte": "Le coffre du carnet de route ne s'ouvre qu'avec le mot de chaque escale, dans l'ordre. Ensemble, ils résument le voyage : sur un planisphère, on situe les CONTINENTS et les océans ; un CANAL raccourcit les voyages ; les CLIMATS changent avec la latitude et l'altitude ; l'ÉCHELLE permet de calculer les distances ; et les FUSEAUX horaires expliquent le jour gagné de Phileas Fogg."
+ },
+ "cinematiques": {
+  "transition-e1": {
+   "titre": "Escale 1 — Le Reform Club, à Londres",
+   "plans": [
+    {
+     "decor": "reform-club",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "fogg",
+     "texte": "Bonsoir. Je pars dans un instant pour faire le tour du monde en quatre-vingts jours, et l'on m'a dérobé mon carnet de route. Je n'emmène que des compagnons capables de lire la carte du monde. Prouvez-le-moi : ce planisphère a perdu ses étiquettes. Le temps, lui, ne nous attendra pas.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e1": {
+   "titre": "Fin de la escale 1",
+   "plans": [
+    {
+     "decor": "reform-club",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "fogg",
+     "texte": "Parfait. Notez ce premier mot : CONTINENTS . Nous partons vers l'est : la France, l'Italie, puis l'Égypte. Passepartout, les bagages ! Rendez-vous au canal de Suez.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e2": {
+   "titre": "Escale 2 — Le canal de Suez",
+   "plans": [
+    {
+     "decor": "suez",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "fix",
+     "texte": "Halte-là ! Inspecteur Fix, de la police de Londres. Votre monsieur Fogg a tout l'air d'un voleur en fuite. Vous prétendez voyager avec lui ? Alors vous savez par où il passe. Prouvez-le, ou vous ne monterez pas à bord du Mongolia.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e2": {
+   "titre": "Fin de la escale 2",
+   "plans": [
+    {
+     "decor": "suez",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "fix",
+     "texte": "Hum. Vous connaissez votre géographie, je vous l'accorde. Notez le mot CANAL : sans lui, il faudrait contourner toute l'Afrique. Filez donc vers l'Inde. Je vous suis de près.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e3": {
+   "titre": "Escale 3 — La forêt de l'Inde",
+   "plans": [
+    {
+     "decor": "inde",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "aouda",
+     "texte": "Vous m'avez aidée cette nuit, je vous aiderai à mon tour. La voie ferrée s'est arrêtée à Kholby : c'est à dos d'éléphant que nous gagnerons Allahabad, où reprend le train. Monsieur Fogg collait dans son carnet les paysages traversés, et les pages se sont mêlées. On ne voyage pas sans savoir quel temps l'on va trouver.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e3": {
+   "titre": "Fin de la escale 3",
+   "plans": [
+    {
+     "decor": "inde",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "aouda",
+     "texte": "C'est cela même. Notez le mot CLIMATS : du désert à la banquise, tout dépend de la distance à l'équateur et de l'altitude. Hâtons-nous, le paquebot de Hong Kong n'attendra pas.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e4": {
+   "titre": "Escale 4 — Le train qui traverse l'Amérique",
+   "plans": [
+    {
+     "decor": "train-pacifique",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "passepartout",
+     "texte": "Sacrebleu, quel voyage ! Nous avons traversé le Pacifique, et voici l'Amérique en train. Monsieur Fogg veut un journal de bord parfait, avec les vraies distances. Moi, les calculs, ce n'est pas mon fort. Avec la carte et son échelle, vous allez m'aider, n'est-ce pas ?",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e4": {
+   "titre": "Fin de la escale 4",
+   "plans": [
+    {
+     "decor": "train-pacifique",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "passepartout",
+     "texte": "Vous êtes des as ! Notez le mot ÉCHELLE : un centimètre sur la carte, des centaines de kilomètres en vrai. Encore l'Atlantique à traverser, et nous voilà à Londres… si nous arrivons à l'heure.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e5": {
+   "titre": "Escale 5 — L'observatoire de Greenwich",
+   "plans": [
+    {
+     "decor": "greenwich",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "mabel",
+     "texte": "Bonjour, je suis Mabel, assistante de l'observatoire. Monsieur Fogg est revenu hier soir avec cinq minutes de retard, croit-il, et il pense avoir perdu son pari. Mais sur mon calendrier, nous sommes samedi 21 décembre, et il est à peine cinq heures. Quelque chose cloche dans ses comptes : aidez-moi à comprendre, et vite !",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e5": {
+   "titre": "Fin de la escale 5",
+   "plans": [
+    {
+     "decor": "greenwich",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "mabel",
+     "texte": "Le dernier mot est FUSEAUX . En allant toujours vers l'est, monsieur Fogg a gagné un jour sans s'en apercevoir. Il est encore temps : à vingt heures quarante-cinq, il entrera au Reform Club. Continents, canal, climats, échelle, fuseaux : vous avez fait le tour du monde, voyageurs !",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "fin": {
+   "titre": "Fin du voyage : le pari est gagné",
+   "plans": [
+    {
+     "decor": "greenwich",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "mabel",
+     "texte": "Le coffre est ouvert : le carnet de route est complet. Ce soir, samedi 21 décembre 1872, à vingt heures quarante-cinq, monsieur Fogg pousse la porte du Reform Club, juste à temps. Le pari est gagné, grâce au jour qu'il avait gagné sans le savoir en allant toujours vers l'est. Bravo, voyageurs : vous avez fait le tour du monde !",
+     "mouvement": "zoom"
+    }
+   ]
+  }
+ },
+ "fin_escale": {
+  "1": {
+   "personnage": "fogg",
+   "texte": "Notez le mot de cette escale, CONTINENTS : il servira à ouvrir le coffre du carnet de route."
+  },
+  "2": {
+   "personnage": "fix",
+   "texte": "Notez le mot de cette escale, CANAL : il servira à ouvrir le coffre du carnet de route."
+  },
+  "3": {
+   "personnage": "aouda",
+   "texte": "Notez le mot de cette escale, CLIMATS : il servira à ouvrir le coffre du carnet de route."
+  },
+  "4": {
+   "personnage": "passepartout",
+   "texte": "Notez le mot de cette escale, ÉCHELLE : il servira à ouvrir le coffre du carnet de route."
+  },
+  "5": {
+   "personnage": "mabel",
+   "texte": "Notez le mot de cette escale, FUSEAUX : il servira à ouvrir le coffre du carnet de route."
+  }
+ }
+}

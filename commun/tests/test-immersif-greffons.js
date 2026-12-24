@@ -9,7 +9,7 @@ const fs = require("fs"), path = require("path");
 const { charger, compteur, dodo, attendreQue, clic, RACINE } = require("../../outils-tests/charge");
 const T = compteur("Outils communs dans les variantes immersives"); const ok = T.ok;
 const J = j => path.join(RACINE, "immersifs", j);
-const IMM = ["alimentation", "chateau-fort", "constitution", "electricite", "etats-matiere", "grandes-explorations", "lumiere", "melanges", "mouvement", "moyen-age-abbaye", "naissances-animaux", "objets-techniques", "renaissance", "station-meteo", "traite-colonies", "versailles", "vivant-ecosystemes", "grande-guerre", "seconde-guerre", "terre-active", "reproduction", "napoleon-republique", "programmation-robot", "age-industriel", "europe", "cerveau"];
+const IMM = ["alimentation", "chateau-fort", "constitution", "electricite", "etats-matiere", "grandes-explorations", "lumiere", "melanges", "mouvement", "moyen-age-abbaye", "naissances-animaux", "objets-techniques", "renaissance", "station-meteo", "traite-colonies", "versailles", "vivant-ecosystemes", "grande-guerre", "seconde-guerre", "terre-active", "reproduction", "napoleon-republique", "programmation-robot", "age-industriel", "europe", "cerveau", "tour-du-monde"];
 const avant = w => { w.VML_RAPIDE = true; };
 const SECTIONS = {};
 const donnees = j => JSON.parse(fs.readFileSync(path.join(J(j), "assets/data/enigmes.json"), "utf8"));
@@ -331,7 +331,7 @@ SECTIONS.defaut = async () => {
   ok(avecImm.every(j => fs.existsSync(path.join(RACINE, j.immersif, "index.html"))), "catalogue : chaque variante existe");
   ok(C.CATALOGUE_JEU.adresse(avecImm[0]) === avecImm[0].immersif && C.CATALOGUE_JEU.classique(avecImm[0]) === avecImm[0].dossier, "CATALOGUE_JEU.adresse = immersif, classique = dossier");
   const sans = C.CATALOGUE.jeux.filter(j => j.dossier && !j.immersif).map(j => j.dossier).sort().join();
-  ok(sans === "declaration,tour-du-monde", `sans variante immersive : ${sans} (restent à l'adresse classique)`);
+  ok(sans === "declaration", `sans variante immersive : ${sans} (restent à l'adresse classique)`);
   // accueil de la collection : « Jouer » mène à l'immersif, la version classique est proposée
   const A = await charger(RACINE, "", { page: "index.html", attente: 500 });
   const d = A.w.document;
@@ -354,6 +354,8 @@ SECTIONS.defaut = async () => {
   for (const j of AVEC_CL) {
     const I = await charger(J(j), "", { avant, attente: 400 });
     ok(I.w.document.getElementById("lien-classique").getAttribute("href") === `../../${j}/`, `${j} immersif : lien « Version classique »`);
+    // tour-du-monde : la version classique est laissée intacte (décision du 24/12/2026) ; l'accueil et le catalogue mènent à l'immersif
+    if (j === "tour-du-monde") continue;
     const html = fs.readFileSync(path.join(RACINE, j, "index.html"), "utf8");
     ok(html.includes(`href="../immersifs/${j}/"`) && /lien-immersif/.test(html), `${j} classique : lien « version immersive »`);
   }

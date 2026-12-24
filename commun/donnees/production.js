@@ -2,14 +2,14 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-23T19:30",
+"genere": "2026-12-24T05:29",
 "totaux": {
 "jeux": 29,
 "finis": 11,
 "sensibles": 4,
-"images": 55,
-"videos": 59,
-"sans_voix": 0,
+"images": 65,
+"videos": 64,
+"sans_voix": 1,
 "a_verifier": 7,
 "sans_credit": 27,
 "en_cours": 18
@@ -952,9 +952,20 @@ var PRODUCTION = {
 "matiere": "Géographie",
 "annee": "AB",
 "dossier": "tour-du-monde",
-"immersif": "",
-"grades": 0,
-"medias": null,
+"immersif": "immersifs/tour-du-monde",
+"grades": 5,
+"medias": {
+"attendus": 15,
+"images": 10,
+"videos": 5,
+"exemples": [
+"assets/images/decors/reform-club.webp",
+"assets/videos/transition-e1.mp4",
+"assets/images/decors/suez.webp",
+"assets/videos/transition-e2.mp4",
+"assets/images/decors/inde.webp"
+]
+},
 "voix": 0,
 "lecons": "tour-du-monde/lecons-imprimables.html",
 "evaluations": "tour-du-monde/assets/data/evaluations.json",
@@ -966,7 +977,9 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"variante immersive"
+"10 images",
+"5 vidéos",
+"voix"
 ]
 }
 ],
