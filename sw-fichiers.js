@@ -1,6 +1,6 @@
 /* Fichier GÉNÉRÉ par outils-pwa/maj-hors-ligne.py — ne pas modifier à la main.
    Liste des fichiers gardés hors connexion par sw.js (application installable). */
-self.VERSION_HORS_LIGNE = "ff8c9eb45a";
+self.VERSION_HORS_LIGNE = "6eba35b89d";
 self.FICHIERS_CODE = [
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/index.html",
 "Michel strogoff/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/michel-strogoff-escape-game-michel-strogoff-escape-game-a4dee/package-lock.json",
@@ -73,8 +73,6 @@ self.FICHIERS_CODE = [
 "commun/donnees/familles.js",
 "commun/donnees/lsu.js",
 "commun/donnees/mascotte.js",
-"commun/donnees/production.js",
-"commun/donnees/production.js",
 "commun/donnees/production.js",
 "commun/donnees/trophees.js",
 "commun/icones/icone-192.png",

@@ -343,10 +343,10 @@ SECTIONS.defaut = async () => {
     const carte = [...d.querySelectorAll("article")].find(a => a.querySelector(`a.jouer[href="immersifs/${j}/"]`));
     ok(!!carte && (SANS_CL.includes(j) ? !carte.querySelector("a.classique") : !!carte.querySelector(`a.classique[href="${j}/"]`)) && !!carte.querySelector(`a.prof[href="immersifs/${j}/prof.html"]`), `accueil : ${j} → immersif par défaut, ${SANS_CL.includes(j) ? "sans" : "avec"} lien « version classique », tableau de bord`);
   }
-  ok(!!d.querySelector('a.jouer[href="tour-du-monde/"]') && !!d.querySelector('a.jouer[href="immersifs/mission-geo/"]'), "accueil : les jeux sans variante gardent leur adresse");
+  ok(!!d.querySelector('a.jouer[href="immersifs/tour-du-monde/"]') && !!d.querySelector('a.jouer[href="immersifs/declaration/"]') && !!d.querySelector('a.jouer[href="immersifs/mission-geo/"]'), "accueil : les anciens jeux sans variante (tour-du-monde, declaration, mission-geo) mènent à leur version immersive");
   ok(/version immersive/.test(d.body.textContent), "accueil : la version immersive est annoncée");
   const frise = [...d.querySelectorAll("#frise a.frise-jeu")].map(a => a.getAttribute("href"));
-  ok(IMM.every(j => frise.includes(`immersifs/${j}/`)) && frise.includes("tour-du-monde/"), "frise de l'année : variantes immersives par défaut");
+  ok(IMM.every(j => frise.includes(`immersifs/${j}/`)), "frise de l'année : variantes immersives par défaut");
   ok(A.erreurs.length === 0, "accueil : erreurs JS " + A.erreurs.join(" | "));
   // vue d'ensemble de l'année
   const Y = await charger(RACINE, "", { page: "annee.html", attente: 800 });
