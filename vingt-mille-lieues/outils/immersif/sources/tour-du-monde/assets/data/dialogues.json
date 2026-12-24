@@ -1,0 +1,153 @@
+{
+ "metadata": {
+  "jeu": "Le Tour du monde en 80 jours",
+  "sujet": "Géographie, cycle 3 : se repérer sur un planisphère (continents, océans, équateur), se déplacer dans le monde (itinéraire, canaux, détroits), climats et paysages, lire une carte et utiliser son échelle, méridiens et fuseaux horaires",
+  "niveaux": [
+   "CM1",
+   "CM2"
+  ],
+  "phrase_bilan": "Sur un planisphère, on situe les CONTINENTS et les océans ; un CANAL raccourcit les voyages ; les CLIMATS changent avec la latitude et l'altitude ; l'ÉCHELLE permet de calculer les distances ; et les FUSEAUX horaires expliquent le jour gagné de Phileas Fogg.",
+  "sources": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026), repères et méthodes de géographie : se repérer sur un planisphère, lire une carte (légende, échelle), situer les climats ; J. Verne, « Le Tour du monde en quatre-vingts jours » (feuilleton du Temps, 1872 ; Hetzel, 1873), Wikisource, chapitres III et XXXVII. Détail : immersifs/tour-du-monde/A-VERIFIER.md.",
+  "vigilance": "Personnages du roman de J. Verne (domaine public) et une assistante inventée ; aucune personne réelle ne parle. Les fuseaux horaires légaux datent de la fin du XIXᵉ siècle : à l'escale 5, ce sont ceux d'aujourd'hui, présentés comme tels."
+ },
+ "personnages": {
+  "passepartout": {
+   "nom": "Jean Passepartout",
+   "role": "valet français de Phileas Fogg, ancien gymnaste, guide des élèves"
+  },
+  "fogg": {
+   "nom": "Phileas Fogg",
+   "role": "gentleman anglais du Reform Club, qui a parié de faire le tour du monde en quatre-vingts jours"
+  },
+  "fix": {
+   "nom": "L'inspecteur Fix",
+   "role": "policier anglais persuadé que Fogg est un voleur"
+  },
+  "aouda": {
+   "nom": "Mrs Aouda",
+   "role": "jeune femme indienne sauvée par Fogg et Passepartout"
+  },
+  "mabel": {
+   "nom": "Mabel Thorne",
+   "role": "jeune assistante de l'observatoire de Greenwich (personnage inventé)"
+  }
+ },
+ "intro_accueil": "Bonjour, je suis Jean Passepartout, le valet de monsieur Phileas Fogg. Ce soir, au Reform Club de Londres, mon maître a parié vingt mille livres qu'il ferait le tour du monde en quatre-vingts jours. Catastrophe : son carnet de route a disparu ! Pour repartir à chaque escale, il nous faudra savoir lire la carte du monde, choisir le bon passage, prévoir le climat, calculer les distances et comprendre l'heure. À chaque escale, notez le mot qu'on vous confie : avec les cinq mots, vous rouvrirez le coffre du carnet. En route, voyageurs !",
+ "salles": [
+  {
+   "num": 1,
+   "titre": "Le Reform Club, à Londres",
+   "decor": "reform-club",
+   "motCle": "CONTINENTS",
+   "lieu": "Le Reform Club, à Londres — mercredi 2 octobre 1872, au soir",
+   "description": "Le grand salon du club : un feu dans la cheminée, des fauteuils de cuir, un globe terrestre sur un guéridon d'acajou et, au mur, un grand planisphère dont les étiquettes ont été arrachées.",
+   "sens": [
+    "À voir : le globe qui tourne doucement",
+    "À entendre : la pluie sur les vitres",
+    "À sentir : l'odeur du feu de bois"
+   ],
+   "dialogue_intro": {
+    "perso": "fogg",
+    "nom": "Phileas Fogg",
+    "texte": "Bonsoir. Je pars dans un instant pour faire le tour du monde en quatre-vingts jours, et l'on m'a dérobé mon carnet de route. Je n'emmène que des compagnons capables de lire la carte du monde. Prouvez-le-moi : ce planisphère a perdu ses étiquettes. Le temps, lui, ne nous attendra pas."
+   },
+   "dialogue_reussite": {
+    "perso": "fogg",
+    "nom": "Phileas Fogg",
+    "texte": "Parfait. Notez ce premier mot : <b>CONTINENTS</b>. Nous partons vers l'est : la France, l'Italie, puis l'Égypte. Passepartout, les bagages ! Rendez-vous au canal de Suez."
+   }
+  },
+  {
+   "num": 2,
+   "titre": "Le canal de Suez",
+   "decor": "suez",
+   "motCle": "CANAL",
+   "lieu": "Le port de Suez, en Égypte — mercredi 9 octobre 1872",
+   "description": "Le quai brûlant de Suez, au bord du canal ouvert trois ans plus tôt. Le paquebot Mongolia fume au mouillage ; sur une caisse, un plan du canal tout froissé et le carnet noir de l'inspecteur Fix.",
+   "sens": [
+    "À voir : la longue tranchée d'eau bleue dans le désert",
+    "À entendre : la sirène du paquebot",
+    "À sentir : le sable chaud et le charbon"
+   ],
+   "dialogue_intro": {
+    "perso": "fix",
+    "nom": "L'inspecteur Fix",
+    "texte": "Halte-là ! Inspecteur Fix, de la police de Londres. Votre monsieur Fogg a tout l'air d'un voleur en fuite. Vous prétendez voyager avec lui ? Alors vous savez par où il passe. Prouvez-le, ou vous ne monterez pas à bord du Mongolia."
+   },
+   "dialogue_reussite": {
+    "perso": "fix",
+    "nom": "L'inspecteur Fix",
+    "texte": "Hum. Vous connaissez votre géographie, je vous l'accorde. Notez le mot <b>CANAL</b> : sans lui, il faudrait contourner toute l'Afrique. Filez donc vers l'Inde. Je vous suis de près."
+   }
+  },
+  {
+   "num": 3,
+   "titre": "La forêt de l'Inde",
+   "decor": "inde",
+   "motCle": "CLIMATS",
+   "lieu": "Une forêt de l'Inde, sur la route d'Allahabad — octobre 1872",
+   "description": "Une clairière dans la forêt, loin de la voie ferrée inachevée qui s'est arrêtée au hameau de Kholby. L'éléphant Kiouni se repose sous les arbres ; sur une malle, le carnet des paysages et une carte coloriée ; au loin, des sommets enneigés percent la brume de chaleur.",
+   "sens": [
+    "À voir : l'éléphant qui agite ses oreilles à l'ombre",
+    "À entendre : les cris des singes dans les arbres",
+    "À sentir : la terre humide et chaude"
+   ],
+   "dialogue_intro": {
+    "perso": "aouda",
+    "nom": "Mrs Aouda",
+    "texte": "Vous m'avez aidée cette nuit, je vous aiderai à mon tour. La voie ferrée s'est arrêtée à Kholby : c'est à dos d'éléphant que nous gagnerons Allahabad, où reprend le train. Monsieur Fogg collait dans son carnet les paysages traversés, et les pages se sont mêlées. On ne voyage pas sans savoir quel temps l'on va trouver."
+   },
+   "dialogue_reussite": {
+    "perso": "aouda",
+    "nom": "Mrs Aouda",
+    "texte": "C'est cela même. Notez le mot <b>CLIMATS</b> : du désert à la banquise, tout dépend de la distance à l'équateur et de l'altitude. Hâtons-nous, le paquebot de Hong Kong n'attendra pas."
+   }
+  },
+  {
+   "num": 4,
+   "titre": "Le train qui traverse l'Amérique",
+   "decor": "train-pacifique",
+   "motCle": "ÉCHELLE",
+   "lieu": "Un wagon du train de San Francisco à New York — décembre 1872",
+   "description": "Un wagon de bois verni qui file à travers les grandes plaines enneigées. Sur une tablette, le journal de bord, une carte des États-Unis, un crayon et une règle ; par la fenêtre, des poteaux télégraphiques défilent.",
+   "sens": [
+    "À voir : la plaine blanche qui défile",
+    "À entendre : le sifflet de la locomotive",
+    "À sentir : la fumée du charbon"
+   ],
+   "dialogue_intro": {
+    "perso": "passepartout",
+    "nom": "Jean Passepartout",
+    "texte": "Sacrebleu, quel voyage ! Nous avons traversé le Pacifique, et voici l'Amérique en train. Monsieur Fogg veut un journal de bord parfait, avec les vraies distances. Moi, les calculs, ce n'est pas mon fort. Avec la carte et son échelle, vous allez m'aider, n'est-ce pas ?"
+   },
+   "dialogue_reussite": {
+    "perso": "passepartout",
+    "nom": "Jean Passepartout",
+    "texte": "Vous êtes des as ! Notez le mot <b>ÉCHELLE</b> : un centimètre sur la carte, des centaines de kilomètres en vrai. Encore l'Atlantique à traverser, et nous voilà à Londres… si nous arrivons à l'heure."
+   }
+  },
+  {
+   "num": 5,
+   "titre": "L'observatoire de Greenwich",
+   "decor": "greenwich",
+   "motCle": "FUSEAUX",
+   "lieu": "L'observatoire royal de Greenwich, près de Londres — samedi 21 décembre 1872, en fin d'après-midi",
+   "description": "La salle des horloges de l'observatoire : des pendules alignées, un grand globe, une ligne de laiton au sol qui marque le méridien d'origine et, sur une table, le coffre du carnet de route.",
+   "sens": [
+    "À voir : la ligne de laiton du méridien",
+    "À entendre : le tic-tac de dizaines d'horloges",
+    "À sentir : le froid de décembre"
+   ],
+   "dialogue_intro": {
+    "perso": "mabel",
+    "nom": "Mabel Thorne",
+    "texte": "Bonjour, je suis Mabel, assistante de l'observatoire. Monsieur Fogg est revenu hier soir avec cinq minutes de retard, croit-il, et il pense avoir perdu son pari. Mais sur mon calendrier, nous sommes samedi 21 décembre, et il est à peine cinq heures. Quelque chose cloche dans ses comptes : aidez-moi à comprendre, et vite !"
+   },
+   "dialogue_fin": {
+    "perso": "mabel",
+    "nom": "Mabel Thorne",
+    "texte": "Le dernier mot est <b>FUSEAUX</b>. En allant toujours vers l'est, monsieur Fogg a gagné un jour sans s'en apercevoir. Il est encore temps : à vingt heures quarante-cinq, il entrera au Reform Club. Continents, canal, climats, échelle, fuseaux : vous avez fait le tour du monde, voyageurs !"
+   }
+  }
+ ]
+}

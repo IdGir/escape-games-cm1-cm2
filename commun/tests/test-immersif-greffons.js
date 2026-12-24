@@ -9,9 +9,9 @@ const fs = require("fs"), path = require("path");
 const { charger, compteur, dodo, attendreQue, clic, RACINE } = require("../../outils-tests/charge");
 const T = compteur("Outils communs dans les variantes immersives"); const ok = T.ok;
 const J = j => path.join(RACINE, "immersifs", j);
-const IMM = ["alimentation", "chateau-fort", "constitution", "electricite", "etats-matiere", "grandes-explorations", "lumiere", "melanges", "mouvement", "moyen-age-abbaye", "naissances-animaux", "objets-techniques", "renaissance", "station-meteo", "traite-colonies", "versailles", "vivant-ecosystemes", "grande-guerre", "seconde-guerre", "terre-active", "reproduction", "napoleon-republique", "programmation-robot", "age-industriel", "europe", "cerveau", "climat", "declaration"];
-// Jeux d'origine dont la page classique reste intacte (pas de lien « version immersive » ajouté) : declaration/ n'est pas modifié.
-const CLASSIQUE_FIGE = ["declaration"];
+const IMM = ["alimentation", "chateau-fort", "constitution", "electricite", "etats-matiere", "grandes-explorations", "lumiere", "melanges", "mouvement", "moyen-age-abbaye", "naissances-animaux", "objets-techniques", "renaissance", "station-meteo", "traite-colonies", "versailles", "vivant-ecosystemes", "grande-guerre", "seconde-guerre", "terre-active", "reproduction", "napoleon-republique", "programmation-robot", "age-industriel", "europe", "cerveau", "climat", "declaration", "tour-du-monde"];
+// Jeux d'origine dont la page classique reste intacte (pas de lien « version immersive » ajouté) : declaration/ et tour-du-monde/ ne sont pas modifiés.
+const CLASSIQUE_FIGE = ["declaration", "tour-du-monde"];
 const avant = w => { w.VML_RAPIDE = true; };
 const SECTIONS = {};
 const donnees = j => JSON.parse(fs.readFileSync(path.join(J(j), "assets/data/enigmes.json"), "utf8"));
@@ -333,7 +333,7 @@ SECTIONS.defaut = async () => {
   ok(avecImm.every(j => fs.existsSync(path.join(RACINE, j.immersif, "index.html"))), "catalogue : chaque variante existe");
   ok(C.CATALOGUE_JEU.adresse(avecImm[0]) === avecImm[0].immersif && C.CATALOGUE_JEU.classique(avecImm[0]) === avecImm[0].dossier, "CATALOGUE_JEU.adresse = immersif, classique = dossier");
   const sans = C.CATALOGUE.jeux.filter(j => j.dossier && !j.immersif).map(j => j.dossier).sort().join();
-  ok(sans === "tour-du-monde", `sans variante immersive : ${sans} (restent à l'adresse classique)`);
+  ok(sans === "", `sans variante immersive : ${sans} (tous les jeux ont une variante immersive)`);
   // accueil de la collection : « Jouer » mène à l'immersif, la version classique est proposée
   const A = await charger(RACINE, "", { page: "index.html", attente: 500 });
   const d = A.w.document;

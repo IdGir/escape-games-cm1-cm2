@@ -2,17 +2,17 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-24T05:28",
+"genere": "2026-12-24T10:10",
 "totaux": {
 "jeux": 30,
-"finis": 11,
+"finis": 13,
 "sensibles": 4,
-"images": 77,
-"videos": 69,
-"sans_voix": 2,
+"images": 87,
+"videos": 66,
+"sans_voix": 3,
 "a_verifier": 7,
 "sans_credit": 27,
-"en_cours": 19
+"en_cours": 17
 },
 "jeux": [
 {
@@ -56,12 +56,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 3,
-"exemples": [
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 62,
 "lecons": "chateau-fort/lecons-imprimables.html",
@@ -72,10 +68,8 @@ var PRODUCTION = {
 "points": [],
 "sans_credit": 0,
 "sensible": "",
-"etat": "en-cours",
-"manque": [
-"3 vidéos"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "station-meteo",
@@ -146,10 +140,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 1,
-"exemples": [
-"assets/videos/transition-e5.mp4"
-]
+"videos": 0,
+"exemples": []
 },
 "voix": 53,
 "lecons": "melanges/lecons-imprimables.html",
@@ -160,10 +152,8 @@ var PRODUCTION = {
 "points": [],
 "sans_credit": 0,
 "sensible": "",
-"etat": "en-cours",
-"manque": [
-"1 vidéo"
-]
+"etat": "fini",
+"manque": []
 },
 {
 "id": "versailles",
@@ -206,12 +196,8 @@ var PRODUCTION = {
 "medias": {
 "attendus": 15,
 "images": 0,
-"videos": 5,
+"videos": 1,
 "exemples": [
-"assets/videos/transition-e1.mp4",
-"assets/videos/transition-e2.mp4",
-"assets/videos/transition-e3.mp4",
-"assets/videos/transition-e4.mp4",
 "assets/videos/transition-e5.mp4"
 ]
 },
@@ -226,7 +212,7 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"5 vidéos"
+"1 vidéo"
 ]
 },
 {
@@ -1007,9 +993,20 @@ var PRODUCTION = {
 "matiere": "Géographie",
 "annee": "AB",
 "dossier": "tour-du-monde",
-"immersif": "",
-"grades": 0,
-"medias": null,
+"immersif": "immersifs/tour-du-monde",
+"grades": 5,
+"medias": {
+"attendus": 15,
+"images": 10,
+"videos": 5,
+"exemples": [
+"assets/images/decors/reform-club.webp",
+"assets/videos/transition-e1.mp4",
+"assets/images/decors/suez.webp",
+"assets/videos/transition-e2.mp4",
+"assets/images/decors/inde.webp"
+]
+},
 "voix": 0,
 "lecons": "tour-du-monde/lecons-imprimables.html",
 "evaluations": "tour-du-monde/assets/data/evaluations.json",
@@ -1021,7 +1018,9 @@ var PRODUCTION = {
 "sensible": "",
 "etat": "en-cours",
 "manque": [
-"variante immersive"
+"10 images",
+"5 vidéos",
+"voix"
 ]
 }
 ],
