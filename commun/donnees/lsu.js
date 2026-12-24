@@ -150,6 +150,10 @@ var LSU = {
   "cerveau": {
    "organe": ["sc-vivant", "="], "sens": ["sc-vivant", "="], "illusions": ["sc-vivant", "~"],
    "attention": ["sc-outils", "~"], "memoire": ["sc-outils", "~"]
+  },
+  "climat": {
+   "meteo": ["sc-terre", "="], "cheznous": ["sc-terre", "="], "serre": ["sc-terre", "~"],
+   "consequences": ["sc-terre", "="], "agir": ["sc-terre", "="]
   }
  }
 };

@@ -2,17 +2,17 @@
    État de production des jeux, lu par le tableau de bord (enseignant.html) quand le serveur local
    n'est pas là (site en ligne). Avec le serveur : /api/production, recalculé en direct. */
 var PRODUCTION = {
-"genere": "2026-12-23T19:30",
+"genere": "2026-12-24T05:06",
 "totaux": {
-"jeux": 29,
+"jeux": 30,
 "finis": 11,
 "sensibles": 4,
-"images": 55,
-"videos": 59,
-"sans_voix": 0,
+"images": 66,
+"videos": 64,
+"sans_voix": 1,
 "a_verifier": 7,
 "sans_credit": 27,
-"en_cours": 18
+"en_cours": 19
 },
 "jeux": [
 {
@@ -847,6 +847,48 @@ var PRODUCTION = {
 "manque": [
 "11 images",
 "5 vidéos",
+"évaluations",
+"affiche",
+"bande-annonce",
+"carte de l'accueil « médias en attente »"
+]
+},
+{
+"id": "climat",
+"num": "26",
+"titre": "Mission Climat",
+"icone": "🌍",
+"matiere": "Sciences",
+"annee": "B",
+"dossier": "climat",
+"immersif": "immersifs/climat",
+"grades": 5,
+"medias": {
+"attendus": 16,
+"images": 11,
+"videos": 5,
+"exemples": [
+"assets/images/decors/station.webp",
+"assets/videos/transition-e1.mp4",
+"assets/images/decors/ferme.webp",
+"assets/videos/transition-e2.mp4",
+"assets/images/decors/atmosphere.webp"
+]
+},
+"voix": 0,
+"lecons": "climat/lecons-imprimables.html",
+"evaluations": "",
+"affiche": "",
+"bande_annonce": "",
+"a_verifier": 0,
+"points": [],
+"sans_credit": 0,
+"sensible": "",
+"etat": "en-cours",
+"manque": [
+"11 images",
+"5 vidéos",
+"voix",
 "évaluations",
 "affiche",
 "bande-annonce",

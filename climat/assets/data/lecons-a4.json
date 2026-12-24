@@ -1,0 +1,94 @@
+{
+ "_commentaire": "Généré par outils-lecons/construire.py — ne pas modifier à la main : éditer outils-lecons/jeux/climat.py puis relancer.",
+ "jeu": {
+  "titre": "Mission Climat",
+  "matiere": "Sciences",
+  "theme": "Le climat local : météo et climat, le climat de chez nous, l'effet de serre, quelques conséquences du changement climatique, atténuer ou s'adapter",
+  "couleur": "#2f6b5a",
+  "accent": "#2f6f9f",
+  "couleur_pale": "#e8f0ec",
+  "accent_pale": "#e1edf6"
+ },
+ "lecons": {
+  "meteo": {
+   "competence": "Définir le climat local comme l'ensemble des conditions météorologiques pendant plusieurs années dans une région ; distinguer climat et météorologie.",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Une question de durée"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Météo ou climat ?",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 116\" role=\"img\" aria-label=\"Tableau : météo ou climat\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#2f6b5a\"/><text x=\"34.1\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" ></text><text x=\"136.2\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >La météo</text><text x=\"282.2\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Le climat</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >Durée</text><text x=\"73.1\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >quelques heures ou quelques jours</text><text x=\"209.3\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >au moins trente ans</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >Exemple</text><text x=\"73.1\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >demain, il pleuvra à Dijon</text><text x=\"209.3\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >à Dijon, juillet est en moyenne le mois le plus chaud</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >Mesures</text><text x=\"73.1\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >thermomètre, pluviomètre, anémomètre</text><text x=\"209.3\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >moyennes des mesures (normales 1991-2020)</text><line x1=\"68.1\" y1=\"0\" x2=\"68.1\" y2=\"115.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><line x1=\"204.3\" y1=\"0\" x2=\"204.3\" y2=\"115.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"115.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Source : programme de sciences et technologie du cycle 3 (2026) ; Météo-France, normales 1991-2020."
+    }
+   ]
+  },
+  "cheznous": {
+   "competence": "Exploiter des données moyennes de pluviométrie et de température sur plusieurs décennies pour décrire le climat local et le comparer avec un autre lieu.",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Le climatogramme de Dijon"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Graphique",
+     "titre": "Pour comparer : le climat de Brest",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"Climatogramme de Brest-Guipavas\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><line x1=\"36.872727272727275\" y1=\"224.5\" x2=\"320.2909090909091\" y2=\"224.5\" stroke=\"#dde2e7\" stroke-width=\"0.8\"/><text x=\"32.9\" y=\"229.2\" font-size=\"11.3\" text-anchor=\"end\" fill=\"#c0392b\" font-weight=\"400\" >0</text><text x=\"324.3\" y=\"229.2\" font-size=\"11.3\" text-anchor=\"start\" fill=\"#2f6690\" font-weight=\"400\" >0</text><line x1=\"36.872727272727275\" y1=\"182.2\" x2=\"320.2909090909091\" y2=\"182.2\" stroke=\"#dde2e7\" stroke-width=\"0.8\"/><text x=\"32.9\" y=\"186.8\" font-size=\"11.3\" text-anchor=\"end\" fill=\"#c0392b\" font-weight=\"400\" >10</text><text x=\"324.3\" y=\"186.8\" font-size=\"11.3\" text-anchor=\"start\" fill=\"#2f6690\" font-weight=\"400\" >20</text><line x1=\"36.872727272727275\" y1=\"139.8\" x2=\"320.2909090909091\" y2=\"139.8\" stroke=\"#dde2e7\" stroke-width=\"0.8\"/><text x=\"32.9\" y=\"144.5\" font-size=\"11.3\" text-anchor=\"end\" fill=\"#c0392b\" font-weight=\"400\" >20</text><text x=\"324.3\" y=\"144.5\" font-size=\"11.3\" text-anchor=\"start\" fill=\"#2f6690\" font-weight=\"400\" >40</text><line x1=\"36.872727272727275\" y1=\"97.5\" x2=\"320.2909090909091\" y2=\"97.5\" stroke=\"#dde2e7\" stroke-width=\"0.8\"/><text x=\"32.9\" y=\"102.2\" font-size=\"11.3\" text-anchor=\"end\" fill=\"#c0392b\" font-weight=\"400\" >30</text><text x=\"324.3\" y=\"102.2\" font-size=\"11.3\" text-anchor=\"start\" fill=\"#2f6690\" font-weight=\"400\" >60</text><line x1=\"36.872727272727275\" y1=\"55.2\" x2=\"320.2909090909091\" y2=\"55.2\" stroke=\"#dde2e7\" stroke-width=\"0.8\"/><text x=\"32.9\" y=\"59.9\" font-size=\"11.3\" text-anchor=\"end\" fill=\"#c0392b\" font-weight=\"400\" >40</text><text x=\"324.3\" y=\"59.9\" font-size=\"11.3\" text-anchor=\"start\" fill=\"#2f6690\" font-weight=\"400\" >80</text><rect x=\"41.4\" y=\"-77.3\" width=\"14.6\" height=\"301.7\" fill=\"#5b9bd5\"/><rect x=\"65.0\" y=\"-26.7\" width=\"14.6\" height=\"251.2\" fill=\"#5b9bd5\"/><rect x=\"88.6\" y=\"50.5\" width=\"14.6\" height=\"173.9\" fill=\"#5b9bd5\"/><rect x=\"112.2\" y=\"30.2\" width=\"14.6\" height=\"194.2\" fill=\"#5b9bd5\"/><rect x=\"135.8\" y=\"66.6\" width=\"14.6\" height=\"157.9\" fill=\"#5b9bd5\"/><rect x=\"159.5\" y=\"87.8\" width=\"14.6\" height=\"136.7\" fill=\"#5b9bd5\"/><rect x=\"183.1\" y=\"74.9\" width=\"14.6\" height=\"149.6\" fill=\"#5b9bd5\"/><rect x=\"206.7\" y=\"65.1\" width=\"14.6\" height=\"159.3\" fill=\"#5b9bd5\"/><rect x=\"230.3\" y=\"58.2\" width=\"14.6\" height=\"166.3\" fill=\"#5b9bd5\"/><rect x=\"253.9\" y=\"-49.3\" width=\"14.6\" height=\"273.8\" fill=\"#5b9bd5\"/><rect x=\"277.5\" y=\"-85.9\" width=\"14.6\" height=\"310.4\" fill=\"#5b9bd5\"/><rect x=\"301.2\" y=\"-102.7\" width=\"14.6\" height=\"327.1\" fill=\"#5b9bd5\"/><polyline points=\"48.7,194.4 72.3,194.4 95.9,188.1 119.5,181.7 143.2,170.3 166.8,159.7 190.4,152.5 214.0,152.1 237.6,159.3 261.2,170.3 284.9,183.0 308.5,191.9\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"48.7\" cy=\"194.4\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"48.7\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >J</text><circle cx=\"72.3\" cy=\"194.4\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"72.3\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >F</text><circle cx=\"95.9\" cy=\"188.1\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"95.9\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >M</text><circle cx=\"119.5\" cy=\"181.7\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"119.5\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >A</text><circle cx=\"143.2\" cy=\"170.3\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"143.2\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >M</text><circle cx=\"166.8\" cy=\"159.7\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"166.8\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >J</text><circle cx=\"190.4\" cy=\"152.5\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"190.4\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >J</text><circle cx=\"214.0\" cy=\"152.1\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"214.0\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >A</text><circle cx=\"237.6\" cy=\"159.3\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"237.6\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >S</text><circle cx=\"261.2\" cy=\"170.3\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"261.2\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >O</text><circle cx=\"284.9\" cy=\"183.0\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"284.9\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >N</text><circle cx=\"308.5\" cy=\"191.9\" r=\"2.4\" fill=\"#c0392b\"/><text x=\"308.5\" y=\"240.8\" font-size=\"12.1\" text-anchor=\"middle\" fill=\"#1f2328\" font-weight=\"400\" >D</text><line x1=\"36.872727272727275\" y1=\"224.47272727272727\" x2=\"320.2909090909091\" y2=\"224.47272727272727\" stroke=\"#5b6470\"/><text x=\"4.0\" y=\"21.3\" font-size=\"11.3\" text-anchor=\"start\" fill=\"#c0392b\" font-weight=\"700\" >Température (°C)</text><text x=\"356.0\" y=\"21.3\" font-size=\"11.3\" text-anchor=\"end\" fill=\"#2f6690\" font-weight=\"700\" >Précipitations (mm)</text></svg>",
+     "legende": "Source : Météo-France, fiche climatologique de Brest-Guipavas, statistiques 1991-2020."
+    }
+   ]
+  },
+  "serre": {
+   "competence": "Relier, par des arguments scientifiques accessibles, météorologie et climat aux enjeux du changement climatique (première approche de l'effet de serre).",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "L'effet de serre"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "D'où viennent les gaz ?",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"Tableau : d&#x27;où viennent les gaz\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#2f6b5a\"/><text x=\"106.7\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Activité humaine</text><text x=\"286.7\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Gaz rejeté</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >brûler du charbon, du pétrole, du gaz</text><text x=\"218.3\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >dioxyde de carbone</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >couper les forêts</text><text x=\"218.3\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >dioxyde de carbone</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >élever des vaches</text><text x=\"218.3\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >méthane</text><rect x=\"0.5\" y=\"114.2\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >épandre des engrais azotés</text><text x=\"218.3\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >protoxyde d'azote</text><line x1=\"213.3\" y1=\"0\" x2=\"213.3\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"144.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Source : ministère de la Transition écologique ; SDES, Chiffres clés du climat 2026."
+    }
+   ]
+  },
+  "consequences": {
+   "competence": "Décrire quelques conséquences du changement climatique récent sur son environnement proche.",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Du réchauffement à la hausse du niveau de la mer"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Tableau",
+     "titre": "Des faits mesurés et datés",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"Tableau : quelques valeurs mesurées\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"26.9\" fill=\"#2f6b5a\"/><text x=\"84.7\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Observation</text><text x=\"217.1\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Valeur</text><text x=\"312.4\" y=\"18.4\" font-size=\"12.8\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >Source</text><text x=\"5.0\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >réchauffement mondial (2016-2025)</text><text x=\"174.4\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >+1,26 °C</text><text x=\"269.7\" y=\"43.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >SDES, 2026</text><rect x=\"0.5\" y=\"56.0\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >réchauffement en France (2016-2025)</text><text x=\"174.4\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >+2,2 °C</text><text x=\"269.7\" y=\"72.3\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >SDES, 2026</text><text x=\"5.0\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >niveau moyen des mers (1901-2018)</text><text x=\"174.4\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >+20 cm environ</text><text x=\"269.7\" y=\"101.4\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >GIEC, 2021</text><rect x=\"0.5\" y=\"114.2\" width=\"359\" height=\"29.1\" fill=\"#f2f5f8\"/><text x=\"5.0\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"700\" >vendanges de Beaune (1988-2018)</text><text x=\"174.4\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >13 jours plus tôt</text><text x=\"269.7\" y=\"130.5\" font-size=\"12.1\" text-anchor=\"start\" fill=\"#1f2328\" font-weight=\"400\" >Labbé et al., 2019</text><line x1=\"169.4\" y1=\"0\" x2=\"169.4\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><line x1=\"264.7\" y1=\"0\" x2=\"264.7\" y2=\"144.2\" stroke=\"#c9d1d9\" stroke-width=\"0.8\"/><rect x=\"0.5\" y=\"0.5\" width=\"359\" height=\"144.2\" fill=\"none\" stroke=\"#9aa4ad\" stroke-width=\"1\"/></svg>",
+     "legende": "Sources : SDES, Chiffres clés du climat 2026 ; GIEC, AR6 (2021) ; Labbé et al., Climate of the Past (2019)."
+    }
+   ]
+  },
+  "agir": {
+   "competence": "Citer des stratégies d'atténuation ou d'adaptation au changement climatique, en privilégiant les exemples locaux.",
+   "visuels": [
+    {
+     "type": "schema",
+     "titre": "Deux façons d'agir"
+    },
+    {
+     "type": "svg",
+     "etiquette": "Étapes",
+     "titre": "Le plan d'action de la classe",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 251\" role=\"img\" aria-label=\"Étapes : le plan d&#x27;action de la classe\" font-family=\"Segoe UI, Helvetica, Arial, sans-serif\"><defs><marker id=\"fl\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10z\" fill=\"#6b7580\"/></marker></defs><rect x=\"2\" y=\"2.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#2f6b5a\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"2.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#2f6b5a\"/><text x=\"17.6\" y=\"30.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >1</text><text x=\"41.1\" y=\"21.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#2f6b5a\" font-weight=\"700\" >Atténuer</text><text x=\"41.1\" y=\"38.2\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >venir à pied ou à vélo</text><line x1=\"180.0\" y1=\"49.8\" x2=\"180.0\" y2=\"65.7\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"68.7\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#2f6b5a\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"68.7\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#2f6b5a\"/><text x=\"17.6\" y=\"97.4\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >2</text><text x=\"41.1\" y=\"87.8\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#2f6b5a\" font-weight=\"700\" >Atténuer</text><text x=\"41.1\" y=\"104.8\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >ne pas gaspiller, réparer</text><line x1=\"180.0\" y1=\"116.5\" x2=\"180.0\" y2=\"132.3\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"135.3\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#2f6b5a\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"135.3\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#2f6b5a\"/><text x=\"17.6\" y=\"164.1\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >3</text><text x=\"41.1\" y=\"154.5\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#2f6b5a\" font-weight=\"700\" >S'adapter</text><text x=\"41.1\" y=\"171.5\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >planter des arbres pour l'ombre</text><line x1=\"180.0\" y1=\"183.1\" x2=\"180.0\" y2=\"199.0\" stroke=\"#6b7580\" stroke-width=\"1.6\" marker-end=\"url(#fl)\"/><rect x=\"2\" y=\"202.0\" width=\"356\" height=\"46.8\" rx=\"5\" fill=\"#fff\" stroke=\"#2f6b5a\" stroke-width=\"1.4\"/><rect x=\"2\" y=\"202.0\" width=\"31.2\" height=\"46.8\" rx=\"5\" fill=\"#2f6b5a\"/><text x=\"17.6\" y=\"230.8\" font-size=\"15.6\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\" >4</text><text x=\"41.1\" y=\"221.1\" font-size=\"14.2\" text-anchor=\"start\" fill=\"#2f6b5a\" font-weight=\"700\" >S'adapter</text><text x=\"41.1\" y=\"238.1\" font-size=\"11.6\" text-anchor=\"start\" fill=\"#3b434b\" font-weight=\"400\" >récupérer l'eau de pluie</text></svg>",
+     "legende": "Source : ADEME ; ministère de la Transition écologique (TRACC, PNACC-3)."
+    }
+   ]
+  }
+ }
+}

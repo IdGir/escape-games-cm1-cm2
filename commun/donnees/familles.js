@@ -284,6 +284,16 @@ var FAMILLES = {
     "attention": "citer des stratégies pour se concentrer : savoir quoi faire, éloigner les écrans, une seule tâche à la fois",
     "memoire": "citer des astuces pour retenir : se tester sans regarder, réviser plusieurs jours, bien dormir"
    }
+  },
+  "climat": {
+   "deroule": "Dans un centre de recherche sur le climat imaginaire, le Centre Climat, les élèves, jeunes climatologues, ont rassemblé en équipe les cinq pages d'un rapport sur le climat de chez nous et bâti le plan d'action de la classe.",
+   "lecons": {
+    "meteo": "faire la différence entre la météo (le temps qu'il fait) et le climat (des moyennes sur trente ans)",
+    "cheznous": "lire un climatogramme et décrire le climat de Dijon : un hiver frais, un été chaud, de la pluie tous les mois",
+    "serre": "expliquer que l'effet de serre est naturel et que les activités humaines le renforcent",
+    "consequences": "citer des effets du réchauffement près de chez nous : chaleur, glaciers qui fondent, vendanges plus tôt",
+    "agir": "distinguer atténuer (rejeter moins de gaz) et s'adapter (se protéger de la chaleur), avec des exemples"
+   }
   }
  }
 };

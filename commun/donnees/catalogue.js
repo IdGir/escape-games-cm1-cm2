@@ -633,13 +633,16 @@ var CATALOGUE = {
     "P5"
    ],
    "competences": "Définir le climat local ; conséquences du changement climatique, atténuation/adaptation.",
-   "dossier": null,
+   "dossier": "climat",
+   "immersif": "immersifs/climat",
+   "classique": false,
    "icone": "🌍",
    "couleurs": [
-    "#2b5d6b",
-    "#7fb3c8"
+    "#2f6b5a",
+    "#2f6f9f"
    ],
-   "resume": "",
+   "resume": "Le Centre Climat doit remettre ce soir un rapport à l'école : jeunes climatologues, les élèves distinguent météo et climat, lisent le climatogramme de chez eux, comprennent l'effet de serre, relient des faits mesurés à leurs conséquences et bâtissent le plan d'action de la classe pour atténuer et s'adapter.",
+   "medias_en_attente": true,
    "prompt": "26-climat.md",
    "programme": [
     "st2026"

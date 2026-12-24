@@ -8,7 +8,7 @@
 <style>
   :root{
     --fond:#f6f4ef; --papier:#fff; --encre:#1f2430; --doux:#5d6472; --ligne:#e2ddd2;
-    --decl:#1d3a8a; --decl-2:#b22222; --tdm:#0f4c5c; --tdm-2:#c08a3e; --mg:#2f6b3a; --mg-2:#d9a21b; --cst:#5b2b6b; --cst-2:#c9a227; --mab:#7a3b1d; --mab-2:#c9a227; --mel:#1f5f6b; --mel-2:#8e3b62; --met:#1d5c8f; --met-2:#f2c14e; --ot:#1e5a6e; --ot-2:#a8461b; --chf:#3d5266; --chf-2:#c9a227; --ver:#2a3f6b; --ver-2:#c9a227; --ren:#8a4b1e; --ren-2:#c9a227; --ali:#2b5d6b; --ali-2:#d9a21b; --lum:#1d3557; --lum-2:#f2c230; --etm:#1f4e5f; --etm-2:#7fb8e6; --mvt:#1d2f52; --mvt-2:#d9a23a; --trc:#4a2f1b; --trc-2:#c9a227; --gex:#173a5e; --gex-2:#d9a23a; --ele:#1c2e4a; --ele-2:#f2c14e; --nai:#2f5a3a; --nai-2:#e8a65a; --vie:#2f5f3a; --vie-2:#e3b23c; --gg:#3d4f6b; --gg-2:#9e3a32; --sg:#3b4a5a; --sg-2:#8a2f2a; --ta:#1f4e79; --ta-2:#e8873a; --rep:#2f5d2a; --rep-2:#e0a526; --nap:#2f4a7a; --nap-2:#c9a24a; --rob:#2b6c8f; --rob-2:#e07a2e; --age:#7a3a2a; --age-2:#c08a3e; --eur:#1f4e79; --eur-2:#c9a227; --cer:#4b3478; --cer-2:#d9a441;
+    --decl:#1d3a8a; --decl-2:#b22222; --tdm:#0f4c5c; --tdm-2:#c08a3e; --mg:#2f6b3a; --mg-2:#d9a21b; --cst:#5b2b6b; --cst-2:#c9a227; --mab:#7a3b1d; --mab-2:#c9a227; --mel:#1f5f6b; --mel-2:#8e3b62; --met:#1d5c8f; --met-2:#f2c14e; --ot:#1e5a6e; --ot-2:#a8461b; --chf:#3d5266; --chf-2:#c9a227; --ver:#2a3f6b; --ver-2:#c9a227; --ren:#8a4b1e; --ren-2:#c9a227; --ali:#2b5d6b; --ali-2:#d9a21b; --lum:#1d3557; --lum-2:#f2c230; --etm:#1f4e5f; --etm-2:#7fb8e6; --mvt:#1d2f52; --mvt-2:#d9a23a; --trc:#4a2f1b; --trc-2:#c9a227; --gex:#173a5e; --gex-2:#d9a23a; --ele:#1c2e4a; --ele-2:#f2c14e; --nai:#2f5a3a; --nai-2:#e8a65a; --vie:#2f5f3a; --vie-2:#e3b23c; --gg:#3d4f6b; --gg-2:#9e3a32; --sg:#3b4a5a; --sg-2:#8a2f2a; --ta:#1f4e79; --ta-2:#e8873a; --rep:#2f5d2a; --rep-2:#e0a526; --nap:#2f4a7a; --nap-2:#c9a24a; --rob:#2b6c8f; --rob-2:#e07a2e; --age:#7a3a2a; --age-2:#c08a3e; --eur:#1f4e79; --eur-2:#c9a227; --cer:#4b3478; --cer-2:#d9a441; --cli:#2f6b5a; --cli-2:#2f6f9f;
   }
   *{box-sizing:border-box}
   body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fond);color:var(--encre)}
@@ -94,6 +94,8 @@
   .europe .jouer{background:var(--eur)}
   .cerveau .bandeau{background:linear-gradient(135deg,var(--cer),#231838 60%,var(--cer-2))}
   .cerveau .jouer{background:var(--cer)}
+  .climat .bandeau{background:linear-gradient(135deg,var(--cli),#16332c 60%,var(--cli-2))}
+  .climat .jouer{background:var(--cli)}
   .meteo .bandeau{background:linear-gradient(135deg,var(--met),#0f3350 60%,var(--met-2))}
   .meteo .jouer{background:var(--met)}
   .enseignant{max-width:1100px;margin:0 auto 50px;padding:0 20px}
@@ -649,6 +651,21 @@
       <div class="liens">
         <a class="prof" href="immersifs/cerveau/prof.html" hidden>👨‍🏫 Tableau de bord</a>
         <a href="https://github.com/IdGir/escape-games-cm1-cm2/tree/escape-games/cerveau#readme" target="_blank" rel="noopener">📘 Guide du jeu</a>
+      </div>
+    </div>
+  </article>
+  <article class="jeu climat">
+    <div class="bandeau">
+      <div class="icone">🌍</div>
+      <h2>Mission Climat</h2>
+      <div class="meta">Sciences · Le climat local : météo ou climat, le climat de chez nous, l'effet de serre, les conséquences du changement climatique, atténuer ou s'adapter · 60 à 75 min · 5 grades, de l'apprenti observateur au responsable du rapport</div>
+    </div>
+    <div class="corps">
+      <p>Le Centre Climat doit remettre ce soir un rapport à l'école. Jeunes climatologues, les élèves trient météo et climat, lisent le climatogramme de Dijon, légendent l'effet de serre, relient des faits mesurés à leurs conséquences et bâtissent le plan d'action de la classe : cinq engagements pour ouvrir la boîte du rapport.</p>
+      <a class="jouer" href="immersifs/climat/">▶ Jouer</a>
+      <div class="liens">
+        <a class="prof" href="immersifs/climat/prof.html" hidden>👨‍🏫 Tableau de bord</a>
+        <a href="https://github.com/IdGir/escape-games-cm1-cm2/tree/escape-games/climat#readme" target="_blank" rel="noopener">📘 Guide du jeu</a>
       </div>
     </div>
   </article>
