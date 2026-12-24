@@ -1,0 +1,1463 @@
+{
+ "metadata": {
+  "jeu": "Le Secret de la Déclaration",
+  "version": 2,
+  "differenciation": "CM1 : 3 énigmes par salle (15 au total). CM2 : 4 énigmes par salle (20 au total). Repères (mois, saisons) en CM1, dates exactes en CM2.",
+  "types": [
+   "association",
+   "code",
+   "intrus",
+   "ordre",
+   "plan",
+   "qcm",
+   "tri",
+   "trous",
+   "vraifaux"
+  ],
+  "sources": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; World History Encyclopedia, « Les trois ordres de la France prérévolutionnaire » ; Archives départementales des Côtes-d'Armor, « Les cahiers de doléances » (printemps 1789) ; BnF, dossier pédagogique « Les Lumières » (classes.bnf.fr) ; Assemblée nationale, « Le serment du Jeu de paume » (les actes fondateurs de la démocratie) ; Hérodote, « 5 mai 1789 » (États généraux, 1614) ; Hérodote, « 14 juillet 1789 » ; Universalis, « Quatorze juillet 1789 » ; vie-publique.fr, « Que célèbre-t-on le 14 juillet ? » (loi du 6 juillet 1880) ; musée Carnavalet (démolition de la Bastille) ; Décrets des 4, 6, 7, 8 et 11 août 1789 (texte) ; Hérodote, « 4 août 1789 » ; Conseil constitutionnel, « Déclaration des droits de l'homme et du citoyen de 1789 » ; BnF (journées des 5 et 6 octobre 1789) ; Universalis, « Journées des 5 et 6 octobre 1789 » ; O. de Gouges, Déclaration des droits de la femme et de la citoyenne (1791). Détail : immersifs/declaration/A-VERIFIER.md.",
+  "vigilance": "Personnages inventés ; les personnes réelles (Louis XVI, les philosophes, Olympe de Gouges) ne parlent jamais. Violence de la prise de la Bastille évoquée sans détail. Le coffre et la forme d'imprimerie de Jeanne sont une invention du jeu.",
+  "media": "La pyramide de la société et la frise de 1789 sont dessinées en SVG par script : ne jamais les remplacer par des images générées par IA."
+ },
+ "salles": [
+  {
+   "num": 1,
+   "titre": "Salle n°1, le village — Trois ordres et un cahier de doléances",
+   "enigmes": [
+    {
+     "id": "1-1",
+     "titre": "Qui est de quel ordre ?",
+     "type": "tri",
+     "consigne": {
+      "cm1": "Margot montre les habitants de son village et des environs. Range chaque personne dans son ordre : le clergé, la noblesse ou le tiers état.",
+      "cm2": "Margot a dressé la liste des personnes venues à l'assemblée de la paroisse et des voyageurs de passage. Range chacune dans son ordre."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; World History Encyclopedia, « Les trois ordres de la France prérévolutionnaire » ; Archives départementales des Côtes-d'Armor, « Les cahiers de doléances » (printemps 1789)",
+     "correction": "Les gens d'Église (curé, religieuse, abbé) forment le clergé. Les seigneurs et les nobles (officier noble, dame de la cour) forment la noblesse. Tous les autres, paysans, artisans, boulangers, bourgeois, forment le tiers état. En CM2 : un bourgeois, même riche, reste du tiers état.",
+     "indices": {
+      "cm1": [
+       "Le clergé, ce sont les gens d'Église.",
+       "La noblesse, ce sont les seigneurs et les nobles.",
+       "Tous les autres sont du tiers état."
+      ],
+      "cm2": [
+       "Un abbé dirige un monastère : il est d'Église.",
+       "Être riche ne rend pas noble.",
+       "La cour de Versailles réunit des nobles."
+      ]
+     },
+     "cm1": {
+      "colonnes": [
+       {
+        "id": "clerge",
+        "titre": "le clergé"
+       },
+       {
+        "id": "noblesse",
+        "titre": "la noblesse"
+       },
+       {
+        "id": "tiers",
+        "titre": "le tiers état"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "le curé du village",
+        "col": "clerge"
+       },
+       {
+        "txt": "une religieuse qui soigne les malades",
+        "col": "clerge"
+       },
+       {
+        "txt": "le seigneur du château",
+        "col": "noblesse"
+       },
+       {
+        "txt": "un officier noble de l'armée du roi",
+        "col": "noblesse"
+       },
+       {
+        "txt": "le père de Margot, paysan",
+        "col": "tiers"
+       },
+       {
+        "txt": "le boulanger",
+        "col": "tiers"
+       }
+      ]
+     },
+     "cm2": {
+      "colonnes": [
+       {
+        "id": "clerge",
+        "titre": "le clergé"
+       },
+       {
+        "id": "noblesse",
+        "titre": "la noblesse"
+       },
+       {
+        "id": "tiers",
+        "titre": "le tiers état"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "le curé du village",
+        "col": "clerge"
+       },
+       {
+        "txt": "l'abbé d'un grand monastère",
+        "col": "clerge"
+       },
+       {
+        "txt": "le seigneur du château",
+        "col": "noblesse"
+       },
+       {
+        "txt": "une dame de la cour de Versailles",
+        "col": "noblesse"
+       },
+       {
+        "txt": "un riche bourgeois de Paris, avocat",
+        "col": "tiers"
+       },
+       {
+        "txt": "un artisan menuisier",
+        "col": "tiers"
+       },
+       {
+        "txt": "une paysanne qui vend ses œufs au marché",
+        "col": "tiers"
+       },
+       {
+        "txt": "un officier noble de l'armée du roi",
+        "col": "noblesse"
+       }
+      ]
+     },
+     "lecon": "societe"
+    },
+    {
+     "id": "1-2",
+     "titre": "Le cahier de doléances",
+     "type": "trous",
+     "consigne": {
+      "cm1": "Le cahier de doléances du village a été mouillé par la pluie : des mots ont disparu. Complète-le avec les bonnes étiquettes.",
+      "cm2": "Margot recopie l'introduction du cahier de doléances, mais il manque des mots. Complète-la avec les bonnes étiquettes."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; World History Encyclopedia, « Les trois ordres de la France prérévolutionnaire » ; Archives départementales des Côtes-d'Armor, « Les cahiers de doléances » (printemps 1789)",
+     "correction": "Au printemps 1789, les habitants de chaque paroisse rédigent un cahier de doléances. Ils se plaignent du prix du pain et des impôts, que le tiers état paie seul, comme la taille. En CM2 : les caisses du roi sont vides ; Louis XVI convoque les États généraux ; les cahiers réclament l'égalité devant l'impôt et la fin des privilèges.",
+     "indices": {
+      "cm1": [
+       "Les cahiers sont écrits au printemps.",
+       "Le pain coûte très cher.",
+       "C'est le tiers état qui paie la taille."
+      ],
+      "cm2": [
+       "Les caisses du roi sont vides.",
+       "Le cahier est écrit dans chaque paroisse.",
+       "On réclame la fin des privilèges."
+      ]
+     },
+     "cm1": {
+      "texte": "<p>Au [[printemps]] 1789, les habitants du village écrivent un [[cahier]] de doléances. Ils se plaignent : le [[pain]] coûte trop cher, et c'est le [[tiers état]] qui paie la taille. Ils demandent que les [[impôts]] soient payés par tous.</p>",
+      "etiquettes": [
+       "printemps",
+       "cahier",
+       "pain",
+       "tiers état",
+       "impôts",
+       "hiver",
+       "journal",
+       "clergé"
+      ]
+     },
+     "cm2": {
+      "texte": "<p>Au printemps [[1789]], Louis XVI convoque les [[États généraux]] pour trouver de l'argent, car les caisses du roi sont [[vides]]. Dans chaque [[paroisse]], les habitants rédigent un cahier de [[doléances]]. Beaucoup réclament l'[[égalité]] devant l'impôt et la fin des [[privilèges]].</p>",
+      "etiquettes": [
+       "1789",
+       "États généraux",
+       "vides",
+       "paroisse",
+       "doléances",
+       "égalité",
+       "privilèges",
+       "1715",
+       "pleines",
+       "Bastille",
+       "chansons"
+      ]
+     },
+     "lecon": "societe"
+    },
+    {
+     "id": "1-3",
+     "titre": "La pyramide de la société",
+     "type": "plan",
+     "consigne": {
+      "cm1": "Margot a dessiné la société de 1789 en forme de pyramide, mais les noms se sont effacés. Place chaque nom sur son repère : clique sur une étiquette, puis sur la case du repère.<svg viewBox='0 0 640 380' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"La société d'ordres en 1789 (schéma simplifié)\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='380' rx='12' fill='#f4efe2'/><text x='320.0' y='26' text-anchor='middle' font-size='15' font-weight='700' fill='#26221c' font-family='Atkinson Hyperlegible,Arial,sans-serif'>La société d'ordres en 1789 (schéma simplifié)</text><path d='M330,45 L330,45 L375,105 L285,105 z' fill='#c9a227' stroke='#fff' stroke-width='3'/><path d='M285,105 L375,105 L415,160 L245,160 z' fill='#8a6fb0' stroke='#fff' stroke-width='3'/><path d='M245,160 L415,160 L455,215 L205,215 z' fill='#6f8fc9' stroke='#fff' stroke-width='3'/><path d='M205,215 L455,215 L580,350 L80,350 z' fill='#c98a5a' stroke='#fff' stroke-width='3'/><text x='330' y='92' text-anchor='middle' font-size='13' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>le roi</text><circle cx='120' cy='300' r='7' fill='#7a4a28'/><rect x='113' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='152' cy='300' r='7' fill='#7a4a28'/><rect x='145' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='184' cy='300' r='7' fill='#7a4a28'/><rect x='177' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='216' cy='300' r='7' fill='#7a4a28'/><rect x='209' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='248' cy='300' r='7' fill='#7a4a28'/><rect x='241' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='280' cy='300' r='7' fill='#7a4a28'/><rect x='273' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='312' cy='300' r='7' fill='#7a4a28'/><rect x='305' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='344' cy='300' r='7' fill='#7a4a28'/><rect x='337' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='376' cy='300' r='7' fill='#7a4a28'/><rect x='369' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='408' cy='300' r='7' fill='#7a4a28'/><rect x='401' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='440' cy='300' r='7' fill='#7a4a28'/><rect x='433' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='472' cy='300' r='7' fill='#7a4a28'/><rect x='465' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='504' cy='300' r='7' fill='#7a4a28'/><rect x='497' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='536' cy='300' r='7' fill='#7a4a28'/><rect x='529' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='60' cy='133' r='14' fill='#1d3a8a' stroke='#fff' stroke-width='2'/><text x='60' y='138' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><line x1='76' y1='133' x2='270' y2='133' stroke='#1d3a8a' stroke-width='1.5' stroke-dasharray='4 4'/><circle cx='60' cy='188' r='14' fill='#1d3a8a' stroke='#fff' stroke-width='2'/><text x='60' y='193' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><line x1='76' y1='188' x2='270' y2='188' stroke='#1d3a8a' stroke-width='1.5' stroke-dasharray='4 4'/><circle cx='60' cy='270' r='14' fill='#1d3a8a' stroke='#fff' stroke-width='2'/><text x='60' y='275' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><line x1='76' y1='270' x2='270' y2='270' stroke='#1d3a8a' stroke-width='1.5' stroke-dasharray='4 4'/><text x='320.0' y='372' text-anchor='middle' font-size='12' fill='#26221c' font-family='Atkinson Hyperlegible,Arial,sans-serif'>La largeur d'une bande donne une idée du nombre de personnes : en bas, l'immense majorité.</text></svg>",
+      "cm2": "Margot a dessiné la société d'ordres. Place chaque nom sur son repère. Attention : deux étiquettes sont en trop.<svg viewBox='0 0 640 380' xmlns='http://www.w3.org/2000/svg' role='img' aria-label=\"La société d'ordres en 1789 (schéma simplifié)\" style='max-width:100%;height:auto;display:block;margin:10px auto'><rect width='640' height='380' rx='12' fill='#f4efe2'/><text x='320.0' y='26' text-anchor='middle' font-size='15' font-weight='700' fill='#26221c' font-family='Atkinson Hyperlegible,Arial,sans-serif'>La société d'ordres en 1789 (schéma simplifié)</text><path d='M330,45 L330,45 L375,105 L285,105 z' fill='#c9a227' stroke='#fff' stroke-width='3'/><path d='M285,105 L375,105 L415,160 L245,160 z' fill='#8a6fb0' stroke='#fff' stroke-width='3'/><path d='M245,160 L415,160 L455,215 L205,215 z' fill='#6f8fc9' stroke='#fff' stroke-width='3'/><path d='M205,215 L455,215 L580,350 L80,350 z' fill='#c98a5a' stroke='#fff' stroke-width='3'/><circle cx='120' cy='300' r='7' fill='#7a4a28'/><rect x='113' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='152' cy='300' r='7' fill='#7a4a28'/><rect x='145' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='184' cy='300' r='7' fill='#7a4a28'/><rect x='177' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='216' cy='300' r='7' fill='#7a4a28'/><rect x='209' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='248' cy='300' r='7' fill='#7a4a28'/><rect x='241' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='280' cy='300' r='7' fill='#7a4a28'/><rect x='273' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='312' cy='300' r='7' fill='#7a4a28'/><rect x='305' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='344' cy='300' r='7' fill='#7a4a28'/><rect x='337' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='376' cy='300' r='7' fill='#7a4a28'/><rect x='369' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='408' cy='300' r='7' fill='#7a4a28'/><rect x='401' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='440' cy='300' r='7' fill='#7a4a28'/><rect x='433' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='472' cy='300' r='7' fill='#7a4a28'/><rect x='465' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='504' cy='300' r='7' fill='#7a4a28'/><rect x='497' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='536' cy='300' r='7' fill='#7a4a28'/><rect x='529' y='308' width='14' height='18' rx='5' fill='#7a4a28'/><circle cx='60' cy='78' r='14' fill='#1d3a8a' stroke='#fff' stroke-width='2'/><text x='60' y='83' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>1</text><line x1='76' y1='78' x2='270' y2='78' stroke='#1d3a8a' stroke-width='1.5' stroke-dasharray='4 4'/><circle cx='60' cy='133' r='14' fill='#1d3a8a' stroke='#fff' stroke-width='2'/><text x='60' y='138' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>2</text><line x1='76' y1='133' x2='270' y2='133' stroke='#1d3a8a' stroke-width='1.5' stroke-dasharray='4 4'/><circle cx='60' cy='188' r='14' fill='#1d3a8a' stroke='#fff' stroke-width='2'/><text x='60' y='193' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>3</text><line x1='76' y1='188' x2='270' y2='188' stroke='#1d3a8a' stroke-width='1.5' stroke-dasharray='4 4'/><circle cx='60' cy='270' r='14' fill='#1d3a8a' stroke='#fff' stroke-width='2'/><text x='60' y='275' text-anchor='middle' font-size='14' font-weight='700' fill='#fff' font-family='Atkinson Hyperlegible,Arial,sans-serif'>4</text><line x1='76' y1='270' x2='270' y2='270' stroke='#1d3a8a' stroke-width='1.5' stroke-dasharray='4 4'/><text x='320.0' y='372' text-anchor='middle' font-size='12' fill='#26221c' font-family='Atkinson Hyperlegible,Arial,sans-serif'>La largeur d'une bande donne une idée du nombre de personnes : en bas, l'immense majorité.</text></svg>"
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; World History Encyclopedia, « Les trois ordres de la France prérévolutionnaire » ; Archives départementales des Côtes-d'Armor, « Les cahiers de doléances » (printemps 1789)",
+     "correction": "En haut, le roi, monarque absolu. Viennent ensuite le clergé (premier ordre) et la noblesse (deuxième ordre), qui ont des privilèges. Tout en bas, la bande la plus large : le tiers état, l'immense majorité de la population. En CM2 : l'Assemblée nationale et les philosophes ne sont pas des ordres de la société.",
+     "indices": {
+      "cm1": [
+       "Le tiers état est le plus nombreux : la bande la plus large.",
+       "Le clergé est le premier ordre.",
+       "La noblesse vient juste au-dessus du tiers état."
+      ],
+      "cm2": [
+       "Le roi est tout en haut.",
+       "Le clergé est le premier ordre, la noblesse le deuxième.",
+       "Deux étiquettes ne sont pas des ordres."
+      ]
+     },
+     "cm1": {
+      "titre": "La société d'ordres",
+      "colonnes": 3,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "le clergé"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "la noblesse"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "le tiers état"
+       }
+      ],
+      "etiquettes": [
+       "le clergé",
+       "la noblesse",
+       "le tiers état"
+      ]
+     },
+     "cm2": {
+      "titre": "La société d'ordres",
+      "colonnes": 2,
+      "cases": [
+       {
+        "libelle": "Repère 1",
+        "reponse": "le roi"
+       },
+       {
+        "libelle": "Repère 2",
+        "reponse": "le clergé"
+       },
+       {
+        "libelle": "Repère 3",
+        "reponse": "la noblesse"
+       },
+       {
+        "libelle": "Repère 4",
+        "reponse": "le tiers état"
+       }
+      ],
+      "etiquettes": [
+       "le roi",
+       "le clergé",
+       "la noblesse",
+       "le tiers état",
+       "l'Assemblée nationale",
+       "les philosophes"
+      ]
+     },
+     "lecon": "societe"
+    },
+    {
+     "id": "1-4",
+     "titre": "Les questions du curé",
+     "type": "qcm",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Avant de signer le cahier, le curé du village vérifie que vous avez compris la crise de 1789. Réponds à ses questions.",
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; World History Encyclopedia, « Les trois ordres de la France prérévolutionnaire » ; Archives départementales des Côtes-d'Armor, « Les cahiers de doléances » (printemps 1789)",
+     "correction": "Louis XVI est roi de France en 1789. Après de mauvaises récoltes, le pain devient très cher. Les caisses du roi sont vides : il convoque les États généraux pour trouver de l'argent. Le clergé et la noblesse échappent à certains impôts, comme la taille.",
+     "indices": {
+      "cm2": [
+       "Le roi de 1789 est Louis XVI.",
+       "Les récoltes ont été mauvaises.",
+       "Les privilégiés ne paient pas la taille."
+      ]
+     },
+     "commun": {
+      "questions": [
+       {
+        "q": "Qui est le roi de France en 1789 ?",
+        "options": [
+         "Louis XIV",
+         "Louis XVI",
+         "Napoléon Bonaparte",
+         "Henri IV"
+        ],
+        "bonne": 1,
+        "explication": "Il est roi depuis 1774."
+       },
+       {
+        "q": "Pourquoi le pain coûte-t-il si cher en 1789 ?",
+        "options": [
+         "parce que les récoltes ont été mauvaises",
+         "parce que le roi l'a interdit",
+         "parce que les boulangers sont partis",
+         "parce que la farine vient d'Amérique"
+        ],
+        "bonne": 0,
+        "explication": "Moins de blé, donc du pain plus cher."
+       },
+       {
+        "q": "Pourquoi Louis XVI convoque-t-il les États généraux ?",
+        "options": [
+         "pour trouver de l'argent, car ses caisses sont vides",
+         "pour déclarer la guerre",
+         "pour fêter son anniversaire",
+         "pour choisir un nouveau roi"
+        ],
+        "bonne": 0,
+        "explication": "Le royaume est en crise."
+       },
+       {
+        "q": "Qui échappe à la taille ?",
+        "options": [
+         "les paysans",
+         "les artisans",
+         "le clergé et la noblesse",
+         "les marchands"
+        ],
+        "bonne": 2,
+        "explication": "C'est un de leurs privilèges."
+       }
+      ]
+     },
+     "lecon": "societe"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "titre": "Salle n°2, Versailles — Les Lumières et les États généraux",
+   "enigmes": [
+    {
+     "id": "2-1",
+     "titre": "Les livres des Lumières",
+     "type": "association",
+     "consigne": {
+      "cm1": "Étienne a apporté les livres qui inspirent les députés. Relie chaque philosophe à son idée.",
+      "cm2": "Étienne range les livres des Lumières dans la malle de son député. Relie chaque auteur à son livre et à son idée."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; BnF, dossier pédagogique « Les Lumières » (classes.bnf.fr)",
+     "correction": "Montesquieu propose de séparer les pouvoirs ; Rousseau explique que la loi doit exprimer la volonté générale du peuple ; Diderot et d'Alembert dirigent l'Encyclopédie. En CM2 : De l'esprit des lois date de 1748, Du contrat social de 1762, le Traité sur la tolérance de Voltaire de 1763, et le premier volume de l'Encyclopédie de 1751.",
+     "indices": {
+      "cm1": [
+       "Montesquieu veut que personne n'ait tous les pouvoirs.",
+       "Rousseau parle de la volonté du peuple.",
+       "Diderot rassemble les connaissances."
+      ],
+      "cm2": [
+       "Montesquieu : De l'esprit des lois.",
+       "Voltaire combat le fanatisme.",
+       "L'Encyclopédie commence en 1751."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "Montesquieu",
+        "d": "séparer les pouvoirs"
+       },
+       {
+        "g": "Rousseau",
+        "d": "la loi doit exprimer la volonté du peuple"
+       },
+       {
+        "g": "Diderot",
+        "d": "l'Encyclopédie, pour rassembler les connaissances"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "Montesquieu",
+        "d": "De l'esprit des lois (1748) : séparer les pouvoirs"
+       },
+       {
+        "g": "Rousseau",
+        "d": "Du contrat social (1762) : la volonté générale"
+       },
+       {
+        "g": "Voltaire",
+        "d": "Traité sur la tolérance (1763) : combattre le fanatisme"
+       },
+       {
+        "g": "Diderot et d'Alembert",
+        "d": "l'Encyclopédie, premier volume en 1751"
+       }
+      ]
+     },
+     "lecon": "etats-generaux"
+    },
+    {
+     "id": "2-2",
+     "titre": "Le journal d'Étienne",
+     "type": "ordre",
+     "consigne": {
+      "cm1": "Les pages du journal d'Étienne se sont mélangées. Remets les événements dans l'ordre, du plus ancien au plus récent.",
+      "cm2": "Étienne recopie son journal pour son député, mais les pages sont mélangées. Remets les événements dans l'ordre chronologique."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Assemblée nationale, « Le serment du Jeu de paume » (les actes fondateurs de la démocratie) ; Hérodote, « 5 mai 1789 » (États généraux, 1614)",
+     "correction": "Le 5 mai 1789, Louis XVI ouvre les États généraux à Versailles. Le 17 juin, les députés du tiers état se proclament Assemblée nationale. Le 20 juin, ils prêtent le serment du Jeu de paume. En CM2 : les cahiers de doléances sont rédigés au printemps ; le 9 juillet, l'Assemblée se proclame constituante.",
+     "indices": {
+      "cm1": [
+       "Les États généraux s'ouvrent d'abord.",
+       "Le tiers état devient Assemblée nationale en juin.",
+       "Le serment vient trois jours plus tard."
+      ],
+      "cm2": [
+       "Les cahiers sont écrits avant la réunion.",
+       "Le 17 juin précède le 20 juin.",
+       "Le 9 juillet est le plus récent."
+      ]
+     },
+     "cm1": {
+      "items": [
+       {
+        "txt": "Louis XVI ouvre les États généraux à Versailles",
+        "rang": 1,
+        "sous": "mai 1789"
+       },
+       {
+        "txt": "les députés du tiers état se proclament Assemblée nationale",
+        "rang": 2,
+        "sous": "juin 1789"
+       },
+       {
+        "txt": "les députés prêtent le serment du Jeu de paume",
+        "rang": 3,
+        "sous": "trois jours plus tard"
+       }
+      ]
+     },
+     "cm2": {
+      "items": [
+       {
+        "txt": "les habitants rédigent les cahiers de doléances",
+        "rang": 1
+       },
+       {
+        "txt": "Louis XVI ouvre les États généraux à Versailles",
+        "rang": 2
+       },
+       {
+        "txt": "les députés du tiers état se proclament Assemblée nationale",
+        "rang": 3
+       },
+       {
+        "txt": "les députés prêtent le serment du Jeu de paume",
+        "rang": 4
+       },
+       {
+        "txt": "l'Assemblée se proclame Assemblée nationale constituante",
+        "rang": 5
+       }
+      ]
+     },
+     "lecon": "etats-generaux"
+    },
+    {
+     "id": "2-3",
+     "titre": "Les rumeurs de Versailles",
+     "type": "vraifaux",
+     "consigne": {
+      "cm1": "Dans les couloirs de Versailles, on entend beaucoup de choses. Pour chaque phrase, choisis vrai ou faux.",
+      "cm2": "Étienne trie les nouvelles qui circulent à Versailles. Pour chaque phrase, choisis vrai ou faux."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Assemblée nationale, « Le serment du Jeu de paume » (les actes fondateurs de la démocratie) ; Hérodote, « 5 mai 1789 » (États généraux, 1614)",
+     "correction": "Les États généraux réunissent des députés des trois ordres ; ils ne s'étaient pas réunis depuis 1614. Au Jeu de paume, les députés jurent de donner une constitution au royaume. En CM2 : le tiers état a autant de députés que les deux autres ordres réunis, mais le vote par ordre ne lui donne qu'une voix sur trois ; le serment a lieu à Versailles, et l'Assemblée devient constituante le 9 juillet 1789.",
+     "indices": {
+      "cm1": [
+       "Il y a trois ordres aux États généraux.",
+       "Ils ne s'étaient pas réunis depuis très longtemps.",
+       "Le serment parle d'une constitution."
+      ],
+      "cm2": [
+       "Voter par ordre : une voix par ordre.",
+       "Le Jeu de paume est à Versailles.",
+       "Constituante : le 9 juillet."
+      ]
+     },
+     "cm1": {
+      "affirmations": [
+       {
+        "txt": "Les États généraux réunissent des députés des trois ordres.",
+        "vrai": true,
+        "explication": "Clergé, noblesse et tiers état."
+       },
+       {
+        "txt": "Les États généraux se réunissent chaque année.",
+        "vrai": false,
+        "explication": "Ils ne s'étaient pas réunis depuis 1614."
+       },
+       {
+        "txt": "Au Jeu de paume, les députés jurent de donner une constitution au royaume.",
+        "vrai": true,
+        "explication": "C'est le serment du 20 juin 1789."
+       }
+      ]
+     },
+     "cm2": {
+      "affirmations": [
+       {
+        "txt": "Le tiers état a autant de députés que le clergé et la noblesse réunis.",
+        "vrai": true,
+        "explication": "C'est le doublement du tiers."
+       },
+       {
+        "txt": "Si l'on vote par ordre, le tiers état a autant de voix que les deux autres ordres réunis.",
+        "vrai": false,
+        "explication": "Chaque ordre n'a qu'une voix : le tiers état peut perdre deux voix contre une."
+       },
+       {
+        "txt": "Le 17 juin 1789, les députés du tiers état se proclament Assemblée nationale.",
+        "vrai": true,
+        "explication": "Rejoints par une partie du clergé."
+       },
+       {
+        "txt": "Le serment du Jeu de paume a lieu à Paris.",
+        "vrai": false,
+        "explication": "Il a lieu à Versailles, près de la salle des députés."
+       },
+       {
+        "txt": "Le 9 juillet 1789, l'Assemblée se proclame constituante.",
+        "vrai": true,
+        "explication": "Elle va écrire une constitution."
+       }
+      ]
+     },
+     "lecon": "etats-generaux"
+    },
+    {
+     "id": "2-4",
+     "titre": "Le cadenas de la malle",
+     "type": "code",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "La malle du député est fermée par un cadenas à chiffres. Étienne se souvient : « Le premier code est l'année de la dernière réunion des États généraux avant 1789 ; le second, le nombre d'années écoulées entre cette réunion et 1789. » Trouve les deux codes.",
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Assemblée nationale, « Le serment du Jeu de paume » (les actes fondateurs de la démocratie) ; Hérodote, « 5 mai 1789 » (États généraux, 1614)",
+     "correction": "Avant 1789, les États généraux s'étaient réunis pour la dernière fois en 1614. De 1614 à 1789, il s'est écoulé 1789 − 1614 = 175 ans : c'est pourquoi leur réunion du 5 mai 1789 est un événement exceptionnel.",
+     "indices": {
+      "cm2": [
+       "Cherche la date dans la fiche des États généraux.",
+       "La dernière réunion date de 1614.",
+       "Calcule 1789 − 1614."
+      ]
+     },
+     "commun": {
+      "champs": [
+       {
+        "libelle": "Dernière réunion des États généraux avant 1789",
+        "valeur": "1614",
+        "longueur": 4
+       },
+       {
+        "libelle": "Nombre d'années écoulées jusqu'en 1789",
+        "valeur": "175",
+        "longueur": 3
+       }
+      ]
+     },
+     "lecon": "etats-generaux"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "titre": "Salle n°3, le faubourg Saint-Antoine — Le 14 juillet 1789",
+   "enigmes": [
+    {
+     "id": "3-1",
+     "titre": "La journée du 14 juillet",
+     "type": "ordre",
+     "consigne": {
+      "cm1": "Rose raconte la journée du 14 juillet, mais elle mélange tout quand elle est émue. Remets les étapes dans l'ordre.",
+      "cm2": "Rose a noté les événements de juillet 1789 sur des copeaux de bois de l'atelier. Remets-les dans l'ordre chronologique."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Hérodote, « 14 juillet 1789 » ; Universalis, « Quatorze juillet 1789 » ; vie-publique.fr, « Que célèbre-t-on le 14 juillet ? » (loi du 6 juillet 1880) ; musée Carnavalet (démolition de la Bastille)",
+     "correction": "Le matin du 14 juillet 1789, les Parisiens prennent des fusils aux Invalides ; ils vont ensuite à la Bastille chercher de la poudre ; la forteresse est prise l'après-midi. En CM2 : avant cela, des soldats du roi sont rassemblés autour de Paris ; après, on ne trouve que sept prisonniers, et la forteresse commence à être démolie.",
+     "indices": {
+      "cm1": [
+       "Il faut d'abord des fusils.",
+       "Puis il faut de la poudre.",
+       "La prise vient à la fin."
+      ],
+      "cm2": [
+       "L'inquiétude vient avant la journée.",
+       "Les Invalides le matin, la Bastille l'après-midi.",
+       "La démolition commence après."
+      ]
+     },
+     "cm1": {
+      "items": [
+       {
+        "txt": "les Parisiens prennent des fusils aux Invalides",
+        "rang": 1,
+        "sous": "le matin"
+       },
+       {
+        "txt": "ils vont à la Bastille chercher de la poudre",
+        "rang": 2,
+        "sous": "ensuite"
+       },
+       {
+        "txt": "la Bastille est prise",
+        "rang": 3,
+        "sous": "l'après-midi"
+       }
+      ]
+     },
+     "cm2": {
+      "items": [
+       {
+        "txt": "des soldats du roi sont rassemblés autour de Paris",
+        "rang": 1
+       },
+       {
+        "txt": "les Parisiens prennent des fusils à l'hôtel des Invalides",
+        "rang": 2
+       },
+       {
+        "txt": "la foule se rend à la Bastille pour trouver de la poudre",
+        "rang": 3
+       },
+       {
+        "txt": "la Bastille est prise : on n'y trouve que sept prisonniers",
+        "rang": 4
+       },
+       {
+        "txt": "la forteresse commence à être démolie",
+        "rang": 5
+       }
+      ]
+     },
+     "lecon": "bastille"
+    },
+    {
+     "id": "3-2",
+     "titre": "Pourquoi la Bastille ?",
+     "type": "qcm",
+     "consigne": {
+      "cm1": "Rose vous pose ses questions sur la Bastille. Réponds.",
+      "cm2": "Rose veut comprendre pourquoi tout Paris parle encore de la Bastille. Réponds à ses questions."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Hérodote, « 14 juillet 1789 » ; Universalis, « Quatorze juillet 1789 » ; vie-publique.fr, « Que célèbre-t-on le 14 juillet ? » (loi du 6 juillet 1880) ; musée Carnavalet (démolition de la Bastille)",
+     "correction": "La Bastille est une forteresse-prison ; les Parisiens y cherchent de la poudre et la prennent le 14 juillet 1789. En CM2 : on n'y trouve que sept prisonniers ; elle était le symbole du pouvoir absolu du roi, qui pouvait y faire enfermer quelqu'un sans jugement ; les fusils venaient des Invalides ; les Parisiens craignaient les soldats rassemblés autour de la ville.",
+     "indices": {
+      "cm1": [
+       "C'est une forteresse qui sert de prison.",
+       "Pour se servir des fusils, il faut de la poudre.",
+       "C'est devenu le jour de la fête nationale."
+      ],
+      "cm2": [
+       "Il y avait très peu de prisonniers.",
+       "Un symbole : enfermer sans jugement.",
+       "Les fusils viennent d'un grand hôtel militaire."
+      ]
+     },
+     "cm1": {
+      "questions": [
+       {
+        "q": "Qu'est-ce que la Bastille ?",
+        "options": [
+         "une forteresse-prison",
+         "un château du roi à Versailles",
+         "une église",
+         "un marché"
+        ],
+        "bonne": 0,
+        "explication": "Une forteresse avec de hautes tours."
+       },
+       {
+        "q": "Que cherchent les Parisiens à la Bastille ?",
+        "options": [
+         "de la poudre",
+         "du pain",
+         "de l'or",
+         "le roi"
+        ],
+        "bonne": 0,
+        "explication": "Pour leurs fusils."
+       },
+       {
+        "q": "Quel jour la Bastille est-elle prise ?",
+        "options": [
+         "le 1er mai 1789",
+         "le 14 juillet 1789",
+         "le 4 août 1789",
+         "le 25 décembre 1789"
+        ],
+        "bonne": 1,
+        "explication": "C'est aujourd'hui notre fête nationale."
+       }
+      ]
+     },
+     "cm2": {
+      "questions": [
+       {
+        "q": "Combien de prisonniers trouve-t-on dans la Bastille ?",
+        "options": [
+         "aucun",
+         "sept",
+         "cent",
+         "mille"
+        ],
+        "bonne": 1,
+        "explication": "La prison était presque vide."
+       },
+       {
+        "q": "Pourquoi la Bastille était-elle un symbole ?",
+        "options": [
+         "le roi pouvait y faire enfermer quelqu'un sans jugement",
+         "c'était le palais du roi",
+         "on y imprimait les journaux",
+         "c'était la plus haute tour du monde"
+        ],
+        "bonne": 0,
+        "explication": "Le symbole du pouvoir absolu."
+       },
+       {
+        "q": "Où les Parisiens prennent-ils des fusils le matin ?",
+        "options": [
+         "à l'hôtel des Invalides",
+         "à Notre-Dame",
+         "au Louvre",
+         "à Versailles"
+        ],
+        "bonne": 0,
+        "explication": "Un grand hôtel militaire de Paris."
+       },
+       {
+        "q": "Pourquoi les Parisiens sont-ils inquiets en juillet 1789 ?",
+        "options": [
+         "des soldats du roi sont rassemblés autour de Paris",
+         "il neige",
+         "le roi est malade",
+         "la Seine déborde"
+        ],
+        "bonne": 0,
+        "explication": "Ils craignent que l'Assemblée soit dispersée."
+       }
+      ]
+     },
+     "lecon": "bastille"
+    },
+    {
+     "id": "3-3",
+     "titre": "Les souvenirs de Rose",
+     "type": "intrus",
+     "consigne": {
+      "cm1": "Rose garde dans une boîte des souvenirs du 14 juillet 1789. Un objet n'a rien à faire là : trouve l'intrus.",
+      "cm2": "Rose a écrit des étiquettes pour sa boîte à souvenirs du 14 juillet. Une étiquette ne parle pas du 14 juillet : trouve l'intrus."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Hérodote, « 14 juillet 1789 » ; Universalis, « Quatorze juillet 1789 » ; vie-publique.fr, « Que célèbre-t-on le 14 juillet ? » (loi du 6 juillet 1880) ; musée Carnavalet (démolition de la Bastille) ; Assemblée nationale, « Le serment du Jeu de paume » (les actes fondateurs de la démocratie) ; Hérodote, « 5 mai 1789 » (États généraux, 1614)",
+     "correction": "La pierre de la Bastille démolie, le fusil pris aux Invalides et le tonneau de poudre rappellent le 14 juillet 1789 ; la couronne de l'empereur Napoléon n'a rien à voir (l'Empire commence en 1804). En CM2 : le serment du Jeu de paume a eu lieu le 20 juin 1789, à Versailles ; la fête de la Fédération (14 juillet 1790) et la loi de 1880 sur la fête nationale se rattachent au 14 juillet.",
+     "indices": {
+      "cm1": [
+       "Pense à ce que les Parisiens cherchaient.",
+       "La Bastille est démolie après sa prise.",
+       "Napoléon devient empereur bien plus tard."
+      ],
+      "cm2": [
+       "La fête de la Fédération a lieu un 14 juillet.",
+       "La fête nationale est fixée le 14 juillet.",
+       "Le serment a lieu en juin."
+      ]
+     },
+     "cm1": {
+      "cartes": [
+       {
+        "txt": "une pierre de la Bastille démolie",
+        "intrus": false
+       },
+       {
+        "txt": "un fusil pris aux Invalides",
+        "intrus": false
+       },
+       {
+        "txt": "un tonneau de poudre",
+        "intrus": false
+       },
+       {
+        "txt": "la couronne de l'empereur Napoléon",
+        "intrus": true
+       }
+      ]
+     },
+     "cm2": {
+      "cartes": [
+       {
+        "txt": "la fête de la Fédération, le 14 juillet 1790",
+        "intrus": false
+       },
+       {
+        "txt": "la loi de 1880 sur la fête nationale",
+        "intrus": false
+       },
+       {
+        "txt": "les sept prisonniers libérés",
+        "intrus": false
+       },
+       {
+        "txt": "les fusils des Invalides",
+        "intrus": false
+       },
+       {
+        "txt": "le serment du Jeu de paume",
+        "intrus": true
+       }
+      ]
+     },
+     "lecon": "bastille"
+    },
+    {
+     "id": "3-4",
+     "titre": "L'affiche de la fête",
+     "type": "trous",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Rose prépare une affiche pour expliquer aux enfants du futur pourquoi le 14 juillet est un jour de fête. Complète-la.",
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Hérodote, « 14 juillet 1789 » ; Universalis, « Quatorze juillet 1789 » ; vie-publique.fr, « Que célèbre-t-on le 14 juillet ? » (loi du 6 juillet 1880) ; musée Carnavalet (démolition de la Bastille)",
+     "correction": "Le 14 juillet 1789, le peuple de Paris prend la Bastille. Un an plus tard, le 14 juillet 1790, la fête de la Fédération célèbre l'unité de la nation. Depuis une loi de 1880, le 14 juillet est la fête nationale de la France.",
+     "indices": {
+      "cm2": [
+       "La prise de la Bastille : 1789.",
+       "La Fédération : un an plus tard.",
+       "La loi sur la fête nationale date de 1880."
+      ]
+     },
+     "commun": {
+      "texte": "<p>Le 14 juillet [[1789]], le peuple de Paris prend la Bastille. Un an plus tard, le 14 juillet [[1790]], la fête de la [[Fédération]] célèbre l'unité de la nation. Depuis une loi de [[1880]], le 14 juillet est la fête [[nationale]] de la France.</p>",
+      "etiquettes": [
+       "1789",
+       "1790",
+       "Fédération",
+       "1880",
+       "nationale",
+       "1804",
+       "Libération",
+       "royale",
+       "1914"
+      ]
+     },
+     "lecon": "bastille"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "titre": "Salle n°4, la salle de l'Assemblée — La nuit du 4 août",
+   "enigmes": [
+    {
+     "id": "4-1",
+     "titre": "Avant et après la nuit du 4 août",
+     "type": "tri",
+     "consigne": {
+      "cm1": "Basile, l'huissier de l'Assemblée, a mélangé ses notes. Range chaque phrase : avant ou après la nuit du 4 août 1789 ?",
+      "cm2": "Basile prépare un tableau pour les nouveaux députés. Range chaque phrase : avant ou après la nuit du 4 août 1789 ?"
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Décrets des 4, 6, 7, 8 et 11 août 1789 (texte) ; Hérodote, « 4 août 1789 »",
+     "correction": "Avant le 4 août 1789, la société est divisée en ordres et le clergé et la noblesse ont des privilèges, comme celui de ne pas payer la taille. Après, les privilèges sont abolis et tous les Français doivent payer l'impôt. En CM2 : les privilèges des provinces et des villes disparaissent aussi, et tous les citoyens peuvent obtenir tous les emplois, quelle que soit leur naissance.",
+     "indices": {
+      "cm1": [
+       "Les privilèges existent avant.",
+       "Abolir, c'est supprimer.",
+       "Après, l'impôt est pour tous."
+      ],
+      "cm2": [
+       "Les villes et les provinces avaient aussi des privilèges.",
+       "Après, la naissance ne compte plus pour les emplois.",
+       "La société d'ordres, c'est avant."
+      ]
+     },
+     "cm1": {
+      "colonnes": [
+       {
+        "id": "avant",
+        "titre": "avant le 4 août"
+       },
+       {
+        "id": "apres",
+        "titre": "après le 4 août"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "La société est divisée en trois ordres.",
+        "col": "avant"
+       },
+       {
+        "txt": "Les nobles ne paient pas la taille.",
+        "col": "avant"
+       },
+       {
+        "txt": "Le clergé et la noblesse ont des privilèges.",
+        "col": "avant"
+       },
+       {
+        "txt": "Les privilèges sont abolis.",
+        "col": "apres"
+       },
+       {
+        "txt": "Tous les Français doivent payer l'impôt.",
+        "col": "apres"
+       }
+      ]
+     },
+     "cm2": {
+      "colonnes": [
+       {
+        "id": "avant",
+        "titre": "avant le 4 août"
+       },
+       {
+        "id": "apres",
+        "titre": "après le 4 août"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "La société est divisée en trois ordres.",
+        "col": "avant"
+       },
+       {
+        "txt": "Des villes et des provinces ont leurs propres privilèges.",
+        "col": "avant"
+       },
+       {
+        "txt": "Le clergé et la noblesse échappent à la taille.",
+        "col": "avant"
+       },
+       {
+        "txt": "Les privilèges sont abolis.",
+        "col": "apres"
+       },
+       {
+        "txt": "Tous les Français doivent payer l'impôt.",
+        "col": "apres"
+       },
+       {
+        "txt": "Tous les citoyens peuvent obtenir tous les emplois, quelle que soit leur naissance.",
+        "col": "apres"
+       }
+      ]
+     },
+     "lecon": "quatre-aout"
+    },
+    {
+     "id": "4-2",
+     "titre": "Le récit de la nuit",
+     "type": "vraifaux",
+     "consigne": {
+      "cm1": "Basile a passé la nuit du 4 août dans la salle. Il raconte. Pour chaque phrase, choisis vrai ou faux.",
+      "cm2": "Basile relit le compte rendu de la séance. Pour chaque phrase, choisis vrai ou faux."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Décrets des 4, 6, 7, 8 et 11 août 1789 (texte) ; Hérodote, « 4 août 1789 »",
+     "correction": "Dans la nuit du 4 août 1789, les députés de l'Assemblée nationale votent l'abolition des privilèges : tous les Français doivent désormais payer l'impôt. En CM2 : des députés de la noblesse le proposent les premiers ; la Grande Peur agite les campagnes pendant l'été ; les emplois s'ouvrent à tous ; la société d'ordres disparaît ; la constitution ne sera achevée qu'en 1791.",
+     "indices": {
+      "cm1": [
+       "Ce sont des députés qui votent.",
+       "Le vote a lieu la nuit.",
+       "Après, l'impôt est pour tous."
+      ],
+      "cm2": [
+       "Les premiers à proposer sont des nobles.",
+       "La Grande Peur : l'été 1789.",
+       "La constitution n'est pas écrite en une nuit."
+      ]
+     },
+     "cm1": {
+      "affirmations": [
+       {
+        "txt": "L'abolition des privilèges est votée dans la nuit du 4 août 1789.",
+        "vrai": true,
+        "explication": "Par les députés de l'Assemblée nationale."
+       },
+       {
+        "txt": "Cette nuit-là, ce sont les paysans du royaume qui votent dans la salle.",
+        "vrai": false,
+        "explication": "Ce sont les députés de l'Assemblée nationale."
+       },
+       {
+        "txt": "Après le 4 août, tous les Français doivent payer l'impôt.",
+        "vrai": true,
+        "explication": "Les privilèges sont abolis."
+       }
+      ]
+     },
+     "cm2": {
+      "affirmations": [
+       {
+        "txt": "Des députés de la noblesse proposent les premiers de renoncer aux privilèges.",
+        "vrai": true,
+        "explication": "Ils ouvrent la séance de la nuit."
+       },
+       {
+        "txt": "La Grande Peur agite les campagnes pendant l'été 1789.",
+        "vrai": true,
+        "explication": "Des paysans s'en prennent aux châteaux."
+       },
+       {
+        "txt": "Après le 4 août, les emplois restent réservés aux nobles.",
+        "vrai": false,
+        "explication": "Tous les citoyens peuvent obtenir tous les emplois."
+       },
+       {
+        "txt": "La nuit du 4 août met fin à la société d'ordres.",
+        "vrai": true,
+        "explication": "C'est la fin de l'Ancien Régime."
+       },
+       {
+        "txt": "La constitution est achevée dès le lendemain, le 5 août 1789.",
+        "vrai": false,
+        "explication": "Elle sera achevée en 1791."
+       }
+      ]
+     },
+     "lecon": "quatre-aout"
+    },
+    {
+     "id": "4-3",
+     "titre": "Les mots de l'Assemblée",
+     "type": "association",
+     "consigne": {
+      "cm1": "Les nouveaux mots de l'Assemblée sont difficiles. Relie chaque mot à sa définition.",
+      "cm2": "Basile prépare un petit dictionnaire pour les visiteurs. Relie chaque expression à sa définition."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Décrets des 4, 6, 7, 8 et 11 août 1789 (texte) ; Hérodote, « 4 août 1789 » ; Conseil constitutionnel, « Déclaration des droits de l'homme et du citoyen de 1789 »",
+     "correction": "Un privilège est un avantage réservé à certains ; l'abolition est la suppression ; une constitution est un texte qui fixe les règles du pouvoir. En CM2 : dans la monarchie absolue, le roi gouverne seul ; la souveraineté nationale signifie que le pouvoir appartient à la nation ; l'Ancien Régime désigne la France d'avant 1789 et sa société d'ordres.",
+     "indices": {
+      "cm1": [
+       "Privilège : un avantage.",
+       "Abolir : supprimer.",
+       "Constitution : les règles du pouvoir."
+      ],
+      "cm2": [
+       "Absolu : le roi décide seul.",
+       "Souveraineté : qui détient le pouvoir.",
+       "Ancien Régime : avant 1789."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "un privilège",
+        "d": "un avantage réservé à certains"
+       },
+       {
+        "g": "l'abolition",
+        "d": "la suppression"
+       },
+       {
+        "g": "une constitution",
+        "d": "un texte qui fixe les règles du pouvoir"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "la monarchie absolue",
+        "d": "le roi gouverne seul"
+       },
+       {
+        "g": "la souveraineté nationale",
+        "d": "le pouvoir appartient à la nation"
+       },
+       {
+        "g": "l'Ancien Régime",
+        "d": "la France d'avant 1789 et sa société d'ordres"
+       },
+       {
+        "g": "une constitution",
+        "d": "un texte qui fixe les règles du pouvoir"
+       }
+      ]
+     },
+     "lecon": "quatre-aout"
+    },
+    {
+     "id": "4-4",
+     "titre": "L'examen de l'huissier",
+     "type": "qcm",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Avant de vous laisser sortir, Basile vous fait passer l'examen des huissiers de l'Assemblée. Réponds.",
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Décrets des 4, 6, 7, 8 et 11 août 1789 (texte) ; Hérodote, « 4 août 1789 » ; Conseil constitutionnel, « Déclaration des droits de l'homme et du citoyen de 1789 »",
+     "correction": "Avant 1789, le roi fait seul les lois : c'est la monarchie absolue. Désormais, la souveraineté appartient à la nation, représentée par ses députés ; la constitution sera achevée en 1791. La Grande Peur est la révolte inquiète des paysans dans les campagnes, à l'été 1789.",
+     "indices": {
+      "cm2": [
+       "Monarchie absolue : le roi décide seul.",
+       "La souveraineté passe à la nation.",
+       "La constitution est achevée deux ans après 1789."
+      ]
+     },
+     "commun": {
+      "questions": [
+       {
+        "q": "Avant 1789, qui fait les lois ?",
+        "options": [
+         "le roi seul",
+         "les paysans",
+         "les philosophes",
+         "le pape"
+        ],
+        "bonne": 0,
+        "explication": "C'est la monarchie absolue."
+       },
+       {
+        "q": "Désormais, à qui appartient la souveraineté ?",
+        "options": [
+         "au roi seul",
+         "à la nation",
+         "à la noblesse",
+         "au clergé"
+        ],
+        "bonne": 1,
+        "explication": "La nation est représentée par ses députés."
+       },
+       {
+        "q": "En quelle année la constitution est-elle achevée ?",
+        "options": [
+         "1789",
+         "1791",
+         "1804",
+         "1880"
+        ],
+        "bonne": 1,
+        "explication": "Deux ans de travail."
+       },
+       {
+        "q": "Qu'est-ce que la Grande Peur ?",
+        "options": [
+         "la révolte inquiète des paysans dans les campagnes, à l'été 1789",
+         "une maladie",
+         "une guerre contre l'Angleterre",
+         "un hiver très froid"
+        ],
+        "bonne": 0,
+        "explication": "Des paysans s'en prennent aux châteaux et aux papiers des seigneurs."
+       }
+      ]
+     },
+     "lecon": "quatre-aout"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "titre": "Salle n°5, l'imprimerie — La Déclaration et les femmes de 1789",
+   "enigmes": [
+    {
+     "id": "5-1",
+     "titre": "Les articles sur le marbre",
+     "type": "association",
+     "consigne": {
+      "cm1": "Jeanne a composé les articles de la Déclaration avec des lettres de plomb, mais les numéros se sont mélangés. Relie chaque article à ce qu'il dit.",
+      "cm2": "Sur le marbre de l'imprimerie, les articles sont composés, mais les numéros sont tombés. Relie chaque article à ce qu'il proclame."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Conseil constitutionnel, « Déclaration des droits de l'homme et du citoyen de 1789 »",
+     "correction": "L'article 1 proclame que les hommes naissent et demeurent libres et égaux en droits ; l'article 6, que la loi est la même pour tous ; l'article 11, que tout citoyen peut parler, écrire et imprimer librement. En CM2 : l'article 2 cite la liberté, la propriété, la sûreté et la résistance à l'oppression ; l'article 4 définit la liberté ; l'article 13 répartit l'impôt selon les moyens de chacun.",
+     "indices": {
+      "cm1": [
+       "L'article 1 parle de liberté et d'égalité.",
+       "L'article 6 parle de la loi.",
+       "L'article 11 intéresse beaucoup les imprimeurs."
+      ],
+      "cm2": [
+       "L'article 2 cite quatre droits.",
+       "L'article 4 dit ce qu'est la liberté.",
+       "L'article 13 parle de l'impôt."
+      ]
+     },
+     "cm1": {
+      "paires": [
+       {
+        "g": "article 1",
+        "d": "les hommes naissent libres et égaux en droits"
+       },
+       {
+        "g": "article 6",
+        "d": "la loi est la même pour tous"
+       },
+       {
+        "g": "article 11",
+        "d": "on peut parler, écrire et imprimer librement"
+       }
+      ]
+     },
+     "cm2": {
+      "paires": [
+       {
+        "g": "article 1",
+        "d": "les hommes naissent et demeurent libres et égaux en droits"
+       },
+       {
+        "g": "article 2",
+        "d": "la liberté, la propriété, la sûreté, la résistance à l'oppression"
+       },
+       {
+        "g": "article 4",
+        "d": "la liberté, c'est pouvoir faire tout ce qui ne nuit pas à autrui"
+       },
+       {
+        "g": "article 11",
+        "d": "tout citoyen peut parler, écrire, imprimer librement"
+       },
+       {
+        "g": "article 13",
+        "d": "l'impôt est réparti selon les moyens de chacun"
+       }
+      ]
+     },
+     "lecon": "droits"
+    },
+    {
+     "id": "5-2",
+     "titre": "Ce que dit la Déclaration",
+     "type": "tri",
+     "consigne": {
+      "cm1": "Des clients de l'imprimerie racontent n'importe quoi sur la Déclaration. Range chaque phrase : la Déclaration le proclame, ou elle ne le dit pas.",
+      "cm2": "Jeanne vérifie les brouillons d'un journaliste pressé. Range chaque phrase : la Déclaration le proclame, ou elle ne le dit pas."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Conseil constitutionnel, « Déclaration des droits de l'homme et du citoyen de 1789 » ; BnF (journées des 5 et 6 octobre 1789) ; Universalis, « Journées des 5 et 6 octobre 1789 » ; O. de Gouges, Déclaration des droits de la femme et de la citoyenne (1791)",
+     "correction": "La Déclaration proclame que les hommes naissent libres et égaux en droits, que la loi est la même pour tous et que l'on peut écrire et imprimer librement. Elle ne permet pas d'enfermer quelqu'un sans jugement et ne garde aucun privilège d'impôt. En CM2 : elle protège les opinions, même religieuses, et répartit l'impôt selon les moyens de chacun ; la souveraineté appartient à la nation, pas au roi seul ; elle ne donne pas le droit de vote aux femmes.",
+     "indices": {
+      "cm1": [
+       "La Déclaration parle d'égalité.",
+       "Elle met fin aux privilèges.",
+       "Enfermer sans jugement, c'était la Bastille."
+      ],
+      "cm2": [
+       "L'article 3 parle de la nation.",
+       "Les femmes ne votent pas en 1789.",
+       "L'article 13 parle de l'impôt."
+      ]
+     },
+     "cm1": {
+      "colonnes": [
+       {
+        "id": "oui",
+        "titre": "la Déclaration le proclame"
+       },
+       {
+        "id": "non",
+        "titre": "elle ne le dit pas"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "Les hommes naissent libres et égaux en droits.",
+        "col": "oui"
+       },
+       {
+        "txt": "La loi est la même pour tous.",
+        "col": "oui"
+       },
+       {
+        "txt": "On peut écrire et imprimer librement.",
+        "col": "oui"
+       },
+       {
+        "txt": "Le roi peut faire enfermer qui il veut sans jugement.",
+        "col": "non"
+       },
+       {
+        "txt": "Les nobles ne paient pas d'impôts.",
+        "col": "non"
+       }
+      ]
+     },
+     "cm2": {
+      "colonnes": [
+       {
+        "id": "oui",
+        "titre": "la Déclaration le proclame"
+       },
+       {
+        "id": "non",
+        "titre": "elle ne le dit pas"
+       }
+      ],
+      "cartes": [
+       {
+        "txt": "Chacun peut avoir ses opinions, même religieuses.",
+        "col": "oui"
+       },
+       {
+        "txt": "L'impôt est réparti selon les moyens de chacun.",
+        "col": "oui"
+       },
+       {
+        "txt": "La loi est la même pour tous.",
+        "col": "oui"
+       },
+       {
+        "txt": "La souveraineté appartient au roi seul.",
+        "col": "non"
+       },
+       {
+        "txt": "Les femmes votent comme les hommes.",
+        "col": "non"
+       },
+       {
+        "txt": "Le roi peut faire enfermer qui il veut sans jugement.",
+        "col": "non"
+       }
+      ]
+     },
+     "lecon": "droits"
+    },
+    {
+     "id": "5-3",
+     "titre": "La frise de l'année 1789",
+     "type": "ordre",
+     "consigne": {
+      "cm1": "Pour l'almanach de l'imprimerie, Colette prépare la frise de l'année 1789. Remets les événements dans l'ordre.",
+      "cm2": "Pour l'almanach de l'imprimerie, remets les grands événements de l'année 1789 dans l'ordre chronologique."
+     },
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; Assemblée nationale, « Le serment du Jeu de paume » (les actes fondateurs de la démocratie) ; Hérodote, « 5 mai 1789 » (États généraux, 1614) ; Hérodote, « 14 juillet 1789 » ; Universalis, « Quatorze juillet 1789 » ; vie-publique.fr, « Que célèbre-t-on le 14 juillet ? » (loi du 6 juillet 1880) ; musée Carnavalet (démolition de la Bastille) ; Conseil constitutionnel, « Déclaration des droits de l'homme et du citoyen de 1789 » ; BnF (journées des 5 et 6 octobre 1789) ; Universalis, « Journées des 5 et 6 octobre 1789 » ; O. de Gouges, Déclaration des droits de la femme et de la citoyenne (1791)",
+     "correction": "Printemps 1789 : cahiers de doléances ; 14 juillet : prise de la Bastille ; nuit du 4 août : abolition des privilèges ; 26 août : Déclaration des droits de l'homme et du citoyen ; 5 et 6 octobre : marche des femmes à Versailles. En CM2 : le 5 mai, ouverture des États généraux ; le 20 juin, serment du Jeu de paume.",
+     "indices": {
+      "cm1": [
+       "Les cahiers sont écrits au printemps.",
+       "Juillet vient avant août.",
+       "La marche des femmes est la plus récente."
+      ],
+      "cm2": [
+       "Mai, puis juin.",
+       "Le 4 août précède le 26 août.",
+       "Octobre termine la frise."
+      ]
+     },
+     "cm1": {
+      "items": [
+       {
+        "txt": "les cahiers de doléances",
+        "rang": 1,
+        "sous": "printemps"
+       },
+       {
+        "txt": "la prise de la Bastille",
+        "rang": 2,
+        "sous": "juillet"
+       },
+       {
+        "txt": "l'abolition des privilèges",
+        "rang": 3,
+        "sous": "août"
+       },
+       {
+        "txt": "la Déclaration des droits de l'homme et du citoyen",
+        "rang": 4,
+        "sous": "fin août"
+       },
+       {
+        "txt": "la marche des femmes à Versailles",
+        "rang": 5,
+        "sous": "octobre"
+       }
+      ]
+     },
+     "cm2": {
+      "items": [
+       {
+        "txt": "la rédaction des cahiers de doléances",
+        "rang": 1
+       },
+       {
+        "txt": "l'ouverture des États généraux",
+        "rang": 2
+       },
+       {
+        "txt": "le serment du Jeu de paume",
+        "rang": 3
+       },
+       {
+        "txt": "la prise de la Bastille",
+        "rang": 4
+       },
+       {
+        "txt": "l'abolition des privilèges",
+        "rang": 5
+       },
+       {
+        "txt": "la Déclaration des droits de l'homme et du citoyen",
+        "rang": 6
+       },
+       {
+        "txt": "la marche des femmes à Versailles",
+        "rang": 7
+       }
+      ]
+     },
+     "lecon": "droits"
+    },
+    {
+     "id": "5-4",
+     "titre": "Les femmes de 1789",
+     "type": "vraifaux",
+     "niveaux": [
+      "CM2"
+     ],
+     "consigne": "Jeanne revient de Versailles, où elle a marché avec les femmes de Paris. Elle pose une question : « Et nous, les femmes, avons-nous les mêmes droits ? » Pour chaque phrase, choisis vrai ou faux.",
+     "source": "Programme d'histoire-géographie du cycle 3 (arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, annexe 4), CM1, thème 4 « 1789, une année révolutionnaire en France » ; BnF (journées des 5 et 6 octobre 1789) ; Universalis, « Journées des 5 et 6 octobre 1789 » ; O. de Gouges, Déclaration des droits de la femme et de la citoyenne (1791)",
+     "correction": "Le 5 octobre 1789, des milliers de Parisiennes marchent jusqu'à Versailles pour réclamer du pain ; le 6, le roi et sa famille sont ramenés à Paris, aux Tuileries. Pourtant, les femmes ne votent pas : en 1791, Olympe de Gouges écrit la Déclaration des droits de la femme et de la citoyenne ; les Françaises n'obtiennent le droit de vote qu'en 1944.",
+     "indices": {
+      "cm2": [
+       "Les femmes réclament du pain.",
+       "Le roi quitte Versailles le 6 octobre.",
+       "Le droit de vote des femmes arrive bien plus tard."
+      ]
+     },
+     "commun": {
+      "affirmations": [
+       {
+        "txt": "Le 5 octobre 1789, des milliers de Parisiennes marchent jusqu'à Versailles pour réclamer du pain.",
+        "vrai": true,
+        "explication": "C'est la marche des femmes."
+       },
+       {
+        "txt": "Après la marche, le roi et sa famille restent à Versailles.",
+        "vrai": false,
+        "explication": "Le 6 octobre, ils sont ramenés à Paris, au palais des Tuileries."
+       },
+       {
+        "txt": "En 1789, les femmes votent comme les hommes.",
+        "vrai": false,
+        "explication": "Elles n'ont pas les mêmes droits politiques."
+       },
+       {
+        "txt": "En 1791, Olympe de Gouges écrit la Déclaration des droits de la femme et de la citoyenne.",
+        "vrai": true,
+        "explication": "Elle réclame l'égalité."
+       },
+       {
+        "txt": "Les Françaises obtiennent le droit de vote en 1944.",
+        "vrai": true,
+        "explication": "Plus de cent cinquante ans après 1789."
+       }
+      ]
+     },
+     "lecon": "droits"
+    }
+   ]
+  }
+ ]
+}

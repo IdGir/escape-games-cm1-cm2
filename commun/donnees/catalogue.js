@@ -659,13 +659,14 @@ var CATALOGUE = {
    ],
    "competences": "Le temps de la Révolution et l'Empire : le contexte de 1789, la fin de la monarchie absolue, les nouveaux principes (Déclaration des droits de l'homme et du citoyen).",
    "dossier": "declaration",
+   "immersif": "immersifs/declaration",
    "icone": "🏛️",
    "suite": "constitution",
    "couleurs": [
     "#1d3a8a",
     "#b22222"
    ],
-   "resume": "Paris, août 1789 : un article secret de la Déclaration des droits de l'homme a été volé. Quatre fragments à retrouver.",
+   "resume": "Paris, 7 octobre 1789 : dans l'imprimerie de Jeanne, un coffre à cinq serrures garde la Déclaration des droits de l'homme. Cinq témoins de 1789, cinq mots à retrouver.",
    "programme": [
     "hg2026"
    ]

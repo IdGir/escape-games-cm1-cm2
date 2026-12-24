@@ -1,0 +1,177 @@
+{
+ "accueil": {
+  "personnage": "colette",
+  "texte": "Bonjour, je m'appelle Colette, je suis apprentie dans l'imprimerie de ma mère, Jeanne, à Paris. Nous sommes le 7 octobre 1789. Dans notre coffre, il y a la forme d'imprimerie de la Déclaration des droits de l'homme et du citoyen, prête à être imprimée en affiches pour tout Paris. Mais ma mère ne l'ouvrira que pour des apprentis qui comprennent d'où vient ce texte. Cinq témoins de cette année incroyable vous attendent. Chacun vous confiera un mot. Avec les cinq mots, le coffre s'ouvrira."
+ },
+ "coffre": {
+  "personnage": "colette",
+  "texte": "Le coffre de l'imprimerie a cinq serrures. Il ne s'ouvre qu'avec les cinq mots des témoins, dans l'ordre de l'année 1789. Vous les avez notés dans votre carnet ?"
+ },
+ "cinematiques": {
+  "transition-e1": {
+   "titre": "Salle 1 — Le village et son cahier de doléances",
+   "plans": [
+    {
+     "decor": "village",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "margot",
+     "texte": "Bonjour, je suis Margot. Ce printemps, dans cette salle, tout le village a écrit son cahier de doléances. Mon père y a dit ce qu'il pense : le pain est trop cher, et ce sont toujours les mêmes qui paient la taille. Venez, je vais vous montrer comment est faite notre société.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e1": {
+   "titre": "Fin de la salle 1",
+   "plans": [
+    {
+     "decor": "village",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "margot",
+     "texte": "Vous avez compris ! Votre premier mot est PEUPLE . C'est le peuple qui a pris la plume pour dire ses plaintes au roi. Maintenant, partez pour Versailles : Étienne, le secrétaire d'un député, vous racontera ce que les députés ont fait de nos cahiers.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e2": {
+   "titre": "Salle 2 — Versailles, la salle du Jeu de paume",
+   "plans": [
+    {
+     "decor": "jeu-de-paume",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "etienne",
+     "texte": "Bienvenue à Versailles, je suis Étienne, secrétaire d'un député du tiers état. Ici, le 20 juin, trouvant leur salle fermée, les députés ont juré de ne pas se séparer avant d'avoir donné une constitution au royaume. Mon député emporte partout les livres des philosophes des Lumières. Aidez-moi à remettre de l'ordre.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e2": {
+   "titre": "Fin de la salle 2",
+   "plans": [
+    {
+     "decor": "jeu-de-paume",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "etienne",
+     "texte": "Bravo ! Votre deuxième mot est NATION . Les députés ont dit qu'ils représentaient la nation, et non plus seulement trois ordres. Mais à Paris, on avait peur des soldats du roi. Allez voir Rose, au faubourg Saint-Antoine : elle était là le 14 juillet.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e3": {
+   "titre": "Salle 3 — Le faubourg Saint-Antoine et la Bastille",
+   "plans": [
+    {
+     "decor": "faubourg",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "rose",
+     "texte": "Bonjour, je suis Rose, fille de menuisier. Le 14 juillet, tout le faubourg est sorti dans la rue. Le matin, on a pris des fusils aux Invalides, puis on est allé chercher de la poudre à la Bastille. Regardez par la porte : la forteresse est en train de disparaître, pierre après pierre.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e3": {
+   "titre": "Fin de la salle 3",
+   "plans": [
+    {
+     "decor": "faubourg",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "rose",
+     "texte": "Vous avez tout remis en place ! Votre troisième mot est LIBERTÉ . La Bastille, où l'on enfermait sans jugement, est tombée. Mais il faut encore changer les lois. Allez à la salle de l'Assemblée : Basile, le vieil huissier, a vu la nuit du 4 août.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e4": {
+   "titre": "Salle 4 — La salle de l'Assemblée et la nuit du 4 août",
+   "plans": [
+    {
+     "decor": "assemblee",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "basile",
+     "texte": "Entrez, entrez. Je suis Basile, huissier de cette salle depuis bien des années. Dans la nuit du 4 août, j'ai vu des députés, et même des nobles, renoncer à leurs privilèges les uns après les autres. Jusqu'au matin ! Depuis, le roi ne gouverne plus seul. Mes notes sont en désordre : aidez-moi.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e4": {
+   "titre": "Fin de la salle 4",
+   "plans": [
+    {
+     "decor": "assemblee",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "basile",
+     "texte": "Excellent ! Votre quatrième mot est ÉGALITÉ . Plus de privilèges, plus d'ordres : tous les Français paient l'impôt et peuvent obtenir tous les emplois. Il ne vous reste qu'un témoin : retournez à l'imprimerie, Jeanne vous attend avec la Déclaration.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "transition-e5": {
+   "titre": "Salle 5 — L'imprimerie de Jeanne",
+   "plans": [
+    {
+     "decor": "imprimerie",
+     "etat": "normal",
+     "duree": 8,
+     "personnage": "jeanne",
+     "texte": "Vous voilà. Je suis Jeanne, la mère de Colette. Avant-hier, j'ai marché jusqu'à Versailles avec les femmes de Paris pour réclamer du pain, et hier, le roi est revenu à Paris. Sur mon marbre, les articles de la Déclaration du 26 août attendent d'être imprimés. Montrez-moi que vous savez ce qu'ils disent.",
+     "mouvement": "zoom"
+    }
+   ]
+  },
+  "fin-e5": {
+   "titre": "Fin de la salle 5",
+   "plans": [
+    {
+     "decor": "imprimerie",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "jeanne",
+     "texte": "Votre dernier mot est DROITS . Peuple, nation, liberté, égalité, droits : vous avez rassemblé l'année 1789. Le coffre peut s'ouvrir, et la presse peut imprimer la Déclaration pour tout Paris. Mais n'oubliez pas : nous, les femmes, n'avons pas encore les mêmes droits que les hommes. Ce combat-là continue.",
+     "mouvement": "glisse"
+    }
+   ]
+  },
+  "fin": {
+   "titre": "Fin de « Le Secret de la Déclaration »",
+   "plans": [
+    {
+     "decor": "imprimerie",
+     "etat": "normal",
+     "duree": 7,
+     "personnage": "jeanne",
+     "texte": "Le coffre est ouvert. Peuple, nation, liberté, égalité, droits : vous avez retrouvé toute l'année 1789. La presse peut tourner : demain matin, la Déclaration des droits de l'homme et du citoyen sera collée sur les murs de Paris. Merci, apprentis !",
+     "mouvement": "zoom"
+    }
+   ]
+  }
+ },
+ "fin_escale": {
+  "1": {
+   "personnage": "margot",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "2": {
+   "personnage": "etienne",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "3": {
+   "personnage": "rose",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "4": {
+   "personnage": "basile",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  },
+  "5": {
+   "personnage": "jeanne",
+   "texte": "Notez le mot de cette salle : il servira à ouvrir le coffre final."
+  }
+ }
+}

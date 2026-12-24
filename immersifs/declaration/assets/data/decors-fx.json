@@ -1,0 +1,364 @@
+{
+ "decors": {
+  "village": {
+   "titre": "La salle commune d'un village d'Île-de-France, où l'on a rédigé le cahier de doléances au printemps 1789",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le registre de l'assemblée du village",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un grand registre ouvert au bout de la table, où sont inscrits les noms des personnes présentes au printemps."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Le cahier de doléances mouillé",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Le cahier de doléances resté ouvert sur la table, dont la pluie a effacé plusieurs mots."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Le dessin de la pyramide",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une grande feuille épinglée au mur : la société dessinée en pyramide, dont les noms se sont effacés."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le pupitre du curé",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Un petit pupitre de bois près de la porte, où le curé du village vérifie le cahier avant de le signer."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "jeu-de-paume": {
+   "titre": "La salle du Jeu de paume, à Versailles, où les députés ont prêté serment le 20 juin 1789",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "La malle de livres du député",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une malle de voyage en cuir, ouverte, pleine de livres des philosophes des Lumières."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Le journal d'Étienne",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Un carnet relié posé sur la table de bois, dont les pages volantes se sont dispersées."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Les feuilles de journal éparpillées",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Des feuilles imprimées éparpillées sur le sol de la salle, couvertes de nouvelles vraies et fausses."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le cadenas de la malle",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Un cadenas à chiffres en laiton qui ferme le second compartiment de la malle."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "faubourg": {
+   "titre": "L'atelier d'un menuisier du faubourg Saint-Antoine, à Paris, face aux murs de la Bastille en démolition",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Les copeaux de l'établi",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Des copeaux de bois sur l'établi, sur lesquels Rose a noté au crayon les moments de la journée."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "La porte ouverte sur la Bastille",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "La porte de l'atelier, grande ouverte sur les tours de la Bastille à moitié démolies."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "La boîte à souvenirs",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une boîte en bois posée sur une étagère, remplie de petits souvenirs étiquetés."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "L'affiche de la fête",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Une grande affiche à moitié écrite, posée sur un chevalet près de la porte."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "assemblee": {
+   "titre": "La salle des Menus-Plaisirs, à Versailles, où siège l'Assemblée nationale",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Les notes de l'huissier",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une pile de notes posée sur le pupitre de l'huissier, à côté de la clochette."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Le procès-verbal de la séance",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Un épais procès-verbal posé sur le bureau du président, sous les chandeliers éteints."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Le petit dictionnaire de Basile",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un petit carnet de mots posé sur les gradins, avec des définitions détachées."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "L'examen de l'huissier",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Une feuille d'examen posée sous la clochette du président."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "imprimerie": {
+   "titre": "L'imprimerie de Jeanne, rue Saint-Jacques, à Paris",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le marbre de l'imprimerie",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "La grande table de pierre où les articles de la Déclaration sont composés en lettres de plomb."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Les épreuves du journaliste",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Des feuilles d'épreuves qui sèchent sur les fils, couvertes de phrases sur la Déclaration."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "La frise de l'almanach",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une longue bande de papier tendue au mur, avec des cases vides pour les événements de 1789."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le coffre aux cinq serrures",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Le coffre de bois cerclé de fer, fermé par cinq serrures, où attend la forme de la Déclaration."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  }
+ }
+}
