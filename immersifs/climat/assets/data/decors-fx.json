@@ -1,0 +1,364 @@
+{
+ "decors": {
+  "station": {
+   "titre": "La station météo du Centre Climat, dans un pré au bord du bâtiment",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le tableau des messages",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un tableau en liège couvert de messages épinglés, arrivés à la station dans la journée."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Le mât des instruments",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Un mât métallique avec une girouette, un anémomètre à coupelles, et au pied un pluviomètre et l'abri blanc du thermomètre."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "L'armoire des registres",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une armoire en bois remplie de registres de mesures, fermée par un cadenas à molettes."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le badge de la station",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Une petite borne avec un écran et une pile de badges de jeune climatologue."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "ferme": {
+   "titre": "La ferme de Margot, près de Dijon",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le climatogramme de la grange",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un grand graphique punaisé sur le mur de la grange, avec des barres et une courbe."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Les cartes postales",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Des cartes postales de Marseille et de Brest coincées sur une poutre de la grange."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Le coffre à semences",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un coffre en bois rempli de sachets de graines, fermé par un cadenas à molettes."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le carnet de Margot",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Un carnet à spirale posé sur une botte de paille, couvert de notes au crayon."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "atmosphere": {
+   "titre": "Le laboratoire de l'atmosphère du Centre Climat",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le tableau de l'effet de serre",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un grand tableau blanc avec un schéma de flèches et des étiquettes tombées au pied."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "La cloche de verre",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Une maquette de la Terre sous une cloche de verre, éclairée par une lampe, avec des phrases écrites sur des fiches."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "La note de Samir",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une feuille posée sur la paillasse, tachée par l'eau d'un flacon renversé."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Les flacons étiquetés",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Une étagère de flacons transparents, chacun portant le nom d'un gaz."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "observations": {
+   "titre": "La salle des observations, où arrivent les relevés de terrain",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "Le tableau des fiches d'observation",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un grand panneau couvert de fiches d'observation, avec des photos et des courbes."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "La maquette du rivage",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Une maquette de montagne et de rivage, avec un glacier en plastique et une mer en résine."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "Le registre des vendanges",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Un très vieux registre relié de cuir, ouvert sur des colonnes de dates."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Les herbiers et photos",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Une table couverte d'herbiers, de photos de glaciers et de cartes d'observations."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  },
+  "action": {
+   "titre": "La salle du plan d'action, où le rapport est assemblé",
+   "reference": null,
+   "ambiance": [
+    "piece"
+   ],
+   "kenBurns": {
+    "echelle": 1.05,
+    "duree": 32
+   },
+   "effets": [
+    {
+     "type": "poussiere",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 100,
+     "nombre": 24
+    },
+    {
+     "type": "vignette",
+     "force": 0.5
+    },
+    {
+     "type": "grain",
+     "force": 0.04
+    }
+   ],
+   "zones": [
+    {
+     "id": "objet-1",
+     "libelle": "La maquette de la cour",
+     "x": 6,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une maquette de cour d'école avec des arbres miniatures, un récupérateur d'eau et des vélos."
+    },
+    {
+     "id": "objet-2",
+     "libelle": "Les affiches du projet",
+     "x": 37,
+     "y": 10,
+     "w": 26,
+     "h": 34,
+     "description": "Des affiches dessinées par la classe de Léna, avec des flèches et des gestes du quotidien."
+    },
+    {
+     "id": "objet-3",
+     "libelle": "La boîte du rapport",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 34,
+     "description": "Une boîte en bois clair fermée par une serrure à lettres, qui contient le rapport du Centre Climat."
+    },
+    {
+     "id": "objet-4",
+     "libelle": "Le comité de lecture",
+     "x": 37,
+     "y": 48,
+     "w": 26,
+     "h": 26,
+     "description": "Une table ronde avec une pile de questions et le stylo qui servira à signer le rapport."
+    }
+   ],
+   "etats": {
+    "normal": {
+     "filtre": "none"
+    }
+   }
+  }
+ }
+}
