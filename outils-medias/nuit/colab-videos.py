@@ -254,7 +254,21 @@ def produire_lot_jobs(jobs, session_nom="eg-colab-lot", solde_min=5.0, steps=30,
         return res
 
     logger(f"   ▶ Relais Colab L4 ({msg}) : {len(jobs)} vidéo(s) à produire")
-    rc, out = run_colab(["new", "-s", session_nom, "--gpu", "L4"], timeout=180)
+    # Google refuse souvent un GPU par manque de capacité (HTTP 503) : on réessaie, L4 puis A100,
+    # toutes les 10 min pendant 1 h au plus (variable COLAB_ESSAIS_ALLOC pour changer le nombre de tours).
+    essais = int(os.environ.get("COLAB_ESSAIS_ALLOC", "6"))
+    rc, out = 1, ""
+    for tour in range(1, essais + 1):
+        for gpu in ("L4", "A100"):
+            rc, out = run_colab(["new", "-s", session_nom, "--gpu", gpu], timeout=180)
+            if rc == 0:
+                logger(f"   ✔ GPU {gpu} obtenu (tour {tour})")
+                break
+        if rc == 0:
+            break
+        if tour < essais:
+            logger(f"   … aucun GPU disponible (tour {tour}/{essais}), nouvel essai dans 10 min")
+            time.sleep(600)
     if rc != 0:
         err = f"échec allocation Colab L4 : {out.strip()[-200:]}"
         logger(f"   ✖ {err}")
