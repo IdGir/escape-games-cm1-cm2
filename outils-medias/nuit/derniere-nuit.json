@@ -1,34 +1,22 @@
 {
-  "date": "2026-12-23",
-  "debut": "2026-12-23T23:00:01",
+  "date": "2026-12-24",
+  "debut": "2026-12-24T23:00:02",
   "jeux": {
-    "melanges": {
-      "images": [],
-      "videos": [],
-      "voix": "ok",
-      "erreurs": [
-        "video-transition-e5 : délai dépassé"
-      ]
-    },
-    "chateau-fort": {
-      "images": [],
-      "videos": [],
-      "voix": "ok",
-      "erreurs": [
-        "video-transition-e3 : délai dépassé"
-      ]
-    },
     "renaissance": {
       "images": [],
       "videos": [],
       "voix": "ok",
-      "erreurs": []
+      "erreurs": [
+        "video-transition-e5 : 23:28:53 agnes : HTTP 503, nouvel essai dans 60 s\n✖ HTTP 503 : {\"code\":\"video_queue_full\",\"message\":\"video queue is full, please retry later (request id: 20261224222955106789451nWkbI77E)\",\"data\":null}"
+      ]
     },
     "constitution": {
       "images": [],
       "videos": [],
       "voix": "ok",
-      "erreurs": []
+      "erreurs": [
+        "video-transition-e1 : délai dépassé"
+      ]
     },
     "vivant-ecosystemes": {
       "images": [],
@@ -79,6 +67,24 @@
       "erreurs": []
     },
     "cerveau": {
+      "images": [],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": []
+    },
+    "climat": {
+      "images": [],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": []
+    },
+    "declaration": {
+      "images": [],
+      "videos": [],
+      "voix": "ok",
+      "erreurs": []
+    },
+    "tour-du-monde": {
       "images": [],
       "videos": [],
       "voix": "ok",
@@ -90,19 +96,9 @@
   "refus": 2,
   "arret": "arrêt de la partie Agnes après 2 refus (clé, quota ou panne : voir les erreurs)",
   "reste": {
-    "melanges": {
-      "images": 0,
-      "videos": 1,
-      "voix": false
-    },
-    "chateau-fort": {
-      "images": 0,
-      "videos": 3,
-      "voix": false
-    },
     "renaissance": {
       "images": 0,
-      "videos": 5,
+      "videos": 1,
       "voix": false
     },
     "constitution": {
@@ -154,8 +150,23 @@
       "images": 11,
       "videos": 5,
       "voix": false
+    },
+    "climat": {
+      "images": 11,
+      "videos": 5,
+      "voix": false
+    },
+    "declaration": {
+      "images": 11,
+      "videos": 5,
+      "voix": false
+    },
+    "tour-du-monde": {
+      "images": 5,
+      "videos": 0,
+      "voix": false
     }
   },
-  "fin": "2026-12-24T00:00:06",
-  "duree_min": 60.1
+  "fin": "2026-12-25T00:08:33",
+  "duree_min": 68.5
 }
